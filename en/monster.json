@@ -25411,13 +25411,13 @@
 				"attackType": "Normal",
 				"params": [
 					0,
-					0.25,
 					0.5,
+					0.75,
 					0.25,
 					0.25,
 					0.5,
 					0,
-					0.5,
+					0.75,
 					60,
 					0.007999999,
 					480,
@@ -25520,7 +25520,7 @@
 				"element": "Wind",
 				"attackType": "Normal",
 				"params": [
-					0
+					0.25
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -25537,7 +25537,7 @@
 				"attackType": "Normal",
 				"params": [
 					0.2,
-					0.2
+					0.1
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -92347,7 +92347,165 @@
 			"stanceCount": 1,
 			"type": "LittleBoss"
 		},
-		"skills": [],
+		"skills": [
+			{
+				"name": "Mark of Predation",
+				"tag": "Single Target",
+				"type": "Ability",
+				"description": "Deals minor Quantum DMG to one designated target character, and inflicts 1 stack of the <u>\"Fallen God's Decay\"</u> state on them.",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					4.5
+				],
+				"spGain": 10,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401401"
+			},
+			{
+				"name": "Howl of Hunger",
+				"tag": "AoE ATK",
+				"type": "Ability",
+				"description": "Deals Quantum DMG to all targets.",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					1.8
+				],
+				"spGain": 10,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401402"
+			},
+			{
+				"name": "Macroecosystem",
+				"tag": "Enhance",
+				"type": "Ability",
+				"description": "Devours the power of the \"Frenzied Beast's Seed Germ\" to increase DMG dealt by this unit and restore HP.",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					0.1,
+					2,
+					0.02,
+					5,
+					0.5
+				],
+				"spGain": 0,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401403"
+			},
+			{
+				"name": "All Are Within Me",
+				"tag": "AoE ATK",
+				"type": "Ability",
+				"description": "Deals massive Quantum DMG to all targets, and has a high chance to inflict an <u>\"Essence Devour\"</u> state on all targets.",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					5,
+					0.1
+				],
+				"spGain": 20,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401404"
+			},
+			{
+				"name": "Linked Cluster Stress Response",
+				"tag": "Talent",
+				"type": "Talent",
+				"description": "Being attacked during the ceremony advances the action of \"Frenzied Beast's Seed Germs,\" and \"Blood of the Fallen God\" is unaffected by action advance effects.",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					0,
+					0.1,
+					0.05,
+					66
+				],
+				"spGain": 0,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401405"
+			},
+			{
+				"name": "Myriad Aspects of the Beast Eye",
+				"tag": "Talent",
+				"type": "Talent",
+				"description": "Gains 1 Eye of Voracity after every action. At the end of the turn, if Eye of Voracity reaches a certain amount, immediately uses \"All Are Within Me.\" When gaining \"Blood-Brain Barrier,\" SPD greatly increases.",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					0.7,
+					0.2,
+					0.75,
+					0.25,
+					1,
+					0.5,
+					0.3,
+					0,
+					0,
+					0
+				],
+				"spGain": 0,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401406"
+			},
+			{
+				"name": "Dream of Embryos",
+				"tag": "Talent",
+				"type": "Talent",
+				"description": "While \"Blood of the Fallen God\" is on the field, attacks from \"Frenzied Beast's Seed Germ\" will additionally inflict <u>\"Fallen God's Decay\"</u> and <u>\"Essence Devour.\"</u> When \"Frenzied Beast's Seed Germ\" is defeated, the HP of \"Blood of the Fallen God\" will decrease. When attacked, causes \"Frenzied Beast's Seed Germs\" to focus their attacks on the attacking character. When all ally characters are under the \"Phantom Illusion\" state, the battle fails.",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					3,
+					2,
+					3,
+					0.02
+				],
+				"spGain": 0,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401407"
+			},
+			{
+				"name": "Blood-Brain Barrier",
+				"tag": "Talent",
+				"type": "Talent",
+				"description": "When HP drops to a certain value, this unit gains \"Blood-Brain Barrier,\" Toughness cannot be reduced, and all DMG taken by this unit is greatly reduced. The efficiency of Elation DMG in removing \"Blood-Brain Barrier\" is greatly increased. When \"Blood-Brain Barrier\" is dispelled, this unit takes a massive amount of DMG.",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					0.3,
+					0.2,
+					0.98,
+					1
+				],
+				"spGain": 0,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401408"
+			}
+		],
 		"resistance": [
 			{
 				"element": "Physical",
@@ -232470,13 +232628,13 @@
 				"attackType": "Normal",
 				"params": [
 					0,
-					0.25,
 					0.5,
+					0.75,
 					0.25,
 					0.25,
 					0.5,
 					0,
-					0.5,
+					0.75,
 					60,
 					0.007999999,
 					480,
@@ -232579,7 +232737,7 @@
 				"element": "Wind",
 				"attackType": "Normal",
 				"params": [
-					0
+					0.25
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -232596,7 +232754,7 @@
 				"attackType": "Normal",
 				"params": [
 					0.2,
-					0.2
+					0.1
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -232987,13 +233145,13 @@
 				"attackType": "Normal",
 				"params": [
 					0,
-					0.25,
 					0.5,
+					0.75,
 					0.25,
 					0.25,
 					0.5,
 					0,
-					0.5,
+					0.75,
 					60,
 					0.007999999,
 					480,
@@ -233096,7 +233254,7 @@
 				"element": "Wind",
 				"attackType": "Normal",
 				"params": [
-					0
+					0.25
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -233113,7 +233271,7 @@
 				"attackType": "Normal",
 				"params": [
 					0.2,
-					0.2
+					0.1
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -233504,13 +233662,13 @@
 				"attackType": "Normal",
 				"params": [
 					0,
-					0.25,
 					0.5,
+					0.75,
 					0.25,
 					0.25,
 					0.5,
 					0,
-					0.5,
+					0.75,
 					60,
 					0.007999999,
 					480,
@@ -233613,7 +233771,7 @@
 				"element": "Wind",
 				"attackType": "Normal",
 				"params": [
-					0
+					0.25
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -233630,7 +233788,7 @@
 				"attackType": "Normal",
 				"params": [
 					0.2,
-					0.2
+					0.1
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -234021,13 +234179,13 @@
 				"attackType": "Normal",
 				"params": [
 					0,
-					0.25,
 					0.5,
+					0.75,
 					0.25,
 					0.25,
 					0.5,
 					0,
-					0.5,
+					0.75,
 					60,
 					0.007999999,
 					480,
@@ -234130,7 +234288,7 @@
 				"element": "Wind",
 				"attackType": "Normal",
 				"params": [
-					0
+					0.25
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -234147,7 +234305,7 @@
 				"attackType": "Normal",
 				"params": [
 					0.2,
-					0.2
+					0.1
 				],
 				"spGain": 0,
 				"delay": 1,

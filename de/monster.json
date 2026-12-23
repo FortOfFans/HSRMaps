@@ -25411,13 +25411,13 @@
 				"attackType": "Normal",
 				"params": [
 					0,
-					0.25,
 					0.5,
+					0.75,
 					0.25,
 					0.25,
 					0.5,
 					0,
-					0.5,
+					0.75,
 					60,
 					0.007999999,
 					480,
@@ -25520,7 +25520,7 @@
 				"element": "Wind",
 				"attackType": "Normal",
 				"params": [
-					0
+					0.25
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -25537,7 +25537,7 @@
 				"attackType": "Normal",
 				"params": [
 					0.2,
-					0.2
+					0.1
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -92347,7 +92347,165 @@
 			"stanceCount": 1,
 			"type": "LittleBoss"
 		},
-		"skills": [],
+		"skills": [
+			{
+				"name": "Beutemarkierung",
+				"tag": "Einzelangriff",
+				"type": "Fähigkeit",
+				"description": "Fügt einer anvisierten verbündeten Figur geringen Quanten-SCH zu und belegt sie mit 1 Stapelung des Status <u>Verfall des gefallenen Gottes</u>.",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					4.5
+				],
+				"spGain": 10,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401401"
+			},
+			{
+				"name": "Heulen des Hungers",
+				"tag": "Flächenangriff",
+				"type": "Fähigkeit",
+				"description": "Fügt allen Verbündeten Quanten-SCH zu.",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					1.8
+				],
+				"spGain": 10,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401402"
+			},
+			{
+				"name": "Makroökosystem",
+				"tag": "Verstärken",
+				"type": "Fähigkeit",
+				"description": "Verschlingt die Macht von „Keim der rasenden Bestie“, um den eigenen verursachten SCH zu erhöhen und LP wiederherzustellen.",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					0.1,
+					2,
+					0.02,
+					5,
+					0.5
+				],
+				"spGain": 0,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401403"
+			},
+			{
+				"name": "Alles in mir",
+				"tag": "Flächenangriff",
+				"type": "Fähigkeit",
+				"description": "Fügt allen Verbündeten massiven Quanten-SCH zu und versetzt sie mit hoher Chance in den Status <u>Verschlingen der Essenz</u>.",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					5,
+					0.1
+				],
+				"spGain": 20,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401404"
+			},
+			{
+				"name": "Kollektive Stressreaktion",
+				"tag": "Talent",
+				"type": "Talent",
+				"description": "Bei einem erlittenen Angriff während des Ritus wird die Aktion von „Keim der rasenden Bestie“ vorgezogen, und „Blut des gefallenen Gottes“ wird nicht von Aktionsvorzug-Effekten beeinflusst.",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					0,
+					0.1,
+					0.05,
+					66
+				],
+				"spGain": 0,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401405"
+			},
+			{
+				"name": "Hundert Facetten des Bestienauges",
+				"tag": "Talent",
+				"type": "Talent",
+				"description": "Fügt nach jeder Aktion 1 „Auge der Gier“ hinzu. Erreicht die Anzahl an Auge der Gier am Ende der Runde einen bestimmten Wert, wird sofort „Alles in mir“ eingesetzt. Beim Erhalt von „Blut-Hirn-Barriere“ wird die GES stark erhöht.",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					0.7,
+					0.2,
+					0.75,
+					0.25,
+					1,
+					0.5,
+					0.3,
+					0,
+					0,
+					0
+				],
+				"spGain": 0,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401406"
+			},
+			{
+				"name": "Traum des Embryos",
+				"tag": "Talent",
+				"type": "Talent",
+				"description": "Wenn sich „Blut des gefallenen Gottes“ auf dem Kampffeld befindet, verursachen die Angriffe von „Keim der rasenden Bestie“ zusätzlich <u>Verfall des gefallenen Gottes</u> und <u>Verschlingen der Essenz</u>. Nachdem Keim der rasenden Bestie besiegt wurde, werden die LP von Blut des gefallenen Gottes reduziert. Nach einem erlittenen Angriff visiert Keim der rasenden Bestie die angreifende Figur an. Wenn sich alle verbündeten Figuren im Status „Phantomillusion“ befinden, ist der Kampf verloren.",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					3,
+					2,
+					3,
+					0.02
+				],
+				"spGain": 0,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401407"
+			},
+			{
+				"name": "Blut-Hirn-Barriere",
+				"tag": "Talent",
+				"type": "Talent",
+				"description": "Fallen die LP auf einen bestimmten Wert, erhält diese Einheit „Blut-Hirn-Barriere“, ihr Widerstand kann nicht reduziert werden und ihr gesamter erlittener SCH wird stark verringert. Die Effizienz von Hochgefühl-SCH beim Entfernen der „Blut-Hirn-Barriere“ ist stark erhöht. Wenn „Blut-Hirn-Barriere“ entfernt wird, erleidet diese Einheit massiven SCH.",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					0.3,
+					0.2,
+					0.98,
+					1
+				],
+				"spGain": 0,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401408"
+			}
+		],
 		"resistance": [
 			{
 				"element": "Physical",
@@ -232470,13 +232628,13 @@
 				"attackType": "Normal",
 				"params": [
 					0,
-					0.25,
 					0.5,
+					0.75,
 					0.25,
 					0.25,
 					0.5,
 					0,
-					0.5,
+					0.75,
 					60,
 					0.007999999,
 					480,
@@ -232579,7 +232737,7 @@
 				"element": "Wind",
 				"attackType": "Normal",
 				"params": [
-					0
+					0.25
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -232596,7 +232754,7 @@
 				"attackType": "Normal",
 				"params": [
 					0.2,
-					0.2
+					0.1
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -232987,13 +233145,13 @@
 				"attackType": "Normal",
 				"params": [
 					0,
-					0.25,
 					0.5,
+					0.75,
 					0.25,
 					0.25,
 					0.5,
 					0,
-					0.5,
+					0.75,
 					60,
 					0.007999999,
 					480,
@@ -233096,7 +233254,7 @@
 				"element": "Wind",
 				"attackType": "Normal",
 				"params": [
-					0
+					0.25
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -233113,7 +233271,7 @@
 				"attackType": "Normal",
 				"params": [
 					0.2,
-					0.2
+					0.1
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -233504,13 +233662,13 @@
 				"attackType": "Normal",
 				"params": [
 					0,
-					0.25,
 					0.5,
+					0.75,
 					0.25,
 					0.25,
 					0.5,
 					0,
-					0.5,
+					0.75,
 					60,
 					0.007999999,
 					480,
@@ -233613,7 +233771,7 @@
 				"element": "Wind",
 				"attackType": "Normal",
 				"params": [
-					0
+					0.25
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -233630,7 +233788,7 @@
 				"attackType": "Normal",
 				"params": [
 					0.2,
-					0.2
+					0.1
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -234021,13 +234179,13 @@
 				"attackType": "Normal",
 				"params": [
 					0,
-					0.25,
 					0.5,
+					0.75,
 					0.25,
 					0.25,
 					0.5,
 					0,
-					0.5,
+					0.75,
 					60,
 					0.007999999,
 					480,
@@ -234130,7 +234288,7 @@
 				"element": "Wind",
 				"attackType": "Normal",
 				"params": [
-					0
+					0.25
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -234147,7 +234305,7 @@
 				"attackType": "Normal",
 				"params": [
 					0.2,
-					0.2
+					0.1
 				],
 				"spGain": 0,
 				"delay": 1,

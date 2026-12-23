@@ -17,7 +17,165 @@
 		"stanceCount": 1,
 		"type": "LittleBoss"
 	},
-	"skills": [],
+	"skills": [
+		{
+			"name": "捕食の印",
+			"tag": "単体攻撃",
+			"type": "スキル",
+			"description": "指定した味方単体キャラに少量の量子属性ダメージを与え、<u>「堕神の衰腐」</u>状態を1層付与する。",
+			"element": "Quantum",
+			"attackType": "Normal",
+			"params": [
+				4.5
+			],
+			"spGain": 10,
+			"delay": 1,
+			"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+			"shortIcon": "SkillIcon_1001_Maze",
+			"id": "503401401"
+		},
+		{
+			"name": "飢えの響き",
+			"tag": "全体攻撃",
+			"type": "スキル",
+			"description": "味方全体に量子属性ダメージを与える。",
+			"element": "Quantum",
+			"attackType": "Normal",
+			"params": [
+				1.8
+			],
+			"spGain": 10,
+			"delay": 1,
+			"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+			"shortIcon": "SkillIcon_1001_Maze",
+			"id": "503401402"
+		},
+		{
+			"name": "マクロ生態系",
+			"tag": "強化",
+			"type": "スキル",
+			"description": "「狂獣の胚芽」の力を呑み込み、自身の与ダメージをアップさせ、HPを回復する。",
+			"element": "Quantum",
+			"attackType": "Normal",
+			"params": [
+				0.1,
+				2,
+				0.02,
+				5,
+				0.5
+			],
+			"spGain": 0,
+			"delay": 1,
+			"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+			"shortIcon": "SkillIcon_1001_Maze",
+			"id": "503401403"
+		},
+		{
+			"name": "万物は我が内に",
+			"tag": "全体攻撃",
+			"type": "スキル",
+			"description": "味方全体に大量の量子属性ダメージを与え、高確率で味方全体を<u>「源質吞み」</u>状態にする。",
+			"element": "Quantum",
+			"attackType": "Normal",
+			"params": [
+				5,
+				0.1
+			],
+			"spGain": 20,
+			"delay": 1,
+			"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+			"shortIcon": "SkillIcon_1001_Maze",
+			"id": "503401404"
+		},
+		{
+			"name": "集団連帯ストレス反応",
+			"tag": "天賦",
+			"type": "天賦",
+			"description": "儀式中に攻撃を受けると、「狂獣の胚芽」の行動順が早まり、かつ「堕神の血」は行動順を早める効果の影響を受けない。",
+			"element": "Quantum",
+			"attackType": "Normal",
+			"params": [
+				0,
+				0,
+				0,
+				0,
+				0,
+				1,
+				0,
+				0.1,
+				0.05,
+				66
+			],
+			"spGain": 0,
+			"delay": 1,
+			"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+			"shortIcon": "SkillIcon_1001_Maze",
+			"id": "503401405"
+		},
+		{
+			"name": "獣の瞳、その百態",
+			"tag": "天賦",
+			"type": "天賦",
+			"description": "行動するたびに「貪慾の眼」が1個増加する。ターン終了時に「貪慾の眼」が一定数に達していると、すぐに「万物は我が内に」を発動する。「血液脳関門」を獲得した時に速度が大幅にアップする。",
+			"element": "Quantum",
+			"attackType": "Normal",
+			"params": [
+				0.7,
+				0.2,
+				0.75,
+				0.25,
+				1,
+				0.5,
+				0.3,
+				0,
+				0,
+				0
+			],
+			"spGain": 0,
+			"delay": 1,
+			"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+			"shortIcon": "SkillIcon_1001_Maze",
+			"id": "503401406"
+		},
+		{
+			"name": "胎児の夢",
+			"tag": "天賦",
+			"type": "天賦",
+			"description": "「堕神の血」がフィールド上に存在する時、「狂獣の胚芽」が攻撃すると追加で<u>「堕神の衰腐」</u>と<u>「源質吞み」</u>が付与される。「狂獣の胚芽」が倒されると「堕神の血」のHPが減少する。攻撃を受けると、「狂獣の胚芽」が攻撃したキャラをロックオンする。味方キャラ全員が「幻怪」状態に入ると、戦闘失敗になる。",
+			"element": "Quantum",
+			"attackType": "Normal",
+			"params": [
+				3,
+				2,
+				3,
+				0.02
+			],
+			"spGain": 0,
+			"delay": 1,
+			"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+			"shortIcon": "SkillIcon_1001_Maze",
+			"id": "503401407"
+		},
+		{
+			"name": "血液脳関門",
+			"tag": "天賦",
+			"type": "天賦",
+			"description": "HPが一定値まで低下した時、自身に「血液脳関門」を付与し、靭性が削られなくなる。自身の受けるすべてのダメージが大幅にダウンする。愉悦ダメージによる「血液脳関門」の破壊効率は大幅にアップする。「血液脳関門」が解除された時、自身は大量のダメージを受ける。",
+			"element": "Quantum",
+			"attackType": "Normal",
+			"params": [
+				0.3,
+				0.2,
+				0.98,
+				1
+			],
+			"spGain": 0,
+			"delay": 1,
+			"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+			"shortIcon": "SkillIcon_1001_Maze",
+			"id": "503401408"
+		}
+	],
 	"resistance": [
 		{
 			"element": "Physical",

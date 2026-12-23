@@ -199432,7 +199432,7 @@
 			{
 				"name": "阿哈正传",
 				"tag": "强化",
-				"type": "天赋",
+				"type": "星神权能",
 				"description": "星神★阿哈与队友造成伤害时，对敌方目标额外造成等同于损失的生命值**1[i]%**的**【欢愉负债】**效果，敌方目标阶段转换时会保留**【欢愉负债】**，最高不超过目标生命上限的**3[i]%**。",
 				"regen": 0,
 				"er": 0,
@@ -205244,30 +205244,2373 @@
 		"avatarType": "Warrior",
 		"element": "Ice",
 		"stats": {
-			"maxHP": 0,
-			"maxATK": 0,
-			"maxDEF": 0,
-			"SPD": 0,
-			"TNT": 0,
-			"CR": 0,
-			"CDMG": 0
+			"maxHP": 1203.0479999999998,
+			"maxATK": 756.756,
+			"maxDEF": 533.61,
+			"SPD": 96,
+			"TNT": 125,
+			"CR": 0.05,
+			"CDMG": 0.5
 		},
 		"icon": "spriteoutput/avatardrawcard/1514.png",
 		"shortIcon": "1514",
 		"drawIcon": "spriteoutput/avatardrawcardresult/1514.png",
-		"skills": [],
-		"promos": {
-			"basicPromo": {},
-			"skillPromo": {},
-			"ultPromo": {},
-			"talentPromo": {}
+		"skills": [
+			{
+				"name": "利齿修剪法",
+				"tag": "单攻",
+				"type": "普攻",
+				"description": "对指定敌方单体造成等同于艾莲****1[i]%****攻击力的冰属性伤害。",
+				"regen": 20,
+				"er": 0,
+				"break": [
+					30,
+					0,
+					0
+				],
+				"icon": "spriteoutput/skillicons/avatar/1514/SkillIcon_1514_Normal.png",
+				"shortIcon": "SkillIcon_1514_Normal",
+				"id": "151401",
+				"params": {
+					"lv1": [
+						0.5
+					],
+					"lv2": [
+						0.6
+					],
+					"lv3": [
+						0.7
+					],
+					"lv4": [
+						0.8
+					],
+					"lv5": [
+						0.9
+					],
+					"lv6": [
+						1
+					],
+					"lv7": [
+						1.1
+					],
+					"lv8": [
+						1.2
+					],
+					"lv9": [
+						1.3
+					],
+					"lv10": [
+						1.4
+					]
+				},
+				"state": 0,
+				"slot": "basic",
+				"kind": "basic",
+				"trigger": "Skill01",
+				"promotion": {
+					"lv1": [],
+					"lv2": [
+						{
+							"ItemID": 2,
+							"ItemNum": 5000
+						},
+						{
+							"ItemID": 110111,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111011,
+							"ItemNum": 6
+						}
+					],
+					"lv3": [
+						{
+							"ItemID": 2,
+							"ItemNum": 10000
+						},
+						{
+							"ItemID": 110112,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111012,
+							"ItemNum": 3
+						}
+					],
+					"lv4": [
+						{
+							"ItemID": 2,
+							"ItemNum": 20000
+						},
+						{
+							"ItemID": 110112,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 111012,
+							"ItemNum": 4
+						}
+					],
+					"lv5": [
+						{
+							"ItemID": 2,
+							"ItemNum": 45000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111013,
+							"ItemNum": 3
+						}
+					],
+					"lv6": [
+						{
+							"ItemID": 2,
+							"ItemNum": 160000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 8
+						},
+						{
+							"ItemID": 111013,
+							"ItemNum": 4
+						}
+					]
+				}
+			},
+			{
+				"name": "暴风雪特调",
+				"tag": "扩散",
+				"type": "战技",
+				"description": "获得**3[i]**点【咬合力】。使指定敌方单体陷入【咬痕】状态，受到的普攻伤害提高****5[i]%****，随后对该目标造成等同于艾莲****1[i]%****攻击力的冰属性伤害，同时对相邻目标造成等同于艾莲****2[i]%****攻击力的冰属性伤害。我方目标回合开始或行动时，若场上不存在陷入【咬痕】状态的敌方目标，艾莲使当前生命值最高的敌方目标陷入【咬痕】状态。",
+				"regen": 30,
+				"er": 0,
+				"break": [
+					60,
+					0,
+					30
+				],
+				"icon": "spriteoutput/skillicons/avatar/1514/SkillIcon_1514_BP.png",
+				"shortIcon": "SkillIcon_1514_BP",
+				"id": "151402",
+				"params": {
+					"lv1": [
+						2,
+						1.2,
+						1,
+						3,
+						0.1
+					],
+					"lv2": [
+						2.2,
+						1.32,
+						1,
+						3,
+						0.11
+					],
+					"lv3": [
+						2.4,
+						1.44,
+						1,
+						3,
+						0.12
+					],
+					"lv4": [
+						2.6,
+						1.56,
+						1,
+						3,
+						0.13
+					],
+					"lv5": [
+						2.8,
+						1.68,
+						1,
+						3,
+						0.14
+					],
+					"lv6": [
+						3,
+						1.8,
+						1,
+						3,
+						0.15
+					],
+					"lv7": [
+						3.25,
+						1.95,
+						1,
+						3,
+						0.1625
+					],
+					"lv8": [
+						3.5,
+						2.1,
+						1,
+						3,
+						0.175
+					],
+					"lv9": [
+						3.75,
+						2.25,
+						1,
+						3,
+						0.1875
+					],
+					"lv10": [
+						4,
+						2.4,
+						1,
+						3,
+						0.2
+					],
+					"lv11": [
+						4.2,
+						2.52,
+						1,
+						3,
+						0.21
+					],
+					"lv12": [
+						4.4,
+						2.64,
+						1,
+						3,
+						0.22
+					],
+					"lv13": [
+						4.6,
+						2.76,
+						1,
+						3,
+						0.23
+					],
+					"lv14": [
+						4.8,
+						2.88,
+						1,
+						3,
+						0.24
+					],
+					"lv15": [
+						5,
+						3,
+						1,
+						3,
+						0.25
+					]
+				},
+				"state": 0,
+				"slot": "skill",
+				"kind": "skill",
+				"trigger": "Skill02",
+				"promotion": {
+					"lv1": [],
+					"lv2": [
+						{
+							"ItemID": 2,
+							"ItemNum": 2500
+						},
+						{
+							"ItemID": 111011,
+							"ItemNum": 3
+						}
+					],
+					"lv3": [
+						{
+							"ItemID": 2,
+							"ItemNum": 5000
+						},
+						{
+							"ItemID": 110111,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111011,
+							"ItemNum": 6
+						}
+					],
+					"lv4": [
+						{
+							"ItemID": 2,
+							"ItemNum": 10000
+						},
+						{
+							"ItemID": 110112,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111012,
+							"ItemNum": 3
+						}
+					],
+					"lv5": [
+						{
+							"ItemID": 2,
+							"ItemNum": 20000
+						},
+						{
+							"ItemID": 110112,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 111012,
+							"ItemNum": 4
+						}
+					],
+					"lv6": [
+						{
+							"ItemID": 2,
+							"ItemNum": 30000
+						},
+						{
+							"ItemID": 110112,
+							"ItemNum": 7
+						},
+						{
+							"ItemID": 111012,
+							"ItemNum": 6
+						}
+					],
+					"lv7": [
+						{
+							"ItemID": 2,
+							"ItemNum": 45000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111013,
+							"ItemNum": 3
+						}
+					],
+					"lv8": [
+						{
+							"ItemID": 2,
+							"ItemNum": 80000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 110501,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 111013,
+							"ItemNum": 4
+						}
+					],
+					"lv9": [
+						{
+							"ItemID": 2,
+							"ItemNum": 160000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 8
+						},
+						{
+							"ItemID": 241,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 110501,
+							"ItemNum": 1
+						}
+					],
+					"lv10": [
+						{
+							"ItemID": 2,
+							"ItemNum": 300000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 14
+						},
+						{
+							"ItemID": 241,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 110501,
+							"ItemNum": 1
+						}
+					]
+				}
+			},
+			{
+				"name": "欢迎来到冰河纪",
+				"tag": "群攻",
+				"type": "终结技",
+				"description": "对敌方全体造成等同于艾莲****1[i]%****攻击力的冰属性伤害，并对处于【咬痕】状态的敌方目标额外造成等同于艾莲****2[i]%****攻击力的冰属性伤害。",
+				"regen": 5,
+				"er": 240,
+				"break": [
+					0,
+					60,
+					0
+				],
+				"icon": "spriteoutput/skillicons/avatar/1514/SkillIcon_1514_Ultra.png",
+				"shortIcon": "SkillIcon_1514_Ultra",
+				"id": "151403",
+				"params": {
+					"lv1": [
+						2,
+						1.2
+					],
+					"lv2": [
+						2.2,
+						1.32
+					],
+					"lv3": [
+						2.4,
+						1.44
+					],
+					"lv4": [
+						2.6,
+						1.56
+					],
+					"lv5": [
+						2.8,
+						1.68
+					],
+					"lv6": [
+						3,
+						1.8
+					],
+					"lv7": [
+						3.25,
+						1.95
+					],
+					"lv8": [
+						3.5,
+						2.1
+					],
+					"lv9": [
+						3.75,
+						2.25
+					],
+					"lv10": [
+						4,
+						2.4
+					],
+					"lv11": [
+						4.2,
+						2.52
+					],
+					"lv12": [
+						4.4,
+						2.64
+					],
+					"lv13": [
+						4.6,
+						2.76
+					],
+					"lv14": [
+						4.8,
+						2.88
+					],
+					"lv15": [
+						5,
+						3
+					]
+				},
+				"state": 0,
+				"slot": "ultimate",
+				"kind": "ultimate",
+				"trigger": "Skill03",
+				"promotion": {
+					"lv1": [],
+					"lv2": [
+						{
+							"ItemID": 2,
+							"ItemNum": 2500
+						},
+						{
+							"ItemID": 111011,
+							"ItemNum": 3
+						}
+					],
+					"lv3": [
+						{
+							"ItemID": 2,
+							"ItemNum": 5000
+						},
+						{
+							"ItemID": 110111,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111011,
+							"ItemNum": 6
+						}
+					],
+					"lv4": [
+						{
+							"ItemID": 2,
+							"ItemNum": 10000
+						},
+						{
+							"ItemID": 110112,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111012,
+							"ItemNum": 3
+						}
+					],
+					"lv5": [
+						{
+							"ItemID": 2,
+							"ItemNum": 20000
+						},
+						{
+							"ItemID": 110112,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 111012,
+							"ItemNum": 4
+						}
+					],
+					"lv6": [
+						{
+							"ItemID": 2,
+							"ItemNum": 30000
+						},
+						{
+							"ItemID": 110112,
+							"ItemNum": 7
+						},
+						{
+							"ItemID": 111012,
+							"ItemNum": 6
+						}
+					],
+					"lv7": [
+						{
+							"ItemID": 2,
+							"ItemNum": 45000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111013,
+							"ItemNum": 3
+						}
+					],
+					"lv8": [
+						{
+							"ItemID": 2,
+							"ItemNum": 80000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 110501,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 111013,
+							"ItemNum": 4
+						}
+					],
+					"lv9": [
+						{
+							"ItemID": 2,
+							"ItemNum": 160000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 8
+						},
+						{
+							"ItemID": 241,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 110501,
+							"ItemNum": 1
+						}
+					],
+					"lv10": [
+						{
+							"ItemID": 2,
+							"ItemNum": 300000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 14
+						},
+						{
+							"ItemID": 241,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 110501,
+							"ItemNum": 1
+						}
+					]
+				}
+			},
+			{
+				"name": "邦布帮帮",
+				"tag": "单攻",
+				"type": "天赋",
+				"description": "战斗开始时召唤【鲨牙布】，【鲨牙布】初始拥有**1[i]**点速度。【鲨牙布】行动时发动**追加攻击**，对敌方单体造成等同于艾莲****2[i]%****攻击力的冰属性伤害，【鲨牙布】会优先攻击陷入【咬痕】状态的目标。\n 艾莲拥有6点【咬合力】上限，我方角色施放普攻、战技、终结技进行攻击时，使艾莲获得**3[i]**点【咬合力】。\n【冰海潜游式】无法触发【邦布帮帮】的效果获得【咬合力】。",
+				"regen": 5,
+				"er": 0,
+				"break": [
+					30,
+					0,
+					0
+				],
+				"icon": "spriteoutput/skillicons/avatar/1514/SkillIcon_1514_Passive.png",
+				"shortIcon": "SkillIcon_1514_Passive",
+				"id": "151404",
+				"params": {
+					"lv1": [
+						200,
+						3,
+						1
+					],
+					"lv2": [
+						200,
+						3.3,
+						1
+					],
+					"lv3": [
+						200,
+						3.6,
+						1
+					],
+					"lv4": [
+						200,
+						3.9,
+						1
+					],
+					"lv5": [
+						200,
+						4.2,
+						1
+					],
+					"lv6": [
+						200,
+						4.5,
+						1
+					],
+					"lv7": [
+						200,
+						4.875,
+						1
+					],
+					"lv8": [
+						200,
+						5.25,
+						1
+					],
+					"lv9": [
+						200,
+						5.625,
+						1
+					],
+					"lv10": [
+						200,
+						6,
+						1
+					],
+					"lv11": [
+						200,
+						6.3,
+						1
+					],
+					"lv12": [
+						200,
+						6.6,
+						1
+					],
+					"lv13": [
+						200,
+						6.9,
+						1
+					],
+					"lv14": [
+						200,
+						7.2,
+						1
+					],
+					"lv15": [
+						200,
+						7.5,
+						1
+					]
+				},
+				"state": 0,
+				"slot": "talent",
+				"kind": "talent",
+				"trigger": "SkillP01",
+				"promotion": {
+					"lv1": [],
+					"lv2": [
+						{
+							"ItemID": 2,
+							"ItemNum": 2500
+						},
+						{
+							"ItemID": 111011,
+							"ItemNum": 3
+						}
+					],
+					"lv3": [
+						{
+							"ItemID": 2,
+							"ItemNum": 5000
+						},
+						{
+							"ItemID": 110111,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111011,
+							"ItemNum": 6
+						}
+					],
+					"lv4": [
+						{
+							"ItemID": 2,
+							"ItemNum": 10000
+						},
+						{
+							"ItemID": 110112,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111012,
+							"ItemNum": 3
+						}
+					],
+					"lv5": [
+						{
+							"ItemID": 2,
+							"ItemNum": 20000
+						},
+						{
+							"ItemID": 110112,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 111012,
+							"ItemNum": 4
+						}
+					],
+					"lv6": [
+						{
+							"ItemID": 2,
+							"ItemNum": 30000
+						},
+						{
+							"ItemID": 110112,
+							"ItemNum": 7
+						},
+						{
+							"ItemID": 111012,
+							"ItemNum": 6
+						}
+					],
+					"lv7": [
+						{
+							"ItemID": 2,
+							"ItemNum": 45000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111013,
+							"ItemNum": 3
+						}
+					],
+					"lv8": [
+						{
+							"ItemID": 2,
+							"ItemNum": 80000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 110501,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 111013,
+							"ItemNum": 4
+						}
+					],
+					"lv9": [
+						{
+							"ItemID": 2,
+							"ItemNum": 160000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 8
+						},
+						{
+							"ItemID": 241,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 110501,
+							"ItemNum": 1
+						}
+					],
+					"lv10": [
+						{
+							"ItemID": 2,
+							"ItemNum": 300000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 14
+						},
+						{
+							"ItemID": 241,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 110501,
+							"ItemNum": 1
+						}
+					]
+				}
+			},
+			{
+				"name": "零号连线",
+				"tag": "强化",
+				"type": "天赋",
+				"description": "队伍中包含耀嘉音时：\n艾莲施放终结技后，解除耀嘉音的**控制类负面状态**，随后触发**【零号连线】**，自动施放1次【冰海潜游式】，再立即触发耀嘉音的【共舞，跃动轻音】，随后使耀嘉音获得1个可插入施放终结技的**额外回合**。\n耀嘉音施放终结技后，解除艾莲的**控制类负面状态**，随后触发**【零号连线】**，自动施放1次【高歌，倾落华彩】，再立即触发艾莲的【利齿修剪法】，本次【利齿修剪法】使艾莲额外获得1点【咬合力】，该次攻击结束后，再触发1次艾莲的【冰海潜游式】。\n由【零号连线】触发的【冰海潜游式】均不消耗【咬合力】，并额外对随机敌方单体造成等同于艾莲****1[i]%****攻击力的冰属性伤害，优先选择本次【冰海潜游式】的主目标及其相邻目标，共弹射**2[i]**次。",
+				"regen": 5,
+				"er": 0,
+				"break": [
+					0,
+					0,
+					0
+				],
+				"icon": "spriteoutput/skillicons/avatar/1514/SkillIcon_1514_Passive.png",
+				"shortIcon": "SkillIcon_1514_Passive",
+				"id": "151405",
+				"params": {
+					"lv1": [
+						1,
+						3
+					],
+					"lv2": [
+						1.1,
+						3
+					],
+					"lv3": [
+						1.2,
+						3
+					],
+					"lv4": [
+						1.3,
+						3
+					],
+					"lv5": [
+						1.4,
+						3
+					],
+					"lv6": [
+						1.5,
+						3
+					],
+					"lv7": [
+						1.625,
+						3
+					],
+					"lv8": [
+						1.75,
+						3
+					],
+					"lv9": [
+						1.875,
+						3
+					],
+					"lv10": [
+						2,
+						3
+					],
+					"lv11": [
+						2.1,
+						3
+					],
+					"lv12": [
+						2.2,
+						3
+					],
+					"lv13": [
+						2.3,
+						3
+					],
+					"lv14": [
+						2.4,
+						3
+					],
+					"lv15": [
+						2.5,
+						3
+					]
+				},
+				"state": 0,
+				"slot": "talent",
+				"kind": "talent",
+				"trigger": "SkillP02",
+				"promotion": {
+					"lv1": [],
+					"lv2": [
+						{
+							"ItemID": 2,
+							"ItemNum": 2500
+						},
+						{
+							"ItemID": 111011,
+							"ItemNum": 3
+						}
+					],
+					"lv3": [
+						{
+							"ItemID": 2,
+							"ItemNum": 5000
+						},
+						{
+							"ItemID": 110111,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111011,
+							"ItemNum": 6
+						}
+					],
+					"lv4": [
+						{
+							"ItemID": 2,
+							"ItemNum": 10000
+						},
+						{
+							"ItemID": 110112,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111012,
+							"ItemNum": 3
+						}
+					],
+					"lv5": [
+						{
+							"ItemID": 2,
+							"ItemNum": 20000
+						},
+						{
+							"ItemID": 110112,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 111012,
+							"ItemNum": 4
+						}
+					],
+					"lv6": [
+						{
+							"ItemID": 2,
+							"ItemNum": 30000
+						},
+						{
+							"ItemID": 110112,
+							"ItemNum": 7
+						},
+						{
+							"ItemID": 111012,
+							"ItemNum": 6
+						}
+					],
+					"lv7": [
+						{
+							"ItemID": 2,
+							"ItemNum": 45000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111013,
+							"ItemNum": 3
+						}
+					],
+					"lv8": [
+						{
+							"ItemID": 2,
+							"ItemNum": 80000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 110501,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 111013,
+							"ItemNum": 4
+						}
+					],
+					"lv9": [
+						{
+							"ItemID": 2,
+							"ItemNum": 160000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 8
+						},
+						{
+							"ItemID": 241,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 110501,
+							"ItemNum": 1
+						}
+					],
+					"lv10": [
+						{
+							"ItemID": 2,
+							"ItemNum": 300000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 14
+						},
+						{
+							"ItemID": 241,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 110501,
+							"ItemNum": 1
+						}
+					]
+				}
+			},
+			{
+				"name": "攻击",
+				"tag": "",
+				"type": "",
+				"description": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+				"regen": 0,
+				"er": 0,
+				"break": [
+					30,
+					0,
+					0
+				],
+				"icon": "spriteoutput/skillicons/avatar/1514/SkillIcon_1514_Normal.png",
+				"shortIcon": "SkillIcon_1514_Normal",
+				"id": "151406",
+				"params": {
+					"lv1": []
+				},
+				"state": 0,
+				"slot": "mazeAttack",
+				"kind": "mazeAttack",
+				"trigger": ""
+			},
+			{
+				"name": "狩猎巡游",
+				"tag": "强化",
+				"type": "秘技",
+				"description": "使用秘技后进入持续**1[i]**秒的【巡游】状态。【巡游】状态下会快速向前移动，在快速移动的过程中可抵挡敌人的所有攻击。【巡游】状态下施放攻击或停止移动可以提前结束【巡游】状态，主动攻击敌人进入战斗后，使自身获得**2[i]**点【咬合力】并恢复**3[i]**点能量，并对敌方全体造成等同于艾莲**4[i]%**攻击力的冰属性伤害。",
+				"regen": 0,
+				"er": 0,
+				"break": [
+					60,
+					0,
+					0
+				],
+				"icon": "spriteoutput/skillicons/avatar/1514/SkillIcon_1514_Maze.png",
+				"shortIcon": "SkillIcon_1514_Maze",
+				"id": "151407",
+				"params": {
+					"lv1": [
+						20,
+						3,
+						10,
+						0.5
+					]
+				},
+				"state": 0,
+				"slot": "technique",
+				"kind": "technique",
+				"trigger": "SkillMaze"
+			},
+			{
+				"name": "冰海潜游式",
+				"tag": "扩散",
+				"type": "普攻",
+				"description": "消耗所有【咬合力】，使主目标陷入【咬痕】状态并对其造成等同于艾莲****1[i]%****攻击力的冰属性伤害，对相邻目标造成等同于艾莲****2[i]%****攻击力的冰属性伤害。\n激活条件：当【咬合力】大于等于3时激活【冰海潜游式】，消耗的【咬合力】大于3时，每额外消耗1点【咬合力】，则对敌方随机单体造成1次等同于艾莲****3[i]%****攻击力的冰属性伤害，优先选择本次【冰海潜游式】的主目标及其相邻目标。\n此次攻击不恢复战技点。",
+				"regen": 20,
+				"er": 0,
+				"break": [
+					60,
+					0,
+					30
+				],
+				"icon": "spriteoutput/skillicons/avatar/1514/SkillIcon_1514_Normal02.png",
+				"shortIcon": "SkillIcon_1514_Normal02",
+				"id": "151408",
+				"params": {
+					"lv1": [
+						2,
+						1.2,
+						1
+					],
+					"lv2": [
+						2.4,
+						1.44,
+						1.2
+					],
+					"lv3": [
+						2.8,
+						1.68,
+						1.4
+					],
+					"lv4": [
+						3.2,
+						1.92,
+						1.6
+					],
+					"lv5": [
+						3.6,
+						2.16,
+						1.8
+					],
+					"lv6": [
+						4,
+						2.4,
+						2
+					],
+					"lv7": [
+						4.4,
+						2.64,
+						2.2
+					],
+					"lv8": [
+						4.8,
+						2.88,
+						2.4
+					],
+					"lv9": [
+						5.2,
+						3.12,
+						2.6
+					],
+					"lv10": [
+						5.6,
+						3.36,
+						2.8
+					]
+				},
+				"state": 1,
+				"slot": "basic",
+				"kind": "basic",
+				"trigger": "Skill11",
+				"promotion": {
+					"lv1": [],
+					"lv2": [
+						{
+							"ItemID": 2,
+							"ItemNum": 5000
+						},
+						{
+							"ItemID": 110111,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111011,
+							"ItemNum": 6
+						}
+					],
+					"lv3": [
+						{
+							"ItemID": 2,
+							"ItemNum": 10000
+						},
+						{
+							"ItemID": 110112,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111012,
+							"ItemNum": 3
+						}
+					],
+					"lv4": [
+						{
+							"ItemID": 2,
+							"ItemNum": 20000
+						},
+						{
+							"ItemID": 110112,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 111012,
+							"ItemNum": 4
+						}
+					],
+					"lv5": [
+						{
+							"ItemID": 2,
+							"ItemNum": 45000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111013,
+							"ItemNum": 3
+						}
+					],
+					"lv6": [
+						{
+							"ItemID": 2,
+							"ItemNum": 160000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 8
+						},
+						{
+							"ItemID": 111013,
+							"ItemNum": 4
+						}
+					]
+				}
+			},
+			{
+				"name": "冰海潜游式",
+				"tag": "扩散",
+				"type": "普攻",
+				"description": "",
+				"regen": 20,
+				"er": 0,
+				"break": [
+					60,
+					0,
+					30
+				],
+				"icon": "spriteoutput/skillicons/avatar/1514/SkillIcon_1514_Normal02.png",
+				"shortIcon": "SkillIcon_1514_Normal02",
+				"id": "151410",
+				"params": {
+					"lv1": [],
+					"lv2": [],
+					"lv3": [],
+					"lv4": [],
+					"lv5": [],
+					"lv6": [],
+					"lv7": [],
+					"lv8": [],
+					"lv9": [],
+					"lv10": []
+				},
+				"state": 2,
+				"slot": "basic",
+				"kind": "basic",
+				"trigger": "Skill12",
+				"hidden": true,
+				"promotion": {
+					"lv1": [],
+					"lv2": [
+						{
+							"ItemID": 2,
+							"ItemNum": 5000
+						},
+						{
+							"ItemID": 110111,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111011,
+							"ItemNum": 6
+						}
+					],
+					"lv3": [
+						{
+							"ItemID": 2,
+							"ItemNum": 10000
+						},
+						{
+							"ItemID": 110112,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111012,
+							"ItemNum": 3
+						}
+					],
+					"lv4": [
+						{
+							"ItemID": 2,
+							"ItemNum": 20000
+						},
+						{
+							"ItemID": 110112,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 111012,
+							"ItemNum": 4
+						}
+					],
+					"lv5": [
+						{
+							"ItemID": 2,
+							"ItemNum": 45000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111013,
+							"ItemNum": 3
+						}
+					],
+					"lv6": [
+						{
+							"ItemID": 2,
+							"ItemNum": 160000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 8
+						},
+						{
+							"ItemID": 111013,
+							"ItemNum": 4
+						}
+					]
+				}
+			},
+			{
+				"name": "利齿修剪法",
+				"tag": "单攻",
+				"type": "普攻",
+				"description": "",
+				"regen": 20,
+				"er": 0,
+				"break": [
+					30,
+					0,
+					0
+				],
+				"icon": "spriteoutput/skillicons/avatar/1514/SkillIcon_1514_Normal.png",
+				"shortIcon": "SkillIcon_1514_Normal",
+				"id": "151412",
+				"params": {
+					"lv1": [],
+					"lv2": [],
+					"lv3": [],
+					"lv4": [],
+					"lv5": [],
+					"lv6": [],
+					"lv7": [],
+					"lv8": [],
+					"lv9": [],
+					"lv10": []
+				},
+				"state": 3,
+				"slot": "basic",
+				"kind": "basic",
+				"trigger": "Skill13",
+				"hidden": true,
+				"promotion": {
+					"lv1": [],
+					"lv2": [
+						{
+							"ItemID": 2,
+							"ItemNum": 5000
+						},
+						{
+							"ItemID": 110111,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111011,
+							"ItemNum": 6
+						}
+					],
+					"lv3": [
+						{
+							"ItemID": 2,
+							"ItemNum": 10000
+						},
+						{
+							"ItemID": 110112,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111012,
+							"ItemNum": 3
+						}
+					],
+					"lv4": [
+						{
+							"ItemID": 2,
+							"ItemNum": 20000
+						},
+						{
+							"ItemID": 110112,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 111012,
+							"ItemNum": 4
+						}
+					],
+					"lv5": [
+						{
+							"ItemID": 2,
+							"ItemNum": 45000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111013,
+							"ItemNum": 3
+						}
+					],
+					"lv6": [
+						{
+							"ItemID": 2,
+							"ItemNum": 160000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 8
+						},
+						{
+							"ItemID": 111013,
+							"ItemNum": 4
+						}
+					]
+				}
+			},
+			{
+				"name": "冰海潜游式",
+				"tag": "扩散",
+				"type": "普攻",
+				"description": "",
+				"regen": 20,
+				"er": 0,
+				"break": [
+					60,
+					0,
+					30
+				],
+				"icon": "spriteoutput/skillicons/avatar/1514/SkillIcon_1514_Normal02.png",
+				"shortIcon": "SkillIcon_1514_Normal02",
+				"id": "151418",
+				"params": {
+					"lv1": [
+						2,
+						1.2
+					],
+					"lv2": [
+						2.2,
+						1.44
+					],
+					"lv3": [
+						2.4,
+						1.68
+					],
+					"lv4": [
+						2.6,
+						1.92
+					],
+					"lv5": [
+						2.8,
+						2.16
+					],
+					"lv6": [
+						3,
+						2.4
+					],
+					"lv7": [
+						3.25,
+						2.64
+					],
+					"lv8": [
+						3.5,
+						2.88
+					],
+					"lv9": [
+						3.75,
+						3.12
+					],
+					"lv10": [
+						4,
+						3.36
+					]
+				},
+				"state": 4,
+				"slot": "basic",
+				"kind": "basic",
+				"trigger": "Skill14",
+				"hidden": true,
+				"promotion": {
+					"lv1": [],
+					"lv2": [
+						{
+							"ItemID": 2,
+							"ItemNum": 5000
+						},
+						{
+							"ItemID": 110111,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111011,
+							"ItemNum": 6
+						}
+					],
+					"lv3": [
+						{
+							"ItemID": 2,
+							"ItemNum": 10000
+						},
+						{
+							"ItemID": 110112,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111012,
+							"ItemNum": 3
+						}
+					],
+					"lv4": [
+						{
+							"ItemID": 2,
+							"ItemNum": 20000
+						},
+						{
+							"ItemID": 110112,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 111012,
+							"ItemNum": 4
+						}
+					],
+					"lv5": [
+						{
+							"ItemID": 2,
+							"ItemNum": 45000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111013,
+							"ItemNum": 3
+						}
+					],
+					"lv6": [
+						{
+							"ItemID": 2,
+							"ItemNum": 160000
+						},
+						{
+							"ItemID": 110113,
+							"ItemNum": 8
+						},
+						{
+							"ItemID": 111013,
+							"ItemNum": 4
+						}
+					]
+				}
+			}
+		],
+		"skillStates": {
+			"max": 4,
+			"userFacing": true,
+			"layers": [
+				{
+					"state": 0,
+					"skills": [
+						"151401",
+						"151402",
+						"151403",
+						"151404",
+						"151405",
+						"151407",
+						"151406"
+					],
+					"hidden": false
+				},
+				{
+					"state": 1,
+					"skills": [
+						"151408"
+					],
+					"hidden": false
+				},
+				{
+					"state": 2,
+					"skills": [
+						"151410"
+					],
+					"hidden": true
+				},
+				{
+					"state": 3,
+					"skills": [
+						"151412"
+					],
+					"hidden": true
+				},
+				{
+					"state": 4,
+					"skills": [
+						"151418"
+					],
+					"hidden": true
+				}
+			],
+			"resolved": {
+				"0": [
+					"151401",
+					"151402",
+					"151403",
+					"151404",
+					"151405",
+					"151407",
+					"151406"
+				],
+				"1": [
+					"151408",
+					"151402",
+					"151403",
+					"151404",
+					"151405",
+					"151407",
+					"151406"
+				],
+				"2": [
+					"151410",
+					"151402",
+					"151403",
+					"151404",
+					"151405",
+					"151407",
+					"151406"
+				],
+				"3": [
+					"151412",
+					"151402",
+					"151403",
+					"151404",
+					"151405",
+					"151407",
+					"151406"
+				],
+				"4": [
+					"151418",
+					"151402",
+					"151403",
+					"151404",
+					"151405",
+					"151407",
+					"151406"
+				]
+			},
+			"forms": [
+				{
+					"index": 0,
+					"level": 0,
+					"skills": [
+						"151401",
+						"151402",
+						"151403",
+						"151404",
+						"151405",
+						"151407",
+						"151406"
+					],
+					"changed": []
+				},
+				{
+					"index": 1,
+					"level": 1,
+					"skills": [
+						"151408",
+						"151402",
+						"151403",
+						"151404",
+						"151405",
+						"151407",
+						"151406"
+					],
+					"changed": [
+						"basic"
+					]
+				}
+			]
 		},
-		"promotion": {},
-		"treePromotion": {},
-		"maxPromo": {},
+		"promos": {
+			"basicPromo": {
+				"2": 240000,
+				"110111": 3,
+				"110112": 8,
+				"110113": 11,
+				"111011": 6,
+				"111012": 7,
+				"111013": 7
+			},
+			"skillPromo": {
+				"2": 652500,
+				"241": 2,
+				"110111": 3,
+				"110112": 15,
+				"110113": 30,
+				"110501": 3,
+				"111011": 9,
+				"111012": 13,
+				"111013": 7
+			},
+			"ultPromo": {
+				"2": 652500,
+				"241": 2,
+				"110111": 3,
+				"110112": 15,
+				"110113": 30,
+				"110501": 3,
+				"111011": 9,
+				"111012": 13,
+				"111013": 7
+			},
+			"talentPromo": {
+				"2": 652500,
+				"241": 2,
+				"110111": 3,
+				"110112": 15,
+				"110113": 30,
+				"110501": 3,
+				"111011": 9,
+				"111012": 13,
+				"111013": 7
+			}
+		},
+		"promotion": {
+			"2": 308000,
+			"110433": 65,
+			"111011": 15,
+			"111012": 15,
+			"111013": 15
+		},
+		"treePromotion": {
+			"2": 802500,
+			"241": 2,
+			"110111": 6,
+			"110112": 16,
+			"110113": 38,
+			"110501": 3,
+			"111011": 8,
+			"111012": 10,
+			"111013": 30
+		},
+		"maxPromo": {
+			"2": 3308000,
+			"241": 8,
+			"110111": 18,
+			"110112": 69,
+			"110113": 139,
+			"110433": 65,
+			"110501": 12,
+			"111011": 56,
+			"111012": 71,
+			"111013": 73
+		},
 		"exp": 5794060,
 		"outfits": [],
-		"tree": [],
+		"tree": [
+			{
+				"name": "利齿修剪法",
+				"description": "对指定敌方单体造成等同于艾莲****1[i]%****攻击力的冰属性伤害。",
+				"avatar": 1514,
+				"type": 2,
+				"pos": {
+					"point": "01",
+					"prePoint": []
+				},
+				"icon": "spriteoutput/skillicons/avatar/1514/SkillIcon_1514_Normal.png",
+				"shortIcon": "SkillIcon_1514_Normal",
+				"promotion": {
+					"2": 240000,
+					"110111": 3,
+					"110112": 8,
+					"110113": 11,
+					"111011": 6,
+					"111012": 7,
+					"111013": 7
+				},
+				"params": [
+					1.4
+				],
+				"requiredLevel": 0,
+				"requiredPromotion": 6,
+				"status": [],
+				"baseSkill": [
+					151401,
+					151408,
+					151410,
+					151412,
+					151418
+				],
+				"id": "1514001"
+			},
+			{
+				"name": "暴风雪特调",
+				"description": "获得**3[i]**点【咬合力】。使指定敌方单体陷入【咬痕】状态，受到的普攻伤害提高****5[i]%****，随后对该目标造成等同于艾莲****1[i]%****攻击力的冰属性伤害，同时对相邻目标造成等同于艾莲****2[i]%****攻击力的冰属性伤害。我方目标回合开始或行动时，若场上不存在陷入【咬痕】状态的敌方目标，艾莲使当前生命值最高的敌方目标陷入【咬痕】状态。",
+				"avatar": 1514,
+				"type": 2,
+				"pos": {
+					"point": "02",
+					"prePoint": []
+				},
+				"icon": "spriteoutput/skillicons/avatar/1514/SkillIcon_1514_BP.png",
+				"shortIcon": "SkillIcon_1514_BP",
+				"promotion": {
+					"2": 652500,
+					"241": 2,
+					"110111": 3,
+					"110112": 15,
+					"110113": 30,
+					"110501": 3,
+					"111011": 9,
+					"111012": 13,
+					"111013": 7
+				},
+				"params": [
+					5,
+					3,
+					1,
+					3,
+					0.25
+				],
+				"requiredLevel": 0,
+				"requiredPromotion": 6,
+				"status": [],
+				"baseSkill": [
+					151402
+				],
+				"id": "1514002"
+			},
+			{
+				"name": "欢迎来到冰河纪",
+				"description": "对敌方全体造成等同于艾莲****1[i]%****攻击力的冰属性伤害，并对处于【咬痕】状态的敌方目标额外造成等同于艾莲****2[i]%****攻击力的冰属性伤害。",
+				"avatar": 1514,
+				"type": 2,
+				"pos": {
+					"point": "03",
+					"prePoint": []
+				},
+				"icon": "spriteoutput/skillicons/avatar/1514/SkillIcon_1514_Ultra.png",
+				"shortIcon": "SkillIcon_1514_Ultra",
+				"promotion": {
+					"2": 652500,
+					"241": 2,
+					"110111": 3,
+					"110112": 15,
+					"110113": 30,
+					"110501": 3,
+					"111011": 9,
+					"111012": 13,
+					"111013": 7
+				},
+				"params": [
+					5,
+					3
+				],
+				"requiredLevel": 0,
+				"requiredPromotion": 6,
+				"status": [],
+				"baseSkill": [
+					151403
+				],
+				"id": "1514003"
+			},
+			{
+				"name": "邦布帮帮",
+				"description": "战斗开始时召唤【鲨牙布】，【鲨牙布】初始拥有**1[i]**点速度。【鲨牙布】行动时发动**追加攻击**，对敌方单体造成等同于艾莲****2[i]%****攻击力的冰属性伤害，【鲨牙布】会优先攻击陷入【咬痕】状态的目标。\n 艾莲拥有6点【咬合力】上限，我方角色施放普攻、战技、终结技进行攻击时，使艾莲获得**3[i]**点【咬合力】。\n【冰海潜游式】无法触发【邦布帮帮】的效果获得【咬合力】。",
+				"avatar": 1514,
+				"type": 2,
+				"pos": {
+					"point": "04",
+					"prePoint": []
+				},
+				"icon": "spriteoutput/skillicons/avatar/1514/SkillIcon_1514_Passive.png",
+				"shortIcon": "SkillIcon_1514_Passive",
+				"promotion": {
+					"2": 652500,
+					"241": 2,
+					"110111": 3,
+					"110112": 15,
+					"110113": 30,
+					"110501": 3,
+					"111011": 9,
+					"111012": 13,
+					"111013": 7
+				},
+				"params": [
+					200,
+					7.5,
+					1
+				],
+				"requiredLevel": 0,
+				"requiredPromotion": 6,
+				"status": [],
+				"baseSkill": [
+					151404,
+					151405
+				],
+				"id": "1514004"
+			},
+			{
+				"name": "狩猎巡游",
+				"description": "使用秘技后进入持续**1[i]**秒的【巡游】状态。【巡游】状态下会快速向前移动，在快速移动的过程中可抵挡敌人的所有攻击。【巡游】状态下施放攻击或停止移动可以提前结束【巡游】状态，主动攻击敌人进入战斗后，使自身获得**2[i]**点【咬合力】并恢复**3[i]**点能量，并对敌方全体造成等同于艾莲**4[i]%**攻击力的冰属性伤害。",
+				"avatar": 1514,
+				"type": 2,
+				"pos": {
+					"point": "05",
+					"prePoint": []
+				},
+				"icon": "spriteoutput/skillicons/avatar/1514/SkillIcon_1514_Maze.png",
+				"shortIcon": "SkillIcon_1514_Maze",
+				"promotion": {},
+				"params": [
+					20,
+					3,
+					10,
+					0.5
+				],
+				"requiredLevel": 0,
+				"requiredPromotion": 0,
+				"status": [],
+				"baseSkill": [
+					151407
+				],
+				"id": "1514007"
+			},
+			{
+				"name": "漫游模式",
+				"description": "每有1名除艾莲以外的我方目标为艾莲提供至少1个仍在生效的**增益效果**，艾莲的暴击伤害提高**64%**，最多计入2名我方目标。计入2名我方目标时，艾莲造成的伤害额外提高**48%**。",
+				"avatar": 1514,
+				"type": 3,
+				"pos": {
+					"point": "06",
+					"prePoint": []
+				},
+				"icon": "spriteoutput/skillicons/avatar/1514/SkillIcon_1514_SkillTree1.png",
+				"shortIcon": "SkillIcon_1514_SkillTree1",
+				"promotion": {
+					"2": 5000,
+					"110111": 3,
+					"110501": 1
+				},
+				"params": [
+					0.64,
+					0.48
+				],
+				"requiredLevel": 0,
+				"requiredPromotion": 2,
+				"status": [],
+				"baseSkill": [],
+				"id": "1514101"
+			},
+			{
+				"name": "潜水状态",
+				"description": "战斗开始时，艾莲获得**3**点【咬合力】。当【咬合力】达到上限后，艾莲每额外获得 1 点【咬合力】，使艾莲**行动提前** **10%**，该效果艾莲每回合可触发**2**次，艾莲自身回合结束时重置该次数。",
+				"avatar": 1514,
+				"type": 3,
+				"pos": {
+					"point": "07",
+					"prePoint": []
+				},
+				"icon": "spriteoutput/skillicons/avatar/1514/SkillIcon_1514_SkillTree2.png",
+				"shortIcon": "SkillIcon_1514_SkillTree2",
+				"promotion": {
+					"2": 20000,
+					"241": 1,
+					"110112": 5,
+					"110501": 1
+				},
+				"params": [
+					3,
+					0.1,
+					2
+				],
+				"requiredLevel": 0,
+				"requiredPromotion": 4,
+				"status": [],
+				"baseSkill": [],
+				"id": "1514102"
+			},
+			{
+				"name": "用餐礼仪",
+				"description": "【鲨牙布】攻击目标后，艾莲获得**1**点【咬合力】，该效果每次【鲨牙布】行动最多触发1次。",
+				"avatar": 1514,
+				"type": 3,
+				"pos": {
+					"point": "08",
+					"prePoint": []
+				},
+				"icon": "spriteoutput/skillicons/avatar/1514/SkillIcon_1514_SkillTree3.png",
+				"shortIcon": "SkillIcon_1514_SkillTree3",
+				"promotion": {
+					"2": 160000,
+					"241": 1,
+					"110113": 8,
+					"110501": 1
+				},
+				"params": [
+					1
+				],
+				"requiredLevel": 0,
+				"requiredPromotion": 6,
+				"status": [],
+				"baseSkill": [],
+				"id": "1514103"
+			},
+			{
+				"name": "暴击率强化",
+				"description": "",
+				"avatar": 1514,
+				"type": 1,
+				"pos": {
+					"point": "09",
+					"prePoint": []
+				},
+				"icon": "spriteoutput/ui/avatar/icon/IconCriticalChance.png",
+				"shortIcon": "IconCriticalChance",
+				"promotion": {
+					"2": 2500,
+					"111011": 2
+				},
+				"params": [],
+				"requiredLevel": 1,
+				"requiredPromotion": 0,
+				"status": [
+					{
+						"PropertyType": "CriticalChanceBase",
+						"Value": 0.026999999
+					}
+				],
+				"baseSkill": [],
+				"id": "1514201"
+			},
+			{
+				"name": "伤害强化•冰",
+				"description": "",
+				"avatar": 1514,
+				"type": 1,
+				"pos": {
+					"point": "10",
+					"prePoint": [
+						1514101
+					]
+				},
+				"icon": "spriteoutput/ui/avatar/icon/IconIceAddedRatio.png",
+				"shortIcon": "IconIceAddedRatio",
+				"promotion": {
+					"2": 5000,
+					"110111": 3,
+					"111011": 6
+				},
+				"params": [],
+				"requiredLevel": 0,
+				"requiredPromotion": 2,
+				"status": [
+					{
+						"PropertyType": "IceAddedRatio",
+						"Value": 0.032
+					}
+				],
+				"baseSkill": [],
+				"id": "1514202"
+			},
+			{
+				"name": "暴击率强化",
+				"description": "",
+				"avatar": 1514,
+				"type": 1,
+				"pos": {
+					"point": "11",
+					"prePoint": [
+						1514202
+					]
+				},
+				"icon": "spriteoutput/ui/avatar/icon/IconCriticalChance.png",
+				"shortIcon": "IconCriticalChance",
+				"promotion": {
+					"2": 10000,
+					"110112": 3,
+					"111012": 3
+				},
+				"params": [],
+				"requiredLevel": 0,
+				"requiredPromotion": 3,
+				"status": [
+					{
+						"PropertyType": "CriticalChanceBase",
+						"Value": 0.026999999
+					}
+				],
+				"baseSkill": [],
+				"id": "1514203"
+			},
+			{
+				"name": "速度强化",
+				"description": "",
+				"avatar": 1514,
+				"type": 1,
+				"pos": {
+					"point": "12",
+					"prePoint": [
+						1514203
+					]
+				},
+				"icon": "spriteoutput/ui/avatar/icon/IconSpeed.png",
+				"shortIcon": "IconSpeed",
+				"promotion": {
+					"2": 10000,
+					"110112": 3,
+					"111012": 3
+				},
+				"params": [],
+				"requiredLevel": 0,
+				"requiredPromotion": 3,
+				"status": [
+					{
+						"PropertyType": "SpeedDelta",
+						"Value": 2
+					}
+				],
+				"baseSkill": [],
+				"id": "1514204"
+			},
+			{
+				"name": "暴击率强化",
+				"description": "",
+				"avatar": 1514,
+				"type": 1,
+				"pos": {
+					"point": "13",
+					"prePoint": [
+						1514102
+					]
+				},
+				"icon": "spriteoutput/ui/avatar/icon/IconCriticalChance.png",
+				"shortIcon": "IconCriticalChance",
+				"promotion": {
+					"2": 20000,
+					"110112": 5,
+					"111012": 4
+				},
+				"params": [],
+				"requiredLevel": 0,
+				"requiredPromotion": 4,
+				"status": [
+					{
+						"PropertyType": "CriticalChanceBase",
+						"Value": 0.04
+					}
+				],
+				"baseSkill": [],
+				"id": "1514205"
+			},
+			{
+				"name": "伤害强化•冰",
+				"description": "",
+				"avatar": 1514,
+				"type": 1,
+				"pos": {
+					"point": "14",
+					"prePoint": [
+						1514205
+					]
+				},
+				"icon": "spriteoutput/ui/avatar/icon/IconIceAddedRatio.png",
+				"shortIcon": "IconIceAddedRatio",
+				"promotion": {
+					"2": 45000,
+					"110113": 3,
+					"111013": 3
+				},
+				"params": [],
+				"requiredLevel": 0,
+				"requiredPromotion": 5,
+				"status": [
+					{
+						"PropertyType": "IceAddedRatio",
+						"Value": 0.048
+					}
+				],
+				"baseSkill": [],
+				"id": "1514206"
+			},
+			{
+				"name": "暴击率强化",
+				"description": "",
+				"avatar": 1514,
+				"type": 1,
+				"pos": {
+					"point": "15",
+					"prePoint": [
+						1514206
+					]
+				},
+				"icon": "spriteoutput/ui/avatar/icon/IconCriticalChance.png",
+				"shortIcon": "IconCriticalChance",
+				"promotion": {
+					"2": 45000,
+					"110113": 3,
+					"111013": 3
+				},
+				"params": [],
+				"requiredLevel": 0,
+				"requiredPromotion": 5,
+				"status": [
+					{
+						"PropertyType": "CriticalChanceBase",
+						"Value": 0.04
+					}
+				],
+				"baseSkill": [],
+				"id": "1514207"
+			},
+			{
+				"name": "速度强化",
+				"description": "",
+				"avatar": 1514,
+				"type": 1,
+				"pos": {
+					"point": "16",
+					"prePoint": [
+						1514103
+					]
+				},
+				"icon": "spriteoutput/ui/avatar/icon/IconSpeed.png",
+				"shortIcon": "IconSpeed",
+				"promotion": {
+					"2": 160000,
+					"110113": 8,
+					"111013": 8
+				},
+				"params": [],
+				"requiredLevel": 0,
+				"requiredPromotion": 6,
+				"status": [
+					{
+						"PropertyType": "SpeedDelta",
+						"Value": 3
+					}
+				],
+				"baseSkill": [],
+				"id": "1514208"
+			},
+			{
+				"name": "伤害强化•冰",
+				"description": "",
+				"avatar": 1514,
+				"type": 1,
+				"pos": {
+					"point": "17",
+					"prePoint": [
+						1514208
+					]
+				},
+				"icon": "spriteoutput/ui/avatar/icon/IconIceAddedRatio.png",
+				"shortIcon": "IconIceAddedRatio",
+				"promotion": {
+					"2": 160000,
+					"110113": 8,
+					"111013": 8
+				},
+				"params": [],
+				"requiredLevel": 75,
+				"requiredPromotion": 0,
+				"status": [
+					{
+						"PropertyType": "IceAddedRatio",
+						"Value": 0.064
+					}
+				],
+				"baseSkill": [],
+				"id": "1514209"
+			},
+			{
+				"name": "暴击率强化",
+				"description": "",
+				"avatar": 1514,
+				"type": 1,
+				"pos": {
+					"point": "18",
+					"prePoint": [
+						1514208
+					]
+				},
+				"icon": "spriteoutput/ui/avatar/icon/IconCriticalChance.png",
+				"shortIcon": "IconCriticalChance",
+				"promotion": {
+					"2": 160000,
+					"110113": 8,
+					"111013": 8
+				},
+				"params": [],
+				"requiredLevel": 80,
+				"requiredPromotion": 0,
+				"status": [
+					{
+						"PropertyType": "CriticalChanceBase",
+						"Value": 0.053
+					}
+				],
+				"baseSkill": [],
+				"id": "1514210"
+			}
+		],
 		"ranks": [
 			{
 				"name": "情绪整装待发",
@@ -205355,7 +207698,247 @@
 				"id": "151406"
 			}
 		],
-		"statsArray": [],
+		"statsArray": [
+			{
+				"HPBase": 163.68,
+				"HPAdd": 8.184,
+				"AttackBase": 102.96,
+				"AttackAdd": 5.148,
+				"DefenceBase": 72.6,
+				"DefenceAdd": 3.63,
+				"SpeedBase": 96,
+				"SpeedAdd": 0,
+				"AggroBase": 125,
+				"PromotionCostList": [
+					{
+						"ItemID": 2,
+						"ItemNum": 4000
+					},
+					{
+						"ItemID": 111011,
+						"ItemNum": 5
+					}
+				],
+				"MaxLevel": 20
+			},
+			{
+				"HPBase": 229.152,
+				"HPAdd": 8.184,
+				"AttackBase": 144.144,
+				"AttackAdd": 5.148,
+				"DefenceBase": 101.64,
+				"DefenceAdd": 3.63,
+				"SpeedBase": 96,
+				"SpeedAdd": 0,
+				"AggroBase": 125,
+				"PromotionCostList": [
+					{
+						"ItemID": 2,
+						"ItemNum": 8000
+					},
+					{
+						"ItemID": 111011,
+						"ItemNum": 10
+					}
+				],
+				"MaxLevel": 30
+			},
+			{
+				"HPBase": 294.624,
+				"HPAdd": 8.184,
+				"AttackBase": 185.328,
+				"AttackAdd": 5.148,
+				"DefenceBase": 130.68,
+				"DefenceAdd": 3.63,
+				"SpeedBase": 96,
+				"SpeedAdd": 0,
+				"AggroBase": 125,
+				"PromotionCostList": [
+					{
+						"ItemID": 2,
+						"ItemNum": 16000
+					},
+					{
+						"ItemID": 111012,
+						"ItemNum": 6
+					},
+					{
+						"ItemID": 110433,
+						"ItemNum": 3
+					}
+				],
+				"MaxLevel": 40
+			},
+			{
+				"HPBase": 360.096,
+				"HPAdd": 8.184,
+				"AttackBase": 226.512,
+				"AttackAdd": 5.148,
+				"DefenceBase": 159.72,
+				"DefenceAdd": 3.63,
+				"SpeedBase": 96,
+				"SpeedAdd": 0,
+				"AggroBase": 125,
+				"PromotionCostList": [
+					{
+						"ItemID": 2,
+						"ItemNum": 40000
+					},
+					{
+						"ItemID": 111012,
+						"ItemNum": 9
+					},
+					{
+						"ItemID": 110433,
+						"ItemNum": 7
+					}
+				],
+				"MaxLevel": 50
+			},
+			{
+				"HPBase": 425.568,
+				"HPAdd": 8.184,
+				"AttackBase": 267.696,
+				"AttackAdd": 5.148,
+				"DefenceBase": 188.76,
+				"DefenceAdd": 3.63,
+				"SpeedBase": 96,
+				"SpeedAdd": 0,
+				"AggroBase": 125,
+				"PromotionCostList": [
+					{
+						"ItemID": 2,
+						"ItemNum": 80000
+					},
+					{
+						"ItemID": 111013,
+						"ItemNum": 6
+					},
+					{
+						"ItemID": 110433,
+						"ItemNum": 20
+					}
+				],
+				"MaxLevel": 60
+			},
+			{
+				"HPBase": 491.04,
+				"HPAdd": 8.184,
+				"AttackBase": 308.88,
+				"AttackAdd": 5.148,
+				"DefenceBase": 217.8,
+				"DefenceAdd": 3.63,
+				"SpeedBase": 96,
+				"SpeedAdd": 0,
+				"AggroBase": 125,
+				"PromotionCostList": [
+					{
+						"ItemID": 2,
+						"ItemNum": 160000
+					},
+					{
+						"ItemID": 111013,
+						"ItemNum": 9
+					},
+					{
+						"ItemID": 110433,
+						"ItemNum": 35
+					}
+				],
+				"MaxLevel": 70
+			},
+			{
+				"HPBase": 556.512,
+				"HPAdd": 8.184,
+				"AttackBase": 350.064,
+				"AttackAdd": 5.148,
+				"DefenceBase": 246.84,
+				"DefenceAdd": 3.63,
+				"SpeedBase": 96,
+				"SpeedAdd": 0,
+				"AggroBase": 125,
+				"PromotionCostList": [],
+				"MaxLevel": 80
+			}
+		],
+		"advancement": {
+			"lv0": [
+				{
+					"ItemID": 2,
+					"ItemNum": 4000
+				},
+				{
+					"ItemID": 111011,
+					"ItemNum": 5
+				}
+			],
+			"lv1": [
+				{
+					"ItemID": 2,
+					"ItemNum": 8000
+				},
+				{
+					"ItemID": 111011,
+					"ItemNum": 10
+				}
+			],
+			"lv2": [
+				{
+					"ItemID": 2,
+					"ItemNum": 16000
+				},
+				{
+					"ItemID": 111012,
+					"ItemNum": 6
+				},
+				{
+					"ItemID": 110433,
+					"ItemNum": 3
+				}
+			],
+			"lv3": [
+				{
+					"ItemID": 2,
+					"ItemNum": 40000
+				},
+				{
+					"ItemID": 111012,
+					"ItemNum": 9
+				},
+				{
+					"ItemID": 110433,
+					"ItemNum": 7
+				}
+			],
+			"lv4": [
+				{
+					"ItemID": 2,
+					"ItemNum": 80000
+				},
+				{
+					"ItemID": 111013,
+					"ItemNum": 6
+				},
+				{
+					"ItemID": 110433,
+					"ItemNum": 20
+				}
+			],
+			"lv5": [
+				{
+					"ItemID": 2,
+					"ItemNum": 160000
+				},
+				{
+					"ItemID": 111013,
+					"ItemNum": 9
+				},
+				{
+					"ItemID": 110433,
+					"ItemNum": 35
+				}
+			]
+		},
 		"id": "1514"
 	},
 	"1515": {
@@ -205365,30 +207948,2226 @@
 		"avatarType": "Shaman",
 		"element": "Quantum",
 		"stats": {
-			"maxHP": 0,
-			"maxATK": 0,
-			"maxDEF": 0,
-			"SPD": 0,
-			"TNT": 0,
-			"CR": 0,
-			"CDMG": 0
+			"maxHP": 1241.8560000000002,
+			"maxATK": 659.7360000000001,
+			"maxDEF": 460.845,
+			"SPD": 99,
+			"TNT": 100,
+			"CR": 0.05,
+			"CDMG": 0.5
 		},
 		"icon": "spriteoutput/avatardrawcard/1515.png",
 		"shortIcon": "1515",
 		"drawIcon": "spriteoutput/avatardrawcardresult/1515.png",
-		"skills": [],
-		"promos": {
-			"basicPromo": {},
-			"skillPromo": {},
-			"ultPromo": {},
-			"talentPromo": {}
+		"skills": [
+			{
+				"name": "旋足，跃动轻音",
+				"tag": "单攻",
+				"type": "普攻",
+				"description": "对指定敌方单体造成等同于耀嘉音****1[i]%****攻击力的量子属性伤害。",
+				"regen": 20,
+				"er": 0,
+				"break": [
+					30,
+					0,
+					0
+				],
+				"icon": "spriteoutput/skillicons/avatar/1515/SkillIcon_1515_Normal.png",
+				"shortIcon": "SkillIcon_1515_Normal",
+				"id": "151501",
+				"params": {
+					"lv1": [
+						0.5
+					],
+					"lv2": [
+						0.6
+					],
+					"lv3": [
+						0.7
+					],
+					"lv4": [
+						0.8
+					],
+					"lv5": [
+						0.9
+					],
+					"lv6": [
+						1
+					],
+					"lv7": [
+						1.1
+					],
+					"lv8": [
+						1.2
+					],
+					"lv9": [
+						1.3
+					],
+					"lv10": [
+						1.4
+					]
+				},
+				"state": 0,
+				"slot": "basic",
+				"kind": "basic",
+				"trigger": "Skill01",
+				"promotion": {
+					"lv1": [],
+					"lv2": [
+						{
+							"ItemID": 2,
+							"ItemNum": 5000
+						},
+						{
+							"ItemID": 110161,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111001,
+							"ItemNum": 6
+						}
+					],
+					"lv3": [
+						{
+							"ItemID": 2,
+							"ItemNum": 10000
+						},
+						{
+							"ItemID": 110162,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111002,
+							"ItemNum": 3
+						}
+					],
+					"lv4": [
+						{
+							"ItemID": 2,
+							"ItemNum": 20000
+						},
+						{
+							"ItemID": 110162,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 111002,
+							"ItemNum": 4
+						}
+					],
+					"lv5": [
+						{
+							"ItemID": 2,
+							"ItemNum": 45000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111003,
+							"ItemNum": 3
+						}
+					],
+					"lv6": [
+						{
+							"ItemID": 2,
+							"ItemNum": 160000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 8
+						},
+						{
+							"ItemID": 111003,
+							"ItemNum": 4
+						}
+					]
+				}
+			},
+			{
+				"name": "虹光为你闪耀",
+				"tag": "辅助",
+				"type": "战技",
+				"description": "使我方全体目标攻击力提高，提高数值相当于耀嘉音攻击力的****1[i]%****+****3[i]****点，同时使耀嘉音普攻强化为【高歌，倾落华彩】，持续**2[i]**回合，自身每回合开始时持续回合数减1。",
+				"regen": 30,
+				"er": 0,
+				"break": [
+					0,
+					0,
+					0
+				],
+				"icon": "spriteoutput/skillicons/avatar/1515/SkillIcon_1515_BP.png",
+				"shortIcon": "SkillIcon_1515_BP",
+				"id": "151502",
+				"params": {
+					"lv1": [
+						0.12,
+						3,
+						150
+					],
+					"lv2": [
+						0.132,
+						3,
+						165
+					],
+					"lv3": [
+						0.144,
+						3,
+						180
+					],
+					"lv4": [
+						0.156,
+						3,
+						195
+					],
+					"lv5": [
+						0.168,
+						3,
+						210
+					],
+					"lv6": [
+						0.18,
+						3,
+						225
+					],
+					"lv7": [
+						0.195,
+						3,
+						243.75
+					],
+					"lv8": [
+						0.21,
+						3,
+						262.5
+					],
+					"lv9": [
+						0.225,
+						3,
+						281.25
+					],
+					"lv10": [
+						0.24,
+						3,
+						300
+					],
+					"lv11": [
+						0.252,
+						3,
+						315
+					],
+					"lv12": [
+						0.264,
+						3,
+						330
+					],
+					"lv13": [
+						0.276,
+						3,
+						345
+					],
+					"lv14": [
+						0.288,
+						3,
+						360
+					],
+					"lv15": [
+						0.3,
+						3,
+						375
+					]
+				},
+				"state": 0,
+				"slot": "skill",
+				"kind": "skill",
+				"trigger": "Skill02",
+				"promotion": {
+					"lv1": [],
+					"lv2": [
+						{
+							"ItemID": 2,
+							"ItemNum": 2500
+						},
+						{
+							"ItemID": 111001,
+							"ItemNum": 3
+						}
+					],
+					"lv3": [
+						{
+							"ItemID": 2,
+							"ItemNum": 5000
+						},
+						{
+							"ItemID": 110161,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111001,
+							"ItemNum": 6
+						}
+					],
+					"lv4": [
+						{
+							"ItemID": 2,
+							"ItemNum": 10000
+						},
+						{
+							"ItemID": 110162,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111002,
+							"ItemNum": 3
+						}
+					],
+					"lv5": [
+						{
+							"ItemID": 2,
+							"ItemNum": 20000
+						},
+						{
+							"ItemID": 110162,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 111002,
+							"ItemNum": 4
+						}
+					],
+					"lv6": [
+						{
+							"ItemID": 2,
+							"ItemNum": 30000
+						},
+						{
+							"ItemID": 110162,
+							"ItemNum": 7
+						},
+						{
+							"ItemID": 111002,
+							"ItemNum": 6
+						}
+					],
+					"lv7": [
+						{
+							"ItemID": 2,
+							"ItemNum": 45000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111003,
+							"ItemNum": 3
+						}
+					],
+					"lv8": [
+						{
+							"ItemID": 2,
+							"ItemNum": 80000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 110502,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 111003,
+							"ItemNum": 4
+						}
+					],
+					"lv9": [
+						{
+							"ItemID": 2,
+							"ItemNum": 160000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 8
+						},
+						{
+							"ItemID": 241,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 110502,
+							"ItemNum": 1
+						}
+					],
+					"lv10": [
+						{
+							"ItemID": 2,
+							"ItemNum": 300000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 14
+						},
+						{
+							"ItemID": 241,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 110502,
+							"ItemNum": 1
+						}
+					]
+				}
+			},
+			{
+				"name": "星夜的安可曲",
+				"tag": "群攻",
+				"type": "终结技",
+				"description": "展开结界，并对敌方全体造成等同于耀嘉音****1[i]%****攻击力的量子属性伤害。结界持续**2[i]**回合，自身每回合开始时结界持续回合数减1。结界持续期间，使敌方全体受到的伤害提高****3[i]%****，我方角色施放普攻攻击敌方后，耀嘉音对本次普攻击中的目标造成1次等同于耀嘉音****4[i]%****攻击力的量子属性**附加伤害**。",
+				"regen": 5,
+				"er": 240,
+				"break": [
+					0,
+					60,
+					0
+				],
+				"icon": "spriteoutput/skillicons/avatar/1515/SkillIcon_1515_Ultra.png",
+				"shortIcon": "SkillIcon_1515_Ultra",
+				"id": "151503",
+				"params": {
+					"lv1": [
+						1.6,
+						4,
+						0.16,
+						0.2
+					],
+					"lv2": [
+						1.76,
+						4,
+						0.176,
+						0.22
+					],
+					"lv3": [
+						1.92,
+						4,
+						0.192,
+						0.24
+					],
+					"lv4": [
+						2.08,
+						4,
+						0.208,
+						0.26
+					],
+					"lv5": [
+						2.24,
+						4,
+						0.224,
+						0.28
+					],
+					"lv6": [
+						2.4,
+						4,
+						0.24,
+						0.3
+					],
+					"lv7": [
+						2.6,
+						4,
+						0.26,
+						0.325
+					],
+					"lv8": [
+						2.8,
+						4,
+						0.28,
+						0.35
+					],
+					"lv9": [
+						3,
+						4,
+						0.3,
+						0.375
+					],
+					"lv10": [
+						3.2,
+						4,
+						0.32,
+						0.4
+					],
+					"lv11": [
+						3.36,
+						4,
+						0.336,
+						0.42
+					],
+					"lv12": [
+						3.52,
+						4,
+						0.352,
+						0.44
+					],
+					"lv13": [
+						3.68,
+						4,
+						0.368,
+						0.46
+					],
+					"lv14": [
+						3.84,
+						4,
+						0.384,
+						0.48
+					],
+					"lv15": [
+						4,
+						4,
+						0.4,
+						0.5
+					]
+				},
+				"state": 0,
+				"slot": "ultimate",
+				"kind": "ultimate",
+				"trigger": "Skill03",
+				"promotion": {
+					"lv1": [],
+					"lv2": [
+						{
+							"ItemID": 2,
+							"ItemNum": 2500
+						},
+						{
+							"ItemID": 111001,
+							"ItemNum": 3
+						}
+					],
+					"lv3": [
+						{
+							"ItemID": 2,
+							"ItemNum": 5000
+						},
+						{
+							"ItemID": 110161,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111001,
+							"ItemNum": 6
+						}
+					],
+					"lv4": [
+						{
+							"ItemID": 2,
+							"ItemNum": 10000
+						},
+						{
+							"ItemID": 110162,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111002,
+							"ItemNum": 3
+						}
+					],
+					"lv5": [
+						{
+							"ItemID": 2,
+							"ItemNum": 20000
+						},
+						{
+							"ItemID": 110162,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 111002,
+							"ItemNum": 4
+						}
+					],
+					"lv6": [
+						{
+							"ItemID": 2,
+							"ItemNum": 30000
+						},
+						{
+							"ItemID": 110162,
+							"ItemNum": 7
+						},
+						{
+							"ItemID": 111002,
+							"ItemNum": 6
+						}
+					],
+					"lv7": [
+						{
+							"ItemID": 2,
+							"ItemNum": 45000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111003,
+							"ItemNum": 3
+						}
+					],
+					"lv8": [
+						{
+							"ItemID": 2,
+							"ItemNum": 80000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 110502,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 111003,
+							"ItemNum": 4
+						}
+					],
+					"lv9": [
+						{
+							"ItemID": 2,
+							"ItemNum": 160000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 8
+						},
+						{
+							"ItemID": 241,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 110502,
+							"ItemNum": 1
+						}
+					],
+					"lv10": [
+						{
+							"ItemID": 2,
+							"ItemNum": 300000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 14
+						},
+						{
+							"ItemID": 241,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 110502,
+							"ItemNum": 1
+						}
+					]
+				}
+			},
+			{
+				"name": "弹奏银河的讯息",
+				"tag": "强化",
+				"type": "天赋",
+				"description": "我方目标攻击敌方时，耀嘉音获得1个【切分音】，每个【切分音】使我方全体目标普攻造成的伤害提高****1[f1]%****，该效果持续**2[i]**回合，自身每回合开始时持续回合数减1。最多可获得**3[i]**个【切分音】。",
+				"regen": 0,
+				"er": 0,
+				"break": [
+					0,
+					0,
+					0
+				],
+				"icon": "spriteoutput/skillicons/avatar/1515/SkillIcon_1515_Passive.png",
+				"shortIcon": "SkillIcon_1515_Passive",
+				"id": "151504",
+				"params": {
+					"lv1": [
+						0.025,
+						3,
+						10
+					],
+					"lv2": [
+						0.0275,
+						3,
+						10
+					],
+					"lv3": [
+						0.03,
+						3,
+						10
+					],
+					"lv4": [
+						0.0325,
+						3,
+						10
+					],
+					"lv5": [
+						0.035,
+						3,
+						10
+					],
+					"lv6": [
+						0.0375,
+						3,
+						10
+					],
+					"lv7": [
+						0.040625002,
+						3,
+						10
+					],
+					"lv8": [
+						0.04375,
+						3,
+						10
+					],
+					"lv9": [
+						0.046875,
+						3,
+						10
+					],
+					"lv10": [
+						0.05,
+						3,
+						10
+					],
+					"lv11": [
+						0.052500002,
+						3,
+						10
+					],
+					"lv12": [
+						0.055,
+						3,
+						10
+					],
+					"lv13": [
+						0.0575,
+						3,
+						10
+					],
+					"lv14": [
+						0.06,
+						3,
+						10
+					],
+					"lv15": [
+						0.0625,
+						3,
+						10
+					]
+				},
+				"state": 0,
+				"slot": "talent",
+				"kind": "talent",
+				"trigger": "SkillP01",
+				"promotion": {
+					"lv1": [],
+					"lv2": [
+						{
+							"ItemID": 2,
+							"ItemNum": 2500
+						},
+						{
+							"ItemID": 111001,
+							"ItemNum": 3
+						}
+					],
+					"lv3": [
+						{
+							"ItemID": 2,
+							"ItemNum": 5000
+						},
+						{
+							"ItemID": 110161,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111001,
+							"ItemNum": 6
+						}
+					],
+					"lv4": [
+						{
+							"ItemID": 2,
+							"ItemNum": 10000
+						},
+						{
+							"ItemID": 110162,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111002,
+							"ItemNum": 3
+						}
+					],
+					"lv5": [
+						{
+							"ItemID": 2,
+							"ItemNum": 20000
+						},
+						{
+							"ItemID": 110162,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 111002,
+							"ItemNum": 4
+						}
+					],
+					"lv6": [
+						{
+							"ItemID": 2,
+							"ItemNum": 30000
+						},
+						{
+							"ItemID": 110162,
+							"ItemNum": 7
+						},
+						{
+							"ItemID": 111002,
+							"ItemNum": 6
+						}
+					],
+					"lv7": [
+						{
+							"ItemID": 2,
+							"ItemNum": 45000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111003,
+							"ItemNum": 3
+						}
+					],
+					"lv8": [
+						{
+							"ItemID": 2,
+							"ItemNum": 80000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 110502,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 111003,
+							"ItemNum": 4
+						}
+					],
+					"lv9": [
+						{
+							"ItemID": 2,
+							"ItemNum": 160000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 8
+						},
+						{
+							"ItemID": 241,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 110502,
+							"ItemNum": 1
+						}
+					],
+					"lv10": [
+						{
+							"ItemID": 2,
+							"ItemNum": 300000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 14
+						},
+						{
+							"ItemID": 241,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 110502,
+							"ItemNum": 1
+						}
+					]
+				}
+			},
+			{
+				"name": "零号连线",
+				"tag": "强化",
+				"type": "天赋",
+				"description": "队伍中包含艾莲时：\n耀嘉音施放终结技后，解除艾莲的**控制类负面状态**，随后触发**【零号连线】**，自动施放1次【高歌，倾落华彩】，再立即触发艾莲的【利齿修剪法】，使艾莲额外获得1点【咬合力】。该次【利齿修剪法】的攻击结束后，再触发1次艾莲的【冰海潜游式】。\n艾莲施放终结技后，解除耀嘉音的**控制类负面状态**，随后触发**【零号连线】**，自动施放1次【冰海潜游式】，再立即触发耀嘉音的【共舞，跃动轻音】，随后使耀嘉音获得1个可插入施放终结技的**额外回合**。\n队伍中不包含艾莲时：耀嘉音施放终结技后额外恢复**1[i]**点能量。",
+				"regen": 0,
+				"er": 0,
+				"break": [
+					0,
+					0,
+					0
+				],
+				"icon": "spriteoutput/skillicons/avatar/1515/SkillIcon_1515_Passive.png",
+				"shortIcon": "SkillIcon_1515_Passive",
+				"id": "151505",
+				"params": {
+					"lv1": [
+						40
+					],
+					"lv2": [
+						40
+					],
+					"lv3": [
+						40
+					],
+					"lv4": [
+						40
+					],
+					"lv5": [
+						40
+					],
+					"lv6": [
+						40
+					],
+					"lv7": [
+						40
+					],
+					"lv8": [
+						40
+					],
+					"lv9": [
+						40
+					],
+					"lv10": [
+						40
+					],
+					"lv11": [
+						40
+					],
+					"lv12": [
+						40
+					],
+					"lv13": [
+						40
+					],
+					"lv14": [
+						40
+					],
+					"lv15": [
+						40
+					]
+				},
+				"state": 0,
+				"slot": "talent",
+				"kind": "talent",
+				"trigger": "SkillP02",
+				"promotion": {
+					"lv1": [],
+					"lv2": [
+						{
+							"ItemID": 2,
+							"ItemNum": 2500
+						},
+						{
+							"ItemID": 111001,
+							"ItemNum": 3
+						}
+					],
+					"lv3": [
+						{
+							"ItemID": 2,
+							"ItemNum": 5000
+						},
+						{
+							"ItemID": 110161,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111001,
+							"ItemNum": 6
+						}
+					],
+					"lv4": [
+						{
+							"ItemID": 2,
+							"ItemNum": 10000
+						},
+						{
+							"ItemID": 110162,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111002,
+							"ItemNum": 3
+						}
+					],
+					"lv5": [
+						{
+							"ItemID": 2,
+							"ItemNum": 20000
+						},
+						{
+							"ItemID": 110162,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 111002,
+							"ItemNum": 4
+						}
+					],
+					"lv6": [
+						{
+							"ItemID": 2,
+							"ItemNum": 30000
+						},
+						{
+							"ItemID": 110162,
+							"ItemNum": 7
+						},
+						{
+							"ItemID": 111002,
+							"ItemNum": 6
+						}
+					],
+					"lv7": [
+						{
+							"ItemID": 2,
+							"ItemNum": 45000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111003,
+							"ItemNum": 3
+						}
+					],
+					"lv8": [
+						{
+							"ItemID": 2,
+							"ItemNum": 80000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 110502,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 111003,
+							"ItemNum": 4
+						}
+					],
+					"lv9": [
+						{
+							"ItemID": 2,
+							"ItemNum": 160000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 8
+						},
+						{
+							"ItemID": 241,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 110502,
+							"ItemNum": 1
+						}
+					],
+					"lv10": [
+						{
+							"ItemID": 2,
+							"ItemNum": 300000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 14
+						},
+						{
+							"ItemID": 241,
+							"ItemNum": 1
+						},
+						{
+							"ItemID": 110502,
+							"ItemNum": 1
+						}
+					]
+				}
+			},
+			{
+				"name": "攻击",
+				"tag": "",
+				"type": "",
+				"description": "攻击敌人，进入战斗后削弱敌方目标对应属性韧性。",
+				"regen": 0,
+				"er": 0,
+				"break": [
+					30,
+					0,
+					0
+				],
+				"icon": "spriteoutput/skillicons/avatar/1515/SkillIcon_1515_Normal.png",
+				"shortIcon": "SkillIcon_1515_Normal",
+				"id": "151506",
+				"params": {
+					"lv1": []
+				},
+				"state": 0,
+				"slot": "mazeAttack",
+				"kind": "mazeAttack",
+				"trigger": ""
+			},
+			{
+				"name": "游梦序曲",
+				"tag": "辅助",
+				"type": "秘技",
+				"description": "使用秘技后，使下一次战斗开始时自动触发1次战技，此次触发不消耗战技点。",
+				"regen": 0,
+				"er": 0,
+				"break": [
+					0,
+					0,
+					0
+				],
+				"icon": "spriteoutput/skillicons/avatar/1515/SkillIcon_1515_Maze.png",
+				"shortIcon": "SkillIcon_1515_Maze",
+				"id": "151507",
+				"params": {
+					"lv1": [
+						20
+					]
+				},
+				"state": 0,
+				"slot": "technique",
+				"kind": "technique",
+				"trigger": "SkillMaze"
+			},
+			{
+				"name": "高歌，倾落华彩",
+				"tag": "群攻",
+				"type": "普攻",
+				"description": "对敌方全体造成等同于耀嘉音****1[i]%****攻击力的量子属性伤害。",
+				"regen": 30,
+				"er": 0,
+				"break": [
+					0,
+					60,
+					0
+				],
+				"icon": "spriteoutput/skillicons/avatar/1515/SkillIcon_1515_Normal02.png",
+				"shortIcon": "SkillIcon_1515_Normal02",
+				"id": "151508",
+				"params": {
+					"lv1": [
+						0.8
+					],
+					"lv2": [
+						0.96
+					],
+					"lv3": [
+						1.12
+					],
+					"lv4": [
+						1.28
+					],
+					"lv5": [
+						1.44
+					],
+					"lv6": [
+						1.6
+					],
+					"lv7": [
+						1.76
+					],
+					"lv8": [
+						1.92
+					],
+					"lv9": [
+						2.08
+					],
+					"lv10": [
+						2.24
+					]
+				},
+				"state": 1,
+				"slot": "basic",
+				"kind": "basic",
+				"trigger": "Skill11",
+				"promotion": {
+					"lv1": [],
+					"lv2": [
+						{
+							"ItemID": 2,
+							"ItemNum": 5000
+						},
+						{
+							"ItemID": 110161,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111001,
+							"ItemNum": 6
+						}
+					],
+					"lv3": [
+						{
+							"ItemID": 2,
+							"ItemNum": 10000
+						},
+						{
+							"ItemID": 110162,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111002,
+							"ItemNum": 3
+						}
+					],
+					"lv4": [
+						{
+							"ItemID": 2,
+							"ItemNum": 20000
+						},
+						{
+							"ItemID": 110162,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 111002,
+							"ItemNum": 4
+						}
+					],
+					"lv5": [
+						{
+							"ItemID": 2,
+							"ItemNum": 45000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111003,
+							"ItemNum": 3
+						}
+					],
+					"lv6": [
+						{
+							"ItemID": 2,
+							"ItemNum": 160000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 8
+						},
+						{
+							"ItemID": 111003,
+							"ItemNum": 4
+						}
+					]
+				}
+			},
+			{
+				"name": "高歌，倾落华彩",
+				"tag": "群攻",
+				"type": "普攻",
+				"description": "",
+				"regen": 30,
+				"er": 0,
+				"break": [
+					0,
+					60,
+					0
+				],
+				"icon": "spriteoutput/skillicons/avatar/1515/SkillIcon_1515_Normal.png",
+				"shortIcon": "SkillIcon_1515_Normal",
+				"id": "151510",
+				"params": {
+					"lv1": [],
+					"lv2": [],
+					"lv3": [],
+					"lv4": [],
+					"lv5": [],
+					"lv6": [],
+					"lv7": [],
+					"lv8": [],
+					"lv9": [],
+					"lv10": []
+				},
+				"state": 2,
+				"slot": "basic",
+				"kind": "basic",
+				"trigger": "Skill12",
+				"hidden": true,
+				"promotion": {
+					"lv1": [],
+					"lv2": [
+						{
+							"ItemID": 2,
+							"ItemNum": 5000
+						},
+						{
+							"ItemID": 110161,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111001,
+							"ItemNum": 6
+						}
+					],
+					"lv3": [
+						{
+							"ItemID": 2,
+							"ItemNum": 10000
+						},
+						{
+							"ItemID": 110162,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111002,
+							"ItemNum": 3
+						}
+					],
+					"lv4": [
+						{
+							"ItemID": 2,
+							"ItemNum": 20000
+						},
+						{
+							"ItemID": 110162,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 111002,
+							"ItemNum": 4
+						}
+					],
+					"lv5": [
+						{
+							"ItemID": 2,
+							"ItemNum": 45000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111003,
+							"ItemNum": 3
+						}
+					],
+					"lv6": [
+						{
+							"ItemID": 2,
+							"ItemNum": 160000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 8
+						},
+						{
+							"ItemID": 111003,
+							"ItemNum": 4
+						}
+					]
+				}
+			},
+			{
+				"name": "共舞，跃动轻音",
+				"tag": "扩散",
+				"type": "普攻",
+				"description": "对指定敌方单体造成等同于耀嘉音****1[i]%****攻击力的量子属性伤害，对相邻目标造成等同于耀嘉音****2[i]%****攻击力的量子属性伤害。",
+				"regen": 10,
+				"er": 0,
+				"break": [
+					60,
+					0,
+					30
+				],
+				"icon": "spriteoutput/skillicons/avatar/1515/SkillIcon_1515_Normal.png",
+				"shortIcon": "SkillIcon_1515_Normal",
+				"id": "151512",
+				"params": {
+					"lv1": [
+						0.9,
+						0.45
+					],
+					"lv2": [
+						1.08,
+						0.54
+					],
+					"lv3": [
+						1.26,
+						0.63
+					],
+					"lv4": [
+						1.44,
+						0.72
+					],
+					"lv5": [
+						1.62,
+						0.81
+					],
+					"lv6": [
+						1.8,
+						0.9
+					],
+					"lv7": [
+						1.98,
+						0.99
+					],
+					"lv8": [
+						2.16,
+						1.08
+					],
+					"lv9": [
+						2.34,
+						1.17
+					],
+					"lv10": [
+						2.52,
+						1.26
+					]
+				},
+				"state": 3,
+				"slot": "basic",
+				"kind": "basic",
+				"trigger": "Skill13",
+				"promotion": {
+					"lv1": [],
+					"lv2": [
+						{
+							"ItemID": 2,
+							"ItemNum": 5000
+						},
+						{
+							"ItemID": 110161,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111001,
+							"ItemNum": 6
+						}
+					],
+					"lv3": [
+						{
+							"ItemID": 2,
+							"ItemNum": 10000
+						},
+						{
+							"ItemID": 110162,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111002,
+							"ItemNum": 3
+						}
+					],
+					"lv4": [
+						{
+							"ItemID": 2,
+							"ItemNum": 20000
+						},
+						{
+							"ItemID": 110162,
+							"ItemNum": 5
+						},
+						{
+							"ItemID": 111002,
+							"ItemNum": 4
+						}
+					],
+					"lv5": [
+						{
+							"ItemID": 2,
+							"ItemNum": 45000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 3
+						},
+						{
+							"ItemID": 111003,
+							"ItemNum": 3
+						}
+					],
+					"lv6": [
+						{
+							"ItemID": 2,
+							"ItemNum": 160000
+						},
+						{
+							"ItemID": 110163,
+							"ItemNum": 8
+						},
+						{
+							"ItemID": 111003,
+							"ItemNum": 4
+						}
+					]
+				}
+			}
+		],
+		"skillStates": {
+			"max": 3,
+			"userFacing": true,
+			"layers": [
+				{
+					"state": 0,
+					"skills": [
+						"151501",
+						"151502",
+						"151503",
+						"151504",
+						"151505",
+						"151507",
+						"151506"
+					],
+					"hidden": false
+				},
+				{
+					"state": 1,
+					"skills": [
+						"151508"
+					],
+					"hidden": false
+				},
+				{
+					"state": 2,
+					"skills": [
+						"151510"
+					],
+					"hidden": true
+				},
+				{
+					"state": 3,
+					"skills": [
+						"151512"
+					],
+					"hidden": false
+				}
+			],
+			"resolved": {
+				"0": [
+					"151501",
+					"151502",
+					"151503",
+					"151504",
+					"151505",
+					"151507",
+					"151506"
+				],
+				"1": [
+					"151508",
+					"151502",
+					"151503",
+					"151504",
+					"151505",
+					"151507",
+					"151506"
+				],
+				"2": [
+					"151510",
+					"151502",
+					"151503",
+					"151504",
+					"151505",
+					"151507",
+					"151506"
+				],
+				"3": [
+					"151512",
+					"151502",
+					"151503",
+					"151504",
+					"151505",
+					"151507",
+					"151506"
+				]
+			},
+			"forms": [
+				{
+					"index": 0,
+					"level": 0,
+					"skills": [
+						"151501",
+						"151502",
+						"151503",
+						"151504",
+						"151505",
+						"151507",
+						"151506"
+					],
+					"changed": []
+				},
+				{
+					"index": 1,
+					"level": 1,
+					"skills": [
+						"151508",
+						"151502",
+						"151503",
+						"151504",
+						"151505",
+						"151507",
+						"151506"
+					],
+					"changed": [
+						"basic"
+					]
+				},
+				{
+					"index": 2,
+					"level": 3,
+					"skills": [
+						"151512",
+						"151502",
+						"151503",
+						"151504",
+						"151505",
+						"151507",
+						"151506"
+					],
+					"changed": [
+						"basic"
+					]
+				}
+			]
 		},
-		"promotion": {},
-		"treePromotion": {},
-		"maxPromo": {},
+		"promos": {
+			"basicPromo": {
+				"2": 240000,
+				"110161": 3,
+				"110162": 8,
+				"110163": 11,
+				"111001": 6,
+				"111002": 7,
+				"111003": 7
+			},
+			"skillPromo": {
+				"2": 652500,
+				"241": 2,
+				"110161": 3,
+				"110162": 15,
+				"110163": 30,
+				"110502": 3,
+				"111001": 9,
+				"111002": 13,
+				"111003": 7
+			},
+			"ultPromo": {
+				"2": 652500,
+				"241": 2,
+				"110161": 3,
+				"110162": 15,
+				"110163": 30,
+				"110502": 3,
+				"111001": 9,
+				"111002": 13,
+				"111003": 7
+			},
+			"talentPromo": {
+				"2": 652500,
+				"241": 2,
+				"110161": 3,
+				"110162": 15,
+				"110163": 30,
+				"110502": 3,
+				"111001": 9,
+				"111002": 13,
+				"111003": 7
+			}
+		},
+		"promotion": {
+			"2": 308000,
+			"110443": 65,
+			"111001": 15,
+			"111002": 15,
+			"111003": 15
+		},
+		"treePromotion": {
+			"2": 802500,
+			"241": 2,
+			"110161": 6,
+			"110162": 16,
+			"110163": 38,
+			"110502": 3,
+			"111001": 8,
+			"111002": 10,
+			"111003": 30
+		},
+		"maxPromo": {
+			"2": 3308000,
+			"241": 8,
+			"110161": 18,
+			"110162": 69,
+			"110163": 139,
+			"110443": 65,
+			"110502": 12,
+			"111001": 56,
+			"111002": 71,
+			"111003": 73
+		},
 		"exp": 5794060,
 		"outfits": [],
-		"tree": [],
+		"tree": [
+			{
+				"name": "旋足，跃动轻音",
+				"description": "对指定敌方单体造成等同于耀嘉音****1[i]%****攻击力的量子属性伤害。",
+				"avatar": 1515,
+				"type": 2,
+				"pos": {
+					"point": "01",
+					"prePoint": []
+				},
+				"icon": "spriteoutput/skillicons/avatar/1515/SkillIcon_1515_Normal.png",
+				"shortIcon": "SkillIcon_1515_Normal",
+				"promotion": {
+					"2": 240000,
+					"110161": 3,
+					"110162": 8,
+					"110163": 11,
+					"111001": 6,
+					"111002": 7,
+					"111003": 7
+				},
+				"params": [
+					1.4
+				],
+				"requiredLevel": 0,
+				"requiredPromotion": 6,
+				"status": [],
+				"baseSkill": [
+					151501,
+					151508,
+					151510,
+					151512
+				],
+				"id": "1515001"
+			},
+			{
+				"name": "虹光为你闪耀",
+				"description": "使我方全体目标攻击力提高，提高数值相当于耀嘉音攻击力的****1[i]%****+****3[i]****点，同时使耀嘉音普攻强化为【高歌，倾落华彩】，持续**2[i]**回合，自身每回合开始时持续回合数减1。",
+				"avatar": 1515,
+				"type": 2,
+				"pos": {
+					"point": "02",
+					"prePoint": []
+				},
+				"icon": "spriteoutput/skillicons/avatar/1515/SkillIcon_1515_BP.png",
+				"shortIcon": "SkillIcon_1515_BP",
+				"promotion": {
+					"2": 652500,
+					"241": 2,
+					"110161": 3,
+					"110162": 15,
+					"110163": 30,
+					"110502": 3,
+					"111001": 9,
+					"111002": 13,
+					"111003": 7
+				},
+				"params": [
+					0.3,
+					3,
+					375
+				],
+				"requiredLevel": 0,
+				"requiredPromotion": 6,
+				"status": [],
+				"baseSkill": [
+					151502
+				],
+				"id": "1515002"
+			},
+			{
+				"name": "星夜的安可曲",
+				"description": "展开结界，并对敌方全体造成等同于耀嘉音****1[i]%****攻击力的量子属性伤害。结界持续**2[i]**回合，自身每回合开始时结界持续回合数减1。结界持续期间，使敌方全体受到的伤害提高****3[i]%****，我方角色施放普攻攻击敌方后，耀嘉音对本次普攻击中的目标造成1次等同于耀嘉音****4[i]%****攻击力的量子属性**附加伤害**。",
+				"avatar": 1515,
+				"type": 2,
+				"pos": {
+					"point": "03",
+					"prePoint": []
+				},
+				"icon": "spriteoutput/skillicons/avatar/1515/SkillIcon_1515_Ultra.png",
+				"shortIcon": "SkillIcon_1515_Ultra",
+				"promotion": {
+					"2": 652500,
+					"241": 2,
+					"110161": 3,
+					"110162": 15,
+					"110163": 30,
+					"110502": 3,
+					"111001": 9,
+					"111002": 13,
+					"111003": 7
+				},
+				"params": [
+					4,
+					4,
+					0.4,
+					0.5
+				],
+				"requiredLevel": 0,
+				"requiredPromotion": 6,
+				"status": [],
+				"baseSkill": [
+					151503
+				],
+				"id": "1515003"
+			},
+			{
+				"name": "弹奏银河的讯息",
+				"description": "我方目标攻击敌方时，耀嘉音获得1个【切分音】，每个【切分音】使我方全体目标普攻造成的伤害提高****1[f1]%****，该效果持续**2[i]**回合，自身每回合开始时持续回合数减1。最多可获得**3[i]**个【切分音】。",
+				"avatar": 1515,
+				"type": 2,
+				"pos": {
+					"point": "04",
+					"prePoint": []
+				},
+				"icon": "spriteoutput/skillicons/avatar/1515/SkillIcon_1515_Passive.png",
+				"shortIcon": "SkillIcon_1515_Passive",
+				"promotion": {
+					"2": 652500,
+					"241": 2,
+					"110161": 3,
+					"110162": 15,
+					"110163": 30,
+					"110502": 3,
+					"111001": 9,
+					"111002": 13,
+					"111003": 7
+				},
+				"params": [
+					0.0625,
+					3,
+					10
+				],
+				"requiredLevel": 0,
+				"requiredPromotion": 6,
+				"status": [],
+				"baseSkill": [
+					151504,
+					151505
+				],
+				"id": "1515004"
+			},
+			{
+				"name": "游梦序曲",
+				"description": "使用秘技后，使下一次战斗开始时自动触发1次战技，此次触发不消耗战技点。",
+				"avatar": 1515,
+				"type": 2,
+				"pos": {
+					"point": "05",
+					"prePoint": []
+				},
+				"icon": "spriteoutput/skillicons/avatar/1515/SkillIcon_1515_Maze.png",
+				"shortIcon": "SkillIcon_1515_Maze",
+				"promotion": {},
+				"params": [
+					20
+				],
+				"requiredLevel": 0,
+				"requiredPromotion": 0,
+				"status": [],
+				"baseSkill": [
+					151507
+				],
+				"id": "1515007"
+			},
+			{
+				"name": "幻想音阶",
+				"description": "暴击率提高**50%**。耀嘉音的攻击力大于**2000**时，每超过**200**点攻击力可使自身暴击伤害提高**20%**，最多提高**200%**。",
+				"avatar": 1515,
+				"type": 3,
+				"pos": {
+					"point": "06",
+					"prePoint": []
+				},
+				"icon": "spriteoutput/skillicons/avatar/1515/SkillIcon_1515_SkillTree1.png",
+				"shortIcon": "SkillIcon_1515_SkillTree1",
+				"promotion": {
+					"2": 5000,
+					"110161": 3,
+					"110502": 1
+				},
+				"params": [
+					0.5,
+					2000,
+					200,
+					0.2,
+					2
+				],
+				"requiredLevel": 0,
+				"requiredPromotion": 2,
+				"status": [],
+				"baseSkill": [],
+				"id": "1515101"
+			},
+			{
+				"name": "鎏金乐章",
+				"description": "施放【高歌，倾落华彩】时额外恢复**10**点能量。",
+				"avatar": 1515,
+				"type": 3,
+				"pos": {
+					"point": "07",
+					"prePoint": []
+				},
+				"icon": "spriteoutput/skillicons/avatar/1515/SkillIcon_1515_SkillTree2.png",
+				"shortIcon": "SkillIcon_1515_SkillTree2",
+				"promotion": {
+					"2": 20000,
+					"241": 1,
+					"110162": 5,
+					"110502": 1
+				},
+				"params": [
+					10
+				],
+				"requiredLevel": 0,
+				"requiredPromotion": 4,
+				"status": [],
+				"baseSkill": [],
+				"id": "1515102"
+			},
+			{
+				"name": "不夜巡演",
+				"description": "我方目标施放普攻时，耀嘉音额外获得**1**个【切分音】，拥有【切分音】时，我方全体目标造成的伤害提高**40%**。",
+				"avatar": 1515,
+				"type": 3,
+				"pos": {
+					"point": "08",
+					"prePoint": []
+				},
+				"icon": "spriteoutput/skillicons/avatar/1515/SkillIcon_1515_SkillTree3.png",
+				"shortIcon": "SkillIcon_1515_SkillTree3",
+				"promotion": {
+					"2": 160000,
+					"241": 1,
+					"110163": 8,
+					"110502": 1
+				},
+				"params": [
+					0.4,
+					1
+				],
+				"requiredLevel": 0,
+				"requiredPromotion": 6,
+				"status": [],
+				"baseSkill": [],
+				"id": "1515103"
+			},
+			{
+				"name": "伤害强化•量子",
+				"description": "",
+				"avatar": 1515,
+				"type": 1,
+				"pos": {
+					"point": "09",
+					"prePoint": []
+				},
+				"icon": "spriteoutput/ui/avatar/icon/IconQuantumAddedRatio.png",
+				"shortIcon": "IconQuantumAddedRatio",
+				"promotion": {
+					"2": 2500,
+					"111001": 2
+				},
+				"params": [],
+				"requiredLevel": 1,
+				"requiredPromotion": 0,
+				"status": [
+					{
+						"PropertyType": "QuantumAddedRatio",
+						"Value": 0.032
+					}
+				],
+				"baseSkill": [],
+				"id": "1515201"
+			},
+			{
+				"name": "攻击强化",
+				"description": "",
+				"avatar": 1515,
+				"type": 1,
+				"pos": {
+					"point": "10",
+					"prePoint": [
+						1515101
+					]
+				},
+				"icon": "spriteoutput/ui/avatar/icon/IconAttack.png",
+				"shortIcon": "IconAttack",
+				"promotion": {
+					"2": 5000,
+					"110161": 3,
+					"111001": 6
+				},
+				"params": [],
+				"requiredLevel": 0,
+				"requiredPromotion": 2,
+				"status": [
+					{
+						"PropertyType": "AttackAddedRatio",
+						"Value": 0.04
+					}
+				],
+				"baseSkill": [],
+				"id": "1515202"
+			},
+			{
+				"name": "伤害强化•量子",
+				"description": "",
+				"avatar": 1515,
+				"type": 1,
+				"pos": {
+					"point": "11",
+					"prePoint": [
+						1515202
+					]
+				},
+				"icon": "spriteoutput/ui/avatar/icon/IconQuantumAddedRatio.png",
+				"shortIcon": "IconQuantumAddedRatio",
+				"promotion": {
+					"2": 10000,
+					"110162": 3,
+					"111002": 3
+				},
+				"params": [],
+				"requiredLevel": 0,
+				"requiredPromotion": 3,
+				"status": [
+					{
+						"PropertyType": "QuantumAddedRatio",
+						"Value": 0.032
+					}
+				],
+				"baseSkill": [],
+				"id": "1515203"
+			},
+			{
+				"name": "速度强化",
+				"description": "",
+				"avatar": 1515,
+				"type": 1,
+				"pos": {
+					"point": "12",
+					"prePoint": [
+						1515201
+					]
+				},
+				"icon": "spriteoutput/ui/avatar/icon/IconSpeed.png",
+				"shortIcon": "IconSpeed",
+				"promotion": {
+					"2": 10000,
+					"110162": 3,
+					"111002": 3
+				},
+				"params": [],
+				"requiredLevel": 0,
+				"requiredPromotion": 3,
+				"status": [
+					{
+						"PropertyType": "SpeedDelta",
+						"Value": 2
+					}
+				],
+				"baseSkill": [],
+				"id": "1515204"
+			},
+			{
+				"name": "伤害强化•量子",
+				"description": "",
+				"avatar": 1515,
+				"type": 1,
+				"pos": {
+					"point": "13",
+					"prePoint": [
+						1515102
+					]
+				},
+				"icon": "spriteoutput/ui/avatar/icon/IconQuantumAddedRatio.png",
+				"shortIcon": "IconQuantumAddedRatio",
+				"promotion": {
+					"2": 20000,
+					"110162": 5,
+					"111002": 4
+				},
+				"params": [],
+				"requiredLevel": 0,
+				"requiredPromotion": 4,
+				"status": [
+					{
+						"PropertyType": "QuantumAddedRatio",
+						"Value": 0.048
+					}
+				],
+				"baseSkill": [],
+				"id": "1515205"
+			},
+			{
+				"name": "攻击强化",
+				"description": "",
+				"avatar": 1515,
+				"type": 1,
+				"pos": {
+					"point": "14",
+					"prePoint": [
+						1515205
+					]
+				},
+				"icon": "spriteoutput/ui/avatar/icon/IconAttack.png",
+				"shortIcon": "IconAttack",
+				"promotion": {
+					"2": 45000,
+					"110163": 3,
+					"111003": 3
+				},
+				"params": [],
+				"requiredLevel": 0,
+				"requiredPromotion": 5,
+				"status": [
+					{
+						"PropertyType": "AttackAddedRatio",
+						"Value": 0.06
+					}
+				],
+				"baseSkill": [],
+				"id": "1515206"
+			},
+			{
+				"name": "伤害强化•量子",
+				"description": "",
+				"avatar": 1515,
+				"type": 1,
+				"pos": {
+					"point": "15",
+					"prePoint": [
+						1515201
+					]
+				},
+				"icon": "spriteoutput/ui/avatar/icon/IconQuantumAddedRatio.png",
+				"shortIcon": "IconQuantumAddedRatio",
+				"promotion": {
+					"2": 45000,
+					"110163": 3,
+					"111003": 3
+				},
+				"params": [],
+				"requiredLevel": 0,
+				"requiredPromotion": 5,
+				"status": [
+					{
+						"PropertyType": "QuantumAddedRatio",
+						"Value": 0.048
+					}
+				],
+				"baseSkill": [],
+				"id": "1515207"
+			},
+			{
+				"name": "速度强化",
+				"description": "",
+				"avatar": 1515,
+				"type": 1,
+				"pos": {
+					"point": "16",
+					"prePoint": [
+						1515103
+					]
+				},
+				"icon": "spriteoutput/ui/avatar/icon/IconSpeed.png",
+				"shortIcon": "IconSpeed",
+				"promotion": {
+					"2": 160000,
+					"110163": 8,
+					"111003": 8
+				},
+				"params": [],
+				"requiredLevel": 0,
+				"requiredPromotion": 6,
+				"status": [
+					{
+						"PropertyType": "SpeedDelta",
+						"Value": 3
+					}
+				],
+				"baseSkill": [],
+				"id": "1515208"
+			},
+			{
+				"name": "攻击强化",
+				"description": "",
+				"avatar": 1515,
+				"type": 1,
+				"pos": {
+					"point": "17",
+					"prePoint": [
+						1515208
+					]
+				},
+				"icon": "spriteoutput/ui/avatar/icon/IconAttack.png",
+				"shortIcon": "IconAttack",
+				"promotion": {
+					"2": 160000,
+					"110163": 8,
+					"111003": 8
+				},
+				"params": [],
+				"requiredLevel": 75,
+				"requiredPromotion": 0,
+				"status": [
+					{
+						"PropertyType": "AttackAddedRatio",
+						"Value": 0.08
+					}
+				],
+				"baseSkill": [],
+				"id": "1515209"
+			},
+			{
+				"name": "伤害强化•量子",
+				"description": "",
+				"avatar": 1515,
+				"type": 1,
+				"pos": {
+					"point": "18",
+					"prePoint": [
+						1515208
+					]
+				},
+				"icon": "spriteoutput/ui/avatar/icon/IconQuantumAddedRatio.png",
+				"shortIcon": "IconQuantumAddedRatio",
+				"promotion": {
+					"2": 160000,
+					"110163": 8,
+					"111003": 8
+				},
+				"params": [],
+				"requiredLevel": 80,
+				"requiredPromotion": 0,
+				"status": [
+					{
+						"PropertyType": "QuantumAddedRatio",
+						"Value": 0.064
+					}
+				],
+				"baseSkill": [],
+				"id": "1515210"
+			}
+		],
 		"ranks": [
 			{
 				"name": "用鼓点，让群星律动",
@@ -205476,7 +210255,247 @@
 				"id": "151506"
 			}
 		],
-		"statsArray": [],
+		"statsArray": [
+			{
+				"HPBase": 168.96,
+				"HPAdd": 8.448,
+				"AttackBase": 89.76,
+				"AttackAdd": 4.488,
+				"DefenceBase": 62.7,
+				"DefenceAdd": 3.135,
+				"SpeedBase": 99,
+				"SpeedAdd": 0,
+				"AggroBase": 100,
+				"PromotionCostList": [
+					{
+						"ItemID": 2,
+						"ItemNum": 4000
+					},
+					{
+						"ItemID": 111001,
+						"ItemNum": 5
+					}
+				],
+				"MaxLevel": 20
+			},
+			{
+				"HPBase": 236.544,
+				"HPAdd": 8.448,
+				"AttackBase": 125.664,
+				"AttackAdd": 4.488,
+				"DefenceBase": 87.78,
+				"DefenceAdd": 3.135,
+				"SpeedBase": 99,
+				"SpeedAdd": 0,
+				"AggroBase": 100,
+				"PromotionCostList": [
+					{
+						"ItemID": 2,
+						"ItemNum": 8000
+					},
+					{
+						"ItemID": 111001,
+						"ItemNum": 10
+					}
+				],
+				"MaxLevel": 30
+			},
+			{
+				"HPBase": 304.128,
+				"HPAdd": 8.448,
+				"AttackBase": 161.568,
+				"AttackAdd": 4.488,
+				"DefenceBase": 112.86,
+				"DefenceAdd": 3.135,
+				"SpeedBase": 99,
+				"SpeedAdd": 0,
+				"AggroBase": 100,
+				"PromotionCostList": [
+					{
+						"ItemID": 2,
+						"ItemNum": 16000
+					},
+					{
+						"ItemID": 111002,
+						"ItemNum": 6
+					},
+					{
+						"ItemID": 110443,
+						"ItemNum": 3
+					}
+				],
+				"MaxLevel": 40
+			},
+			{
+				"HPBase": 371.712,
+				"HPAdd": 8.448,
+				"AttackBase": 197.472,
+				"AttackAdd": 4.488,
+				"DefenceBase": 137.94,
+				"DefenceAdd": 3.135,
+				"SpeedBase": 99,
+				"SpeedAdd": 0,
+				"AggroBase": 100,
+				"PromotionCostList": [
+					{
+						"ItemID": 2,
+						"ItemNum": 40000
+					},
+					{
+						"ItemID": 111002,
+						"ItemNum": 9
+					},
+					{
+						"ItemID": 110443,
+						"ItemNum": 7
+					}
+				],
+				"MaxLevel": 50
+			},
+			{
+				"HPBase": 439.296,
+				"HPAdd": 8.448,
+				"AttackBase": 233.376,
+				"AttackAdd": 4.488,
+				"DefenceBase": 163.02,
+				"DefenceAdd": 3.135,
+				"SpeedBase": 99,
+				"SpeedAdd": 0,
+				"AggroBase": 100,
+				"PromotionCostList": [
+					{
+						"ItemID": 2,
+						"ItemNum": 80000
+					},
+					{
+						"ItemID": 111003,
+						"ItemNum": 6
+					},
+					{
+						"ItemID": 110443,
+						"ItemNum": 20
+					}
+				],
+				"MaxLevel": 60
+			},
+			{
+				"HPBase": 506.88,
+				"HPAdd": 8.448,
+				"AttackBase": 269.28,
+				"AttackAdd": 4.488,
+				"DefenceBase": 188.1,
+				"DefenceAdd": 3.135,
+				"SpeedBase": 99,
+				"SpeedAdd": 0,
+				"AggroBase": 100,
+				"PromotionCostList": [
+					{
+						"ItemID": 2,
+						"ItemNum": 160000
+					},
+					{
+						"ItemID": 111003,
+						"ItemNum": 9
+					},
+					{
+						"ItemID": 110443,
+						"ItemNum": 35
+					}
+				],
+				"MaxLevel": 70
+			},
+			{
+				"HPBase": 574.464,
+				"HPAdd": 8.448,
+				"AttackBase": 305.184,
+				"AttackAdd": 4.488,
+				"DefenceBase": 213.18,
+				"DefenceAdd": 3.135,
+				"SpeedBase": 99,
+				"SpeedAdd": 0,
+				"AggroBase": 100,
+				"PromotionCostList": [],
+				"MaxLevel": 80
+			}
+		],
+		"advancement": {
+			"lv0": [
+				{
+					"ItemID": 2,
+					"ItemNum": 4000
+				},
+				{
+					"ItemID": 111001,
+					"ItemNum": 5
+				}
+			],
+			"lv1": [
+				{
+					"ItemID": 2,
+					"ItemNum": 8000
+				},
+				{
+					"ItemID": 111001,
+					"ItemNum": 10
+				}
+			],
+			"lv2": [
+				{
+					"ItemID": 2,
+					"ItemNum": 16000
+				},
+				{
+					"ItemID": 111002,
+					"ItemNum": 6
+				},
+				{
+					"ItemID": 110443,
+					"ItemNum": 3
+				}
+			],
+			"lv3": [
+				{
+					"ItemID": 2,
+					"ItemNum": 40000
+				},
+				{
+					"ItemID": 111002,
+					"ItemNum": 9
+				},
+				{
+					"ItemID": 110443,
+					"ItemNum": 7
+				}
+			],
+			"lv4": [
+				{
+					"ItemID": 2,
+					"ItemNum": 80000
+				},
+				{
+					"ItemID": 111003,
+					"ItemNum": 6
+				},
+				{
+					"ItemID": 110443,
+					"ItemNum": 20
+				}
+			],
+			"lv5": [
+				{
+					"ItemID": 2,
+					"ItemNum": 160000
+				},
+				{
+					"ItemID": 111003,
+					"ItemNum": 9
+				},
+				{
+					"ItemID": 110443,
+					"ItemNum": 35
+				}
+			]
+		},
 		"id": "1515"
 	},
 	"8001": {

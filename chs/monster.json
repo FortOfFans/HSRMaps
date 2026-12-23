@@ -25411,13 +25411,13 @@
 				"attackType": "Normal",
 				"params": [
 					0,
-					0.25,
 					0.5,
+					0.75,
 					0.25,
 					0.25,
 					0.5,
 					0,
-					0.5,
+					0.75,
 					60,
 					0.007999999,
 					480,
@@ -25520,7 +25520,7 @@
 				"element": "Wind",
 				"attackType": "Normal",
 				"params": [
-					0
+					0.25
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -25537,7 +25537,7 @@
 				"attackType": "Normal",
 				"params": [
 					0.2,
-					0.2
+					0.1
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -92347,7 +92347,165 @@
 			"stanceCount": 1,
 			"type": "LittleBoss"
 		},
-		"skills": [],
+		"skills": [
+			{
+				"name": "猎食标记",
+				"tag": "单攻",
+				"type": "技能",
+				"description": "对指定我方单体角色造成少量量子属性伤害，并使其陷入1层<u>【堕神衰腐】</u>状态。",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					4.5
+				],
+				"spGain": 10,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401401"
+			},
+			{
+				"name": "饥饿的鸣响",
+				"tag": "群攻",
+				"type": "技能",
+				"description": "对我方全体造成量子属性伤害。",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					1.8
+				],
+				"spGain": 10,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401402"
+			},
+			{
+				"name": "宏观生态系统",
+				"tag": "强化",
+				"type": "技能",
+				"description": "吞噬【狂兽的胚芽】的力量，使自身造成的伤害提高，并回复生命值。",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					0.1,
+					2,
+					0.02,
+					5,
+					0.5
+				],
+				"spGain": 0,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401403"
+			},
+			{
+				"name": "万物于我之中",
+				"tag": "群攻",
+				"type": "技能",
+				"description": "对我方全体目标造成大量量子属性伤害，并大概率使我方全体陷入<u>【源质吞噬】</u>状态。",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					5,
+					0.1
+				],
+				"spGain": 20,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401404"
+			},
+			{
+				"name": "集群连带应激",
+				"tag": "天赋",
+				"type": "天赋",
+				"description": "仪式中受到攻击会使【狂兽的胚芽】行动提前，且【堕神之血】不受行动提前效果的影响。",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					0,
+					0.1,
+					0.05,
+					66
+				],
+				"spGain": 0,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401405"
+			},
+			{
+				"name": "兽瞳百相",
+				"tag": "天赋",
+				"type": "天赋",
+				"description": "每次行动后增加1个「贪饕之眼」，回合结束时「贪饕之眼」达到一定数量则立刻施放【万物于我之中】。获得【血脑屏障】时速度大幅提高。",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					0.7,
+					0.2,
+					0.75,
+					0.25,
+					1,
+					0.5,
+					0.3,
+					0,
+					0,
+					0
+				],
+				"spGain": 0,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401406"
+			},
+			{
+				"name": "胎儿之梦",
+				"tag": "天赋",
+				"type": "天赋",
+				"description": "【堕神之血】在场时，【狂兽的胚芽】的攻击会额外附加<u>【堕神衰腐】</u>和<u>【源质吞噬】</u>，【狂兽的胚芽】被击杀后会使【堕神之血】的生命值降低。受到攻击后会使【狂兽的胚芽】锁定发起攻击的角色。当我方全体角色陷入【幻身】状态时，战斗失败。",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					3,
+					2,
+					3,
+					0.02
+				],
+				"spGain": 0,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401407"
+			},
+			{
+				"name": "血脑屏障",
+				"tag": "天赋",
+				"type": "天赋",
+				"description": "当生命值降低到一定值时使自身获得【血脑屏障】，韧性无法被削减，并使自身受到所有伤害大幅降低，欢愉伤害破除【血脑屏障】的效率大幅提高。【血脑屏障】解除时自身受到大量伤害。",
+				"element": "Quantum",
+				"attackType": "Normal",
+				"params": [
+					0.3,
+					0.2,
+					0.98,
+					1
+				],
+				"spGain": 0,
+				"delay": 1,
+				"icon": "spriteoutput/skillicons/avatar/1001/SkillIcon_1001_Maze.png",
+				"shortIcon": "SkillIcon_1001_Maze",
+				"id": "503401408"
+			}
+		],
 		"resistance": [
 			{
 				"element": "Physical",
@@ -232470,13 +232628,13 @@
 				"attackType": "Normal",
 				"params": [
 					0,
-					0.25,
 					0.5,
+					0.75,
 					0.25,
 					0.25,
 					0.5,
 					0,
-					0.5,
+					0.75,
 					60,
 					0.007999999,
 					480,
@@ -232579,7 +232737,7 @@
 				"element": "Wind",
 				"attackType": "Normal",
 				"params": [
-					0
+					0.25
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -232596,7 +232754,7 @@
 				"attackType": "Normal",
 				"params": [
 					0.2,
-					0.2
+					0.1
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -232987,13 +233145,13 @@
 				"attackType": "Normal",
 				"params": [
 					0,
-					0.25,
 					0.5,
+					0.75,
 					0.25,
 					0.25,
 					0.5,
 					0,
-					0.5,
+					0.75,
 					60,
 					0.007999999,
 					480,
@@ -233096,7 +233254,7 @@
 				"element": "Wind",
 				"attackType": "Normal",
 				"params": [
-					0
+					0.25
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -233113,7 +233271,7 @@
 				"attackType": "Normal",
 				"params": [
 					0.2,
-					0.2
+					0.1
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -233504,13 +233662,13 @@
 				"attackType": "Normal",
 				"params": [
 					0,
-					0.25,
 					0.5,
+					0.75,
 					0.25,
 					0.25,
 					0.5,
 					0,
-					0.5,
+					0.75,
 					60,
 					0.007999999,
 					480,
@@ -233613,7 +233771,7 @@
 				"element": "Wind",
 				"attackType": "Normal",
 				"params": [
-					0
+					0.25
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -233630,7 +233788,7 @@
 				"attackType": "Normal",
 				"params": [
 					0.2,
-					0.2
+					0.1
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -234021,13 +234179,13 @@
 				"attackType": "Normal",
 				"params": [
 					0,
-					0.25,
 					0.5,
+					0.75,
 					0.25,
 					0.25,
 					0.5,
 					0,
-					0.5,
+					0.75,
 					60,
 					0.007999999,
 					480,
@@ -234130,7 +234288,7 @@
 				"element": "Wind",
 				"attackType": "Normal",
 				"params": [
-					0
+					0.25
 				],
 				"spGain": 0,
 				"delay": 1,
@@ -234147,7 +234305,7 @@
 				"attackType": "Normal",
 				"params": [
 					0.2,
-					0.2
+					0.1
 				],
 				"spGain": 0,
 				"delay": 1,
