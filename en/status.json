@@ -4629,6 +4629,71 @@
 			"MDF_DefenceIgnoreRatio"
 		]
 	},
+	"40230661": {
+		"id": "40230661",
+		"name": "Snack",
+		"desc": "ATK increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+		"effect": "ATK Boost",
+		"modifier": "MEquip_23066_Wave",
+		"type": "Buff",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffAttackUp.png",
+		"tagList": [],
+		"readParams": [
+			"MDF_PropertyValue"
+		]
+	},
+	"40230662": {
+		"id": "40230662",
+		"name": "Iced Drink",
+		"desc": "Basic ATK DMG and Ultimate DMG dealt ignore <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> of the target's DEF.",
+		"effect": "Basic ATK and Ultimate Ignore DEF",
+		"modifier": "MEquip_23066_Hunt",
+		"type": "Buff",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffIgnoreDefence.png",
+		"tagList": [],
+		"readParams": [
+			"MDF_PropertyValue"
+		]
+	},
+	"40230663": {
+		"id": "40230663",
+		"name": "Good Mood",
+		"desc": "Basic ATK DMG and Ultimate DMG dealt ignore <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> of the target's DEF.",
+		"effect": "Basic ATK and Ultimate Ignore DEF",
+		"modifier": "MEquip_23066_Tide",
+		"type": "Buff",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffIgnoreDefence.png",
+		"tagList": [],
+		"readParams": [
+			"MDF_PropertyValue"
+		]
+	},
+	"40230671": {
+		"id": "40230671",
+		"name": "Our Melody",
+		"desc": "CRIT DMG increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+		"effect": "CRIT DMG Boost",
+		"modifier": "MEquip_23067_Echo_Team",
+		"type": "Buff",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffCriticalDamage.png",
+		"tagList": [],
+		"readParams": [
+			"MDF_TeamCriticalDamageBaseAdd"
+		]
+	},
+	"40230672": {
+		"id": "40230672",
+		"name": "Our Melody",
+		"desc": "CRIT DMG increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+		"effect": "CRIT DMG Boost",
+		"modifier": "MEquip_23067_Echo",
+		"type": "Buff",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffCriticalDamage.png",
+		"tagList": [],
+		"readParams": [
+			"MDF_TeamCriticalDamageBaseAdd"
+		]
+	},
 	"40240001": {
 		"id": "40240001",
 		"name": "ATK Boost",
@@ -11240,19 +11305,6 @@
 			"MDF_PropertyValue"
 		]
 	},
-	"63055638": {
-		"id": "63055638",
-		"name": "Reunion With the Dust",
-		"desc": "All-Type RES PEN increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
-		"effect": "All-Type RES PEN Boost",
-		"modifier": "MGridFight_S2_Luocha_Rank06_Penetrate_ForShow_Sub",
-		"type": "Buff",
-		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffDamagePenetrateElement.png",
-		"tagList": [],
-		"readParams": [
-			"MDF_Penetrate"
-		]
-	},
 	"63056001": {
 		"id": "63056001",
 		"name": "Stage Buff — \"Targeted Break\"",
@@ -13770,7 +13822,7 @@
 	},
 	"63062073": {
 		"id": "63062073",
-		"name": "Divine Provision",
+		"name": "Possession: Ethereal Metaflow",
 		"desc": "At the start of a turn or when an Ultimate is used, restores HP for all on-field allies equal to <color=#f29e38ff><unbreak>#1[f1]%</unbreak></color> of Huohuo's Max HP plus <color=#f29e38ff><unbreak>#2[i]</unbreak></color>.",
 		"effect": "Healing Over Time",
 		"modifier": "MBattleEvent_GridFight_S2_Huohuo_00_Passive_HealHP",
@@ -15874,7 +15926,7 @@
 	"63062234": {
 		"id": "63062234",
 		"name": "Nestle That Pearl in Uninked Tides",
-		"desc": "If an on-field ally takes fatal damage, they will not get knocked down. Instead, their HP will immediately be restored by an amount equal to <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> of their Max HP. The remaining trigger count is <color=#f29e38ff><unbreak>#2[i]</unbreak></color>.",
+		"desc": "If an on-field ally character takes fatal damage, they will not get knocked down. Instead, their HP will immediately be restored by an amount equal to <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> of their Max HP. The remaining trigger count is <color=#f29e38ff><unbreak>#2[i]</unbreak></color>.",
 		"effect": "",
 		"modifier": "MBattleEvent_GridFight_S2_Pearl_00_Rank01_ReviveCount",
 		"type": "Buff",
@@ -16075,7 +16127,7 @@
 	"63062250": {
 		"id": "63062250",
 		"name": "Burden",
-		"desc": "For every 2 Basic ATKs, Skills, or Ultimates the ally squad uses on an enemy with \"Burden,\" recover 1 Skill Point.",
+		"desc": "For every 2 Basic ATKs, Skills, or Ultimates the ally squad uses on an enemy target with \"Burden,\" recovers 1 Skill Point.",
 		"effect": "Burden",
 		"modifier": "Gridfight_S2_Hanya_BpZhanYin",
 		"type": "Other",
@@ -17463,6 +17515,242 @@
 			"MDF_FreeCount"
 		]
 	},
+	"63062356": {
+		"id": "63062356",
+		"name": "Faces of Elation ★ Pages to Petals",
+		"desc": "The DMG multiplier of the next Ultimate and the multiplier of the Elation DMG dealt by that Ultimate via the Talent increase by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> of the original value.",
+		"effect": "Ultimate Boost",
+		"modifier": "MBattleEvent_GridFight_S2_Evanescia_00_Nihilux_AhaArrival_NextUltraBoost",
+		"type": "Buff",
+		"icon": "spriteoutput/BuffIcon/Inlevel/Avatar/Icon1511Aha1505.png",
+		"tagList": [],
+		"readParams": [
+			"#SkillAha_P1_UltraDamageRatioPerStep"
+		]
+	},
+	"63062357": {
+		"id": "63062357",
+		"name": "#GoingViral #WhoIsShe",
+		"desc": "All-Type RES PEN increases by <color=#f29e38ff><unbreak>#1[f1]%</unbreak></color>.",
+		"effect": "All-Type RES PEN Boost",
+		"modifier": "MBattleEvent_GridFight_S2_Sparxie_00_Rank01_Sub02",
+		"type": "Buff",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffDamagePenetrateElement.png",
+		"tagList": [],
+		"readParams": [
+			"MDF_PropertyValue"
+		]
+	},
+	"63062358": {
+		"id": "63062358",
+		"name": "#AudienceKnows",
+		"desc": "Each stack increases CRIT DMG by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+		"effect": "",
+		"modifier": "MBattleEvent_GridFight_S2_Sparxie_00_Rank02_CriticalDamage",
+		"type": "Buff",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffCriticalDamage.png",
+		"tagList": [],
+		"readParams": [
+			"MDF_PropertyValue"
+		]
+	},
+	"63062359": {
+		"id": "63062359",
+		"name": "#LockedIn #FaceCard",
+		"desc": "Elation increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+		"effect": "Elation Boost",
+		"modifier": "MBattleEvent_GridFight_S2_Sparxie_00_Rank04",
+		"type": "Buff",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffElationDamage.png",
+		"tagList": [],
+		"readParams": [
+			"MDF_PropertyValue"
+		]
+	},
+	"63062360": {
+		"id": "63062360",
+		"name": "#BuiltDifferent #GoingExtinct",
+		"desc": "All-Type RES PEN increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+		"effect": "All-Type RES PEN Boost",
+		"modifier": "MBattleEvent_GridFight_S2_Sparxie_00_Rank06",
+		"type": "Buff",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffDamagePenetrateElement.png",
+		"tagList": [],
+		"readParams": [
+			"MDF_PropertyValue"
+		]
+	},
+	"63062361": {
+		"id": "63062361",
+		"name": "Sunlit Amber, Yours to Keep",
+		"desc": "CRIT DMG increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+		"effect": "",
+		"modifier": "MBattleEvent_GridFight_S2_Hyacine_00_Rank04_Effect",
+		"type": "Buff",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffCriticalDamage.png",
+		"tagList": [],
+		"readParams": [
+			"_MaxCritDmgAdd"
+		]
+	},
+	"63062362": {
+		"id": "63062362",
+		"name": "CRIT Rate Boost",
+		"desc": "CRIT Rate increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+		"effect": "CRIT Rate Boost",
+		"modifier": "MBattleEvent_GridFight_S2_RobinS_00_Passive_CritChance",
+		"type": "Buff",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffCritical.png",
+		"tagList": [],
+		"readParams": [
+			"MDF_CritChance"
+		]
+	},
+	"63062363": {
+		"id": "63062363",
+		"name": "Her Variation on the Theme",
+		"desc": "SPD increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+		"effect": "",
+		"modifier": "MBattleEvent_GridFight_S2_RobinS_00_Rank04_ServantSpeedUp",
+		"type": "Buff",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffSpeedUp.png",
+		"tagList": [],
+		"readParams": [
+			"Rank04_ServantSpeedUpValue"
+		]
+	},
+	"63062364": {
+		"id": "63062364",
+		"name": "Vulnerability",
+		"desc": "DMG taken increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+		"effect": "",
+		"modifier": "MBattleEvent_GridFight_S2_RobinServant_00_DamageTakenAura",
+		"type": "Debuff",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconDeBuffDamageTakenRatioElement.png",
+		"tagList": [],
+		"readParams": [
+			"MDF_DamageTakenRatio"
+		]
+	},
+	"63062365": {
+		"id": "63062365",
+		"name": "Possession: Ethereal Metaflow",
+		"desc": "When Huohuo provides healing to an on-field ally target, dispels <color=#f29e38ff><unbreak>#1[i]</unbreak></color> debuff(s) from that target. This effect can be triggered up to <color=#f29e38ff><unbreak>#2[i]</unbreak></color> time(s). The effect's trigger count refreshes after she uses her Ultimate.",
+		"effect": "",
+		"modifier": "MBattleEvent_GridFight_S2_Huohuo_00_Passive",
+		"type": "Buff",
+		"icon": "spriteoutput/BuffIcon/Inlevel/Avatar/Icon1217Passive.png",
+		"tagList": [],
+		"readParams": [
+			"MDF_DispelNum",
+			"MDF_DispelCount"
+		]
+	},
+	"63062366": {
+		"id": "63062366",
+		"name": "Total HP lost",
+		"desc": "On-field allies have lost <color=#f29e38ff><unbreak>#1[i]</unbreak></color> HP in total.",
+		"effect": "",
+		"modifier": "MBE_GridFIght_S2_FuXuan_00_Rank06",
+		"type": "Other",
+		"icon": "spriteoutput/BuffIcon/Inlevel/Avatar/Icon1208Passive.png",
+		"tagList": [],
+		"readParams": [
+			"MDF_FinalDamage"
+		]
+	},
+	"63062367": {
+		"id": "63062367",
+		"name": "Vulnerability",
+		"desc": "Each stack increases DMG taken by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+		"effect": "Vulnerability",
+		"modifier": "MBE_JingYuan_00_Rank06_AllDamageTypeTakenRatio",
+		"type": "Debuff",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconDeBuffDamageTakenRatioElement.png",
+		"tagList": [],
+		"readParams": [
+			"MDF_PropertyValue"
+		]
+	},
+	"63062368": {
+		"id": "63062368",
+		"name": "SPD Boost",
+		"desc": "Each stack increases SPD by <color=#f29e38ff><unbreak>#1[i]</unbreak></color>.",
+		"effect": "SPD Boost",
+		"modifier": "MBE_JingYuan_00_BattleEvent_SpeedUp",
+		"type": "Buff",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffSpeedUp.png",
+		"tagList": [],
+		"readParams": [
+			"MDF_PropertyValue"
+		]
+	},
+	"63062369": {
+		"id": "63062369",
+		"name": "Family's Warmth",
+		"desc": "DMG taken decreases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+		"effect": "",
+		"modifier": "MBattleEvent_GridFight_S2_Klara_00_Rank04_DamageReduce",
+		"type": "Buff",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffDamageReduction.png",
+		"tagList": [],
+		"readParams": [
+			"MDF_DamageReduce"
+		]
+	},
+	"63062370": {
+		"id": "63062370",
+		"name": "Bona Fide Acquisition",
+		"desc": "SPD increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+		"effect": "SPD Boost",
+		"modifier": "MBattleEvent_GridFight_S2_Topaz_Back_00_BE_Rank02SpeedUp",
+		"type": "Buff",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffSpeedUp.png",
+		"tagList": [],
+		"readParams": [
+			"MDF_Rank02_SpeedUpRatio"
+		]
+	},
+	"63062371": {
+		"id": "63062371",
+		"name": "Lick... Enkindled Betrayal",
+		"desc": "Weakness Break Efficiency increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+		"effect": "",
+		"modifier": "MAvatar_GridFight_S2_Constance_00_Aura_OnTeam",
+		"type": "Buff",
+		"icon": "spriteoutput/BuffIcon/Inlevel/Avatar/Icon1321Aura.png",
+		"tagList": [],
+		"readParams": [
+			"MDF_PropertyValue"
+		]
+	},
+	"63062372": {
+		"id": "63062372",
+		"name": "Infinite Fury",
+		"desc": "CRIT Rate increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color> and CRIT DMG increases by <color=#f29e38ff><unbreak>#2[f1]%</unbreak></color>.",
+		"effect": "Infinite Fury",
+		"modifier": "MBattleEvent_GridFight_S2_MortenaxBlade_00_Super",
+		"type": "Buff",
+		"icon": "spriteoutput/BuffIcon/Inlevel/Avatar/Icon1507Ultra02.png",
+		"tagList": [],
+		"readParams": [
+			"#Skill03_P2_AddedCriticalChance",
+			"#Skill03_P3_AddedCriticalDamageRatio"
+		]
+	},
+	"63062373": {
+		"id": "63062373",
+		"name": "Reunion With the Dust",
+		"desc": "All-Type RES PEN increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+		"effect": "All-Type RES PEN Boost",
+		"modifier": "MGridFight_S2_Luocha_Rank06_Penetrate_ForShow_Sub",
+		"type": "Buff",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffDamagePenetrateElement.png",
+		"tagList": [],
+		"readParams": [
+			"MDF_Penetrate"
+		]
+	},
 	"63063001": {
 		"id": "63063001",
 		"name": "Raging Fire",
@@ -17689,7 +17977,7 @@
 		"effect": "Power Strike",
 		"modifier": "StageAbility_RealityShow_01_Sub",
 		"type": "Buff",
-		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffAttackUp.png",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffCriticalDamage.png",
 		"tagList": [],
 		"readParams": [
 			"MDF_1",
@@ -17703,7 +17991,7 @@
 		"effect": "Magma",
 		"modifier": "StageAbility_RealityShow_02_Sub",
 		"type": "Buff",
-		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffAttackUpFire.png",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffCriticalDamage.png",
 		"tagList": [],
 		"readParams": [
 			"MDF_1",
@@ -17717,7 +18005,7 @@
 		"effect": "Blade Flare",
 		"modifier": "StageAbility_RealityShow_03_Sub",
 		"type": "Buff",
-		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffAttackUpElement.png",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffCriticalDamage.png",
 		"tagList": [],
 		"readParams": [
 			"MDF_1",
@@ -17746,7 +18034,7 @@
 		"effect": "Bonds Forged",
 		"modifier": "StageAbility_RealityShow_05_Elation",
 		"type": "Buff",
-		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffElationDamage.png",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffCriticalDamage.png",
 		"tagList": [],
 		"readParams": [
 			"MDF_1"
@@ -17759,7 +18047,7 @@
 		"effect": "Bloom",
 		"modifier": "StageAbility_RealityShow_06_Sub",
 		"type": "Buff",
-		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffElationDamage.png",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffCriticalDamage.png",
 		"tagList": [],
 		"readParams": [
 			"MDF_1",
@@ -17773,7 +18061,7 @@
 		"effect": "Everlasting",
 		"modifier": "StageAbility_RealityShow_07_Sub",
 		"type": "Buff",
-		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffHPBoost.png",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffCriticalDamage.png",
 		"tagList": [],
 		"readParams": [
 			"MDF_1",
@@ -17787,7 +18075,7 @@
 		"effect": "Sprite Pact",
 		"modifier": "StageAbility_RealityShow_08_Sub",
 		"type": "Buff",
-		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffAttackUpElement.png",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffCriticalDamage.png",
 		"tagList": [],
 		"readParams": [
 			"MDF_1"
@@ -17800,7 +18088,7 @@
 		"effect": "Overpower",
 		"modifier": "StageAbility_RealityShow_09_Sub",
 		"type": "Buff",
-		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffAttackUpElement.png",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffCriticalDamage.png",
 		"tagList": [],
 		"readParams": [
 			"MDF_1",
@@ -17814,11 +18102,24 @@
 		"effect": "Swiftness",
 		"modifier": "StageAbility_RealityShow_10_Sub",
 		"type": "Buff",
-		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffSpeedUp.png",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffCriticalDamage.png",
 		"tagList": [],
 		"readParams": [
 			"MDF_1",
 			"MDF_2"
+		]
+	},
+	"63066011": {
+		"id": "63066011",
+		"name": "Leading",
+		"desc": "When using Skill, gains <color=#f29e38ff><unbreak>#1[i]</unbreak></color> Punchline.",
+		"effect": "Leading",
+		"modifier": "StageAbility_RealityShow_11_Sub",
+		"type": "Buff",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffCriticalDamage.png",
+		"tagList": [],
+		"readParams": [
+			"MDF_1"
 		]
 	},
 	"63066012": {
@@ -17843,7 +18144,7 @@
 		"effect": "Hype Up",
 		"modifier": "StageAbility_RealityShow_13_Sub",
 		"type": "Buff",
-		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffExAttack.png",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffCriticalDamage.png",
 		"tagList": [],
 		"readParams": [
 			"MDF_1",
@@ -17857,7 +18158,7 @@
 		"effect": "Hurl",
 		"modifier": "StageAbility_RealityShow_14_TeamCrit",
 		"type": "Buff",
-		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffExAttack.png",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffCriticalDamage.png",
 		"tagList": [],
 		"readParams": [
 			"MDF_1",
@@ -17872,7 +18173,7 @@
 		"effect": "Heart's Contentment",
 		"modifier": "StageAbility_RealityShow_15_Sub",
 		"type": "Buff",
-		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffElationDamage.png",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffCriticalDamage.png",
 		"tagList": [],
 		"readParams": [
 			"MDF_1",
@@ -17886,7 +18187,7 @@
 		"effect": "Melt-Cast",
 		"modifier": "StageAbility_RealityShow_Monster01_DamageShield",
 		"type": "Other",
-		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffDamageReduction.png",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffCriticalDamage.png",
 		"tagList": [],
 		"readParams": []
 	},
@@ -17897,7 +18198,7 @@
 		"effect": "Psychic Energy",
 		"modifier": "StageAbility_RealityShow_Monster02_DamageShield",
 		"type": "Other",
-		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffDamageReduction.png",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffCriticalDamage.png",
 		"tagList": [],
 		"readParams": []
 	},
@@ -17921,7 +18222,7 @@
 		"effect": "Refraction",
 		"modifier": "StageAbility_RealityShow_Monster03_DamageShield",
 		"type": "Other",
-		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffDamageReduction.png",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffCriticalDamage.png",
 		"tagList": [],
 		"readParams": []
 	},
@@ -17932,7 +18233,7 @@
 		"effect": "Impediment",
 		"modifier": "StageAbility_RealityShow_Monster04_DamageShield",
 		"type": "Other",
-		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffDamageReduction.png",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffCriticalDamage.png",
 		"tagList": [],
 		"readParams": []
 	},
@@ -17943,7 +18244,7 @@
 		"effect": "Desolation",
 		"modifier": "StageAbility_RealityShow_Monster05_DamageShield",
 		"type": "Other",
-		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffDamageReduction.png",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffCriticalDamage.png",
 		"tagList": [],
 		"readParams": []
 	},
@@ -34224,6 +34525,19 @@
 			"ChallengePeakBattle_0026_ADF_1"
 		]
 	},
+	"66000104": {
+		"id": "66000104",
+		"name": "Oblivion",
+		"desc": "CRIT DMG decreases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>.",
+		"effect": "",
+		"modifier": "Modifier_ChallengePeakBattle_BaseAbility_0027_02",
+		"type": "Other",
+		"icon": "spriteoutput/BuffIcon/ActivityChallengePeakBattle/IconChallengePeakBattleAffixes0007.png",
+		"tagList": [],
+		"readParams": [
+			"ChallengePeakBattle_0027_ADF_1"
+		]
+	},
 	"66000105": {
 		"id": "66000105",
 		"name": "Purify",
@@ -34261,6 +34575,19 @@
 		"tagList": [],
 		"readParams": [
 			"ChallengePeakBattle_Plugins_0031_ADF_2"
+		]
+	},
+	"66000108": {
+		"id": "66000108",
+		"name": "Cleanup Time",
+		"desc": "All-Type RES PEN of Basic ATK DMG dealt increases by <color=#f29e38ff><unbreak>#1[i]%</unbreak></color>, and Basic ATK DMG converts into \"Inglutition\" at the same efficiency as Elation DMG.",
+		"effect": "",
+		"modifier": "Modifier_ChallengePeakBattle_BaseAbility_Plugins_0032_02",
+		"type": "Other",
+		"icon": "spriteoutput/BuffIcon/Inlevel/IconBuffDamagePenetrateElement.png",
+		"tagList": [],
+		"readParams": [
+			"ChallengePeakBattle_Plugins_0032_ADF_1"
 		]
 	},
 	"66000999": {

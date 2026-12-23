@@ -2,6 +2,383 @@
 	"mode": "pf",
 	"seasons": [
 		{
+			"id": "2029",
+			"name": "筆先より出ずる景色",
+			"begin": "2027-01-10T20:00:00.000Z",
+			"end": "2027-02-21T20:00:00.000Z",
+			"storyType": "Fever",
+			"theme": 5,
+			"color": "#f5874c",
+			"buff": {
+				"id": "3031210",
+				"name": "",
+				"desc": "",
+				"icon": "spriteoutput/bufficon/inlevel/IconBuffCommon.png"
+			},
+			"subBuffs": [
+				{
+					"id": "3031212",
+					"name": "必殺技/通常攻撃",
+					"desc": "味方が通常攻撃または必殺技で敵に攻撃を行った後、命中した敵1体につき、追加で味方の「戦意値」を**<unbreak>3</unbreak>**溜める。",
+					"icon": "spriteoutput/bufficon/activityfantasticstorybuff/ActivityBattleBuff140.png"
+				},
+				{
+					"id": "3031213",
+					"name": "戦意の凪",
+					"desc": "味方が通常攻撃または必殺技で敵を攻撃する時、その敵に「爆裂」を付与する、最大で**<unbreak>3</unbreak>**層累積できる。その敵のターンが回ってきた時、または任意のユニットに倒された時、「爆裂」の層数に応じてその敵に確定ダメージを与える。",
+					"icon": "spriteoutput/bufficon/activityfantasticstorybuff/ActivityBattleBuff_Normal.png"
+				},
+				{
+					"id": "3031214",
+					"name": "戦意の洶湧",
+					"desc": "「戦意の洶湧」に入る時、味方それぞれのEPを**<unbreak>30%</unbreak>**回復する。この効果で回復できるEPは最大EPを超えられる。「戦意の洶湧」の間、敵の受けるダメージ+**<unbreak>50%</unbreak>**。「爆裂」を触発した時、その敵、および隣接する敵に確定ダメージを与える。",
+					"icon": "spriteoutput/bufficon/activityfantasticstorybuff/ActivityBattleBuff_Advance.png"
+				}
+			],
+			"buffChoices": [
+				{
+					"id": "3031335",
+					"name": "顕現",
+					"desc": "「戦意の洶湧」の間、味方が「爆裂」状態の敵に戦闘スキルまたは追加攻撃を行った後、直接「爆裂」を触発できる。",
+					"icon": "spriteoutput/bufficon/activityfantasticstorybuff/ActivityBattleBuff146.png"
+				},
+				{
+					"id": "3031336",
+					"name": "霊知",
+					"desc": "「戦意の洶湧」の間、敵の受ける弱点撃破ダメージ+**<unbreak>30%</unbreak>**。また、「爆裂」状態の敵が任意のユニットに倒された時、弱点属性を無視して隣接する敵の靭性を**<unbreak>10</unbreak>**削る。",
+					"icon": "spriteoutput/bufficon/activityfantasticstorybuff/ActivityBattleBuff147.png"
+				},
+				{
+					"id": "3031337",
+					"name": "神知",
+					"desc": "「戦意の洶湧」フェーズの間、味方が戦闘スキルを発動する時、それぞれ自身の残りHP**<unbreak>20%</unbreak>**分のHPを消費する。戦闘スキルを発動した後、自身の最大HP**<unbreak>20%</unbreak>**分のHPを回復する。",
+					"icon": "spriteoutput/bufficon/activityfantasticstorybuff/ActivityBattleBuff149.png"
+				}
+			],
+			"floors": [
+				{
+					"id": "20291",
+					"floor": 1,
+					"name": "筆先より出ずる景色・1",
+					"turnLimit": 5,
+					"clearScore": 30000,
+					"targets": [
+						{
+							"id": "2001",
+							"type": "TOTAL_SCORE",
+							"param": 40000,
+							"text": "40000ポイント獲得"
+						},
+						{
+							"id": "2002",
+							"type": "TOTAL_SCORE",
+							"param": 50000,
+							"text": "50000ポイント獲得"
+						},
+						{
+							"id": "2003",
+							"type": "TOTAL_SCORE",
+							"param": 60000,
+							"text": "60000ポイント獲得"
+						}
+					],
+					"buff": null,
+					"halves": [
+						{
+							"weakness": [
+								"Physical",
+								"Fire"
+							],
+							"level": 55,
+							"waves": [
+								[
+									"8032020",
+									"1022010",
+									"501211002",
+									"8032020",
+									"1022010"
+								],
+								[
+									"300302007"
+								],
+								[
+									"501301002"
+								]
+							],
+							"stages": [
+								"30327011"
+							]
+						},
+						{
+							"weakness": [
+								"Ice",
+								"Quantum"
+							],
+							"level": 55,
+							"waves": [
+								[
+									"2022010",
+									"1002030",
+									"501211002",
+									"2022010",
+									"1002030"
+								],
+								[
+									"800302023"
+								],
+								[
+									"100301035"
+								]
+							],
+							"stages": [
+								"30327012"
+							]
+						}
+					]
+				},
+				{
+					"id": "20292",
+					"floor": 2,
+					"name": "筆先より出ずる景色・2",
+					"turnLimit": 5,
+					"clearScore": 30000,
+					"targets": [
+						{
+							"id": "2001",
+							"type": "TOTAL_SCORE",
+							"param": 40000,
+							"text": "40000ポイント獲得"
+						},
+						{
+							"id": "2002",
+							"type": "TOTAL_SCORE",
+							"param": 50000,
+							"text": "50000ポイント獲得"
+						},
+						{
+							"id": "2003",
+							"type": "TOTAL_SCORE",
+							"param": 60000,
+							"text": "60000ポイント獲得"
+						}
+					],
+					"buff": null,
+					"halves": [
+						{
+							"weakness": [
+								"Quantum",
+								"Imaginary"
+							],
+							"level": 65,
+							"waves": [
+								[
+									"4012010",
+									"8012020",
+									"501211002",
+									"4012010",
+									"8012020"
+								],
+								[
+									"301301008"
+								],
+								[
+									"402302002"
+								]
+							],
+							"stages": [
+								"30327021"
+							]
+						},
+						{
+							"weakness": [
+								"Fire",
+								"Ice"
+							],
+							"level": 65,
+							"waves": [
+								[
+									"1002020",
+									"5012100",
+									"501211002",
+									"1002020",
+									"5012100"
+								],
+								[
+									"202302014"
+								],
+								[
+									"406301001"
+								]
+							],
+							"stages": [
+								"30327022"
+							]
+						}
+					]
+				},
+				{
+					"id": "20293",
+					"floor": 3,
+					"name": "筆先より出ずる景色・3",
+					"turnLimit": 4,
+					"clearScore": 30000,
+					"targets": [
+						{
+							"id": "2001",
+							"type": "TOTAL_SCORE",
+							"param": 40000,
+							"text": "40000ポイント獲得"
+						},
+						{
+							"id": "2002",
+							"type": "TOTAL_SCORE",
+							"param": 50000,
+							"text": "50000ポイント獲得"
+						},
+						{
+							"id": "2003",
+							"type": "TOTAL_SCORE",
+							"param": 60000,
+							"text": "60000ポイント獲得"
+						}
+					],
+					"buff": null,
+					"halves": [
+						{
+							"weakness": [
+								"Physical",
+								"Fire"
+							],
+							"level": 75,
+							"waves": [
+								[
+									"5012030",
+									"4062010",
+									"501211002",
+									"5012030",
+									"4062010"
+								],
+								[
+									"300304002"
+								],
+								[
+									"405301002"
+								]
+							],
+							"stages": [
+								"30327031"
+							]
+						},
+						{
+							"weakness": [
+								"Ice",
+								"Quantum"
+							],
+							"level": 75,
+							"waves": [
+								[
+									"5012020",
+									"4032050",
+									"501211002",
+									"5012020",
+									"4032050"
+								],
+								[
+									"401301201"
+								],
+								[
+									"800302023"
+								]
+							],
+							"stages": [
+								"30327032"
+							]
+						}
+					]
+				},
+				{
+					"id": "20294",
+					"floor": 4,
+					"name": "筆先より出ずる景色・4",
+					"turnLimit": 4,
+					"clearScore": 30000,
+					"targets": [
+						{
+							"id": "2001",
+							"type": "TOTAL_SCORE",
+							"param": 40000,
+							"text": "40000ポイント獲得"
+						},
+						{
+							"id": "2002",
+							"type": "TOTAL_SCORE",
+							"param": 50000,
+							"text": "50000ポイント獲得"
+						},
+						{
+							"id": "2003",
+							"type": "TOTAL_SCORE",
+							"param": 60000,
+							"text": "60000ポイント獲得"
+						}
+					],
+					"buff": null,
+					"halves": [
+						{
+							"weakness": [
+								"Physical",
+								"Fire"
+							],
+							"level": 85,
+							"waves": [
+								[
+									"5012030",
+									"5012100",
+									"501211002",
+									"5012030",
+									"5012100"
+								],
+								[
+									"405301002"
+								],
+								[
+									"100403008"
+								]
+							],
+							"stages": [
+								"30327041"
+							]
+						},
+						{
+							"weakness": [
+								"Ice",
+								"Quantum"
+							],
+							"level": 85,
+							"waves": [
+								[
+									"4012030",
+									"5012050",
+									"501211002",
+									"4012030",
+									"5012050"
+								],
+								[
+									"800302023"
+								],
+								[
+									"8024013"
+								]
+							],
+							"stages": [
+								"30327042"
+							]
+						}
+					]
+				}
+			]
+		},
+		{
 			"id": "2028",
 			"name": "虚事、理を成す",
 			"begin": "2026-11-29T20:00:00.000Z",
