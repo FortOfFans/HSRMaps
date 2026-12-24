@@ -1060,6 +1060,39 @@
 		"planarSet": false,
 		"id": "135"
 	},
+	"136": {
+		"name": "Devil Hunter Who Kisses Sin",
+		"setID": "136",
+		"two": "Increases CRIT Rate by **8%**.",
+		"twopc": "Increases CRIT Rate by **1[i]%**.",
+		"four": "When entering combat, if the wearer has any Finality-type Innate Trace, the wearer's SPD increases by **8%**, and all allies' CRIT DMG increases by **10%**. During Finality Chorus, the CRIT DMG Boost provided by this effect to all allies increases to **18%**.",
+		"fourpc": "When entering combat, if the wearer has any Finality-type Innate Trace, the wearer's SPD increases by **1[i]%**, and all allies' CRIT DMG increases by **2[i]%**. During Finality Chorus, the CRIT DMG Boost provided by this effect to all allies increases to **3[i]%**.",
+		"params": [
+			[
+				0.08
+			],
+			[
+				0.08,
+				0.1,
+				0.18
+			]
+		],
+		"props": [
+			[
+				{
+					"active": 2,
+					"type": "CriticalChanceBase",
+					"value": 0.08
+				}
+			]
+		],
+		"setIcon": "spriteoutput/itemfigures/71065.png",
+		"icon": "spriteoutput/relicfigures/IconRelic_136_1.png",
+		"planarSet": false,
+		"id": "136",
+		"beta": true,
+		"betaVersion": "4.8.51"
+	},
 	"301": {
 		"name": "Space Sealing Station",
 		"setID": "301",
@@ -1871,5 +1904,69 @@
 		"icon": "spriteoutput/relicfigures/IconRelic_330_5.png",
 		"planarSet": true,
 		"id": "330"
+	},
+	"331": {
+		"name": "Test Planar Ornament 1",
+		"setID": "331",
+		"two": "Increases the wearer's Break Effect by **40%**. When the wearer's Break Effect is greater than or equal to **100%**/**160%**, increases CRIT Rate by **8%**/**12%**.",
+		"twopc": "Increases the wearer's Break Effect by **1[i]%**. When the wearer's Break Effect is greater than or equal to **2[i]%**/**3[i]%**, increases CRIT Rate by **4[i]%**/**5[i]%**.",
+		"four": "",
+		"fourpc": "",
+		"params": [
+			[
+				0.4,
+				1,
+				1.6,
+				0.08,
+				0.12
+			]
+		],
+		"props": [
+			[
+				{
+					"active": 2,
+					"type": "BreakDamageAddedRatioBase",
+					"value": 0.4
+				}
+			]
+		],
+		"setIcon": "spriteoutput/itemfigures/71062.png",
+		"icon": "spriteoutput/relicfigures/IconRelic_331_5.png",
+		"planarSet": true,
+		"id": "331",
+		"beta": true,
+		"betaVersion": "4.8.51"
+	},
+	"332": {
+		"name": "Test Planar Ornament 2",
+		"setID": "332",
+		"two": "Increases the wearer's ATK by **12%**. When the wearer's ATK is equal to or higher than **2000**/**3000**, increases the CRIT DMG dealt by the wearer's Contra-Time DMG by **24%**/**40%**.",
+		"twopc": "Increases the wearer's ATK by **1[i]%**. When the wearer's ATK is equal to or higher than **2[i]**/**3[i]**, increases the CRIT DMG dealt by the wearer's Contra-Time DMG by **4[i]%**/**5[i]%**.",
+		"four": "",
+		"fourpc": "",
+		"params": [
+			[
+				0.12,
+				2000,
+				3000,
+				0.24,
+				0.4
+			]
+		],
+		"props": [
+			[
+				{
+					"active": 2,
+					"type": "AttackAddedRatio",
+					"value": 0.12
+				}
+			]
+		],
+		"setIcon": "spriteoutput/itemfigures/71063.png",
+		"icon": "spriteoutput/relicfigures/IconRelic_332_5.png",
+		"planarSet": true,
+		"id": "332",
+		"beta": true,
+		"betaVersion": "4.8.51"
 	}
 }
