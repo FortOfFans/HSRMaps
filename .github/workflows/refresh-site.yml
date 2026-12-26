@@ -1,0 +1,27 @@
+name: Refresh the website
+
+# The website keeps finished pages for up to an hour. After a push this tells it to throw them away,
+# so new game data and guides show up on hsr.fortoffans.com.
+on:
+  push:
+    branches: [master]
+    paths: ["**.json"]
+  workflow_dispatch:
+
+# several pushes in a row: only the last one counts
+concurrency:
+  group: refresh-site
+  cancel-in-progress: true
+
+permissions: {}
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      # GitHub itself hands out the old files for up to 5 minutes. Asking earlier would only store the old data again.
+      - name: Wait until GitHub delivers the new files
+        run: sleep 315
+      - name: Refresh
+        run: curl -sSf -X POST --retry 5 --retry-delay 30 https://hsr.fortoffans.com/api/refresh-data
