@@ -1,0 +1,262 @@
+{
+	"id": "1602",
+	"name": "Hearthlorn",
+	"rarity": "SuperRare",
+	"element": "Physical",
+	"path": "Shaman",
+	"status": "new",
+	"snapshots": [
+		{
+			"version": "4.8.51",
+			"kit": 0
+		},
+		{
+			"version": "4.8.52",
+			"kit": 0
+		}
+	],
+	"kits": [
+		[
+			{
+				"k": "s:160201",
+				"group": "skill",
+				"name": "Rod Cast at Tides",
+				"type": "Basic ATK",
+				"icon": "spriteoutput/skillicons/avatar/1602/SkillIcon_1602_Normal.png",
+				"text": "Deals Physical DMG equal to #1[i]% of Hearthlorn's ATK to one designated enemy.",
+				"values": [
+					1
+				],
+				"levels": "0.5;0.6;0.7;0.8;0.9;1;1.1;1.2;1.3;1.4",
+				"facts": {
+					"Energy gain": 20,
+					"Toughness": 10
+				}
+			},
+			{
+				"k": "s:160202",
+				"group": "skill",
+				"name": "Be My Lighthouse",
+				"type": "Skill",
+				"icon": "spriteoutput/skillicons/avatar/1602/SkillIcon_1602_BP.png",
+				"text": "Makes one designated ally character other than this unit the \"First Mate.\" \"First Mate\" only takes effect on the most recent target. Grants corresponding effects to the target based on the active Filmset in the Innate Trace:\n\"Trailblaze Filmset\": Regenerates a fixed amount of #1[i] Energy.\n\"Finality Filmset\": Gains a fixed amount of #2[i] Finality Energy.\nAfterward, Hearthlorn enters the \"Voyage\" state for #3[i] turn(s). This duration decreases by 1 at the start of this unit's turn. While in the \"Voyage\" state, Hearthlorn's Skill is enhanced, Basic ATK cannot be used, and Hearthlorn cannot receive action advance effects from ally targets.\nWhen the \"First Mate\" uses an attack, Hearthlorn gains 1 point of \"Course,\" up to #4[i] point(s). Increases the CRIT DMG of both Hearthlorn and the \"First Mate\" by (#5[i]% + #6[f1]% × \"Course\"). When \"Voyage\" ends, 75% of \"Course\" is deducted.",
+				"values": [
+					20,
+					350,
+					3,
+					20,
+					0.2,
+					0.03
+				],
+				"levels": "20,350,3,20,0.1,0.01;20,350,3,20,0.11,0.012;20,350,3,20,0.12,0.014;20,350,3,20,0.13,0.016;20,350,3,20,0.14,0.018;20,350,3,20,0.15,0.02;20,350,3,20,0.1625,0.0225;20,350,3,20,0.175,0.025;20,350,3,20,0.1875,0.0275;20,350,3,20,0.2,0.03;20,350,3,20,0.21,0.032;20,350,3,20,0.22,0.034;20,350,3,20,0.23,0.036;20,350,3,20,0.24,0.038;20,350,3,20,0.25,0.04",
+				"facts": {
+					"Skill Point cost": 1,
+					"Energy gain": 30
+				}
+			},
+			{
+				"k": "s:160203",
+				"group": "skill",
+				"name": "A New Era Roars for You!",
+				"type": "Ultimate",
+				"icon": "spriteoutput/skillicons/avatar/1602/SkillIcon_1602_Ultra.png",
+				"text": "Gains #4[i] \"Course\" and increases all allies' All-Type RES PEN by #1[i]% for #2[i] turn(s). Then, deals Physical DMG equal to #3[i]% of Hearthlorn's ATK to all enemies.",
+				"values": [
+					0.25,
+					3,
+					3,
+					3
+				],
+				"levels": "0.15,3,1.5,3;0.16,3,1.65,3;0.17,3,1.8,3;0.18,3,1.95,3;0.19,3,2.1,3;0.2,3,2.25,3;0.2125,3,2.4375,3;0.225,3,2.625,3;0.2375,3,2.8125,3;0.25,3,3,3;0.26,3,3.15,3;0.27,3,3.3,3;0.28,3,3.45,3;0.29,3,3.6,3;0.3,3,3.75,3",
+				"facts": {
+					"Energy cost": 220,
+					"Energy gain": 5,
+					"Toughness": 5,
+					"Toughness (all)": 20
+				}
+			},
+			{
+				"k": "s:160204",
+				"group": "skill",
+				"name": "Star by Star, the Clockhand Runs",
+				"type": "Talent",
+				"icon": "spriteoutput/skillicons/avatar/1602/SkillIcon_1602_Passive.png",
+				"text": "Activates the corresponding effect based on the active Filmset in Innate Trace:\n\"Trailblaze Filmset\": Increases the Skill DMG dealt by the \"First Mate\" by #1[i]%, and additionally increases the Skill DMG dealt outside of their turn by #2[i]%. When the \"First Mate\" uses their Ultimate, Hearthlorn immediately uses 1 instance of Enhanced Skill that is considered as a Follow-Up ATK. This effect can trigger up to 1 time per turn, and its trigger count resets at the start of Hearthlorn's turn.\n\"Finality Filmset\": The \"First Mate\" gains a #3[i]% Contra-Time DMG Boost. While Hearthlorn is in the Finality: Contra-Time state, Direct DMG dealt by the \"First Mate\" is upgraded to Contra-Time DMG. Contra-Time Overture: Hearthlorn immediately uses 1 instance of Enhanced Skill considered as a Follow-Up ATK, and the \"First Mate\" gains a #4[i]% Contra-Time DMG Boost, lasting for #5[i] turn(s). This effect can trigger up to #6[i] time(s), and its trigger count resets at the start of Hearthlorn's turn.",
+				"values": [
+					0.6,
+					0.3,
+					0.25,
+					0.15,
+					3,
+					4
+				],
+				"levels": "0.4,0.3,0.15,0.15,3,4;0.42,0.3,0.16,0.15,3,4;0.44,0.3,0.17,0.15,3,4;0.46,0.3,0.18,0.15,3,4;0.48,0.3,0.19,0.15,3,4;0.5,0.3,0.2,0.15,3,4;0.525,0.3,0.2125,0.15,3,4;0.55,0.3,0.225,0.15,3,4;0.575,0.3,0.2375,0.15,3,4;0.6,0.3,0.25,0.15,3,4;0.62,0.3,0.26,0.15,3,4;0.64,0.3,0.27,0.15,3,4;0.66,0.3,0.28,0.15,3,4;0.68,0.3,0.29,0.15,3,4;0.7,0.3,0.3,0.15,3,4"
+			},
+			{
+				"k": "s:160207",
+				"group": "skill",
+				"name": "Forsaken of the Shore",
+				"type": "Technique",
+				"icon": "spriteoutput/skillicons/avatar/1602/SkillIcon_1602_Maze.png",
+				"text": "After using Technique, creates a Dimension that lasts for #1[i] second(s). Enemies within the Dimension are pulled by the Dimension and cannot move. After actively entering combat with enemies within the Dimension, Hearthlorn gains #2[i] \"Course\" and automatically triggers the Skill 1 time on the combat initiator other than this unit. This trigger does not consume Skill Points. Only 1 Dimension Effect created by allies can exist at the same time.",
+				"values": [
+					15,
+					5
+				],
+				"levels": "15,5"
+			},
+			{
+				"k": "s:160209",
+				"group": "skill",
+				"name": "Join My Voyage",
+				"type": "Skill",
+				"icon": "spriteoutput/skillicons/avatar/1602/SkillIcon_1602_BP.png",
+				"text": "Gains #2[i] \"Course\" and deals Physical DMG equal to #1[i]% of Hearthlorn's ATK to all enemies. This ability does not consume Skill Points.",
+				"values": [
+					2,
+					1
+				],
+				"levels": "1,1;1.1,1;1.2,1;1.3,1;1.4,1;1.5,1;1.625,1;1.75,1;1.875,1;2,1;2.1,1;2.2,1;2.3,1;2.4,1;2.5,1",
+				"facts": {
+					"Energy gain": 30,
+					"Toughness (all)": 10
+				}
+			},
+			{
+				"k": "s:160230",
+				"group": "trace",
+				"name": "Finality's Chronocosm: Beyond Time and Tide",
+				"type": "Innate Trace",
+				"text": "If there are no Finality characters in the team, activates \"Trailblaze Filmset\": All allies' CRIT DMG increases by #1[i]%.\nIf there are Finality characters in the team, activates \"Finality Filmset\": All allies' base Contra-Time DMG increases by #2[f1]%. During Finality Chorus, Hearthlorn enters the Finality: Contra-Time state, and Direct DMG dealt is upgraded to Contra-Time DMG. When Finality Chorus starts, triggers this unit's Contra-Time Overture effect.",
+				"values": [
+					0.35,
+					0.15
+				],
+				"levels": "0.35,0.15"
+			},
+			{
+				"k": "e:1",
+				"group": "eidolon",
+				"name": "Call Me Mikhail",
+				"type": "E1",
+				"icon": "spriteoutput/skillicons/avatar/1602/SkillIcon_1602_Rank1.png",
+				"text": "After using the Skill \"Be My Lighthouse,\" immediately uses 1 Enhanced Skill that is considered as a Follow-Up ATK, and reduces the duration of \"Voyage\" by 1 turn. When Voyage ends, \"Voyage\" will no longer be deducted.\nWhen using the Enhanced Skill, reduces enemy targets' DEF by #1[i]% for #2[i] turn(s).",
+				"values": [
+					0.15,
+					3
+				]
+			},
+			{
+				"k": "e:2",
+				"group": "eidolon",
+				"name": "From Golden Harbor, I Sailed Anew",
+				"type": "E2",
+				"icon": "spriteoutput/skillicons/avatar/1602/SkillIcon_1602_Rank2.png",
+				"text": "Increases Hearthlorn's SPD by #3[i]% and Max \"Course\" by 10, and additionally gains #4[i] \"Course\" upon entering combat. Provides additional effects to \"First Mate\" based on the active Filmset in the Innate Trace:\n\"Trailblaze Filmset\": Additionally increases Skill DMG dealt by (#1[i]% × \"Course\").\n\"Finality Filmset\": Gains a (#2[i]% × \"Course\") Contra-Time DMG Boost.",
+				"values": [
+					0.02,
+					0.01,
+					0.2,
+					10
+				]
+			},
+			{
+				"k": "e:3",
+				"group": "eidolon",
+				"name": "Yet Reefs of Dark Beset My Tale",
+				"type": "E3",
+				"icon": "spriteoutput/skillicons/avatar/1602/SkillIcon_1602_BP.png",
+				"text": "Skill Lv. +2, up to a maximum of Lv. 15.\nTalent Lv. +2, up to a maximum of Lv. 15.",
+				"values": []
+			},
+			{
+				"k": "e:4",
+				"group": "eidolon",
+				"name": "Afar Stood Hearth and Home Forlorn",
+				"type": "E4",
+				"icon": "spriteoutput/skillicons/avatar/1602/SkillIcon_1602_Rank4.png",
+				"text": "Increases the DMG Boost effect of the Trace \"The Dream From Youth\" by #1[i]% of its original value.",
+				"values": [
+					1
+				]
+			},
+			{
+				"k": "e:5",
+				"group": "eidolon",
+				"name": "I Dwelt Not On the Wreck of Yore",
+				"type": "E5",
+				"icon": "spriteoutput/skillicons/avatar/1602/SkillIcon_1602_Ultra.png",
+				"text": "Ultimate Lv. +2, up to a maximum of Lv. 15.\nBasic ATK Lv. +1, up to a maximum of Lv. 10.",
+				"values": []
+			},
+			{
+				"k": "e:6",
+				"group": "eidolon",
+				"name": "No Stranger to This Unmoored Voyage",
+				"type": "E6",
+				"icon": "spriteoutput/skillicons/avatar/1602/SkillIcon_1602_Rank6.png",
+				"text": "Grants additional effects to the \"First Mate\" based on the active Filmset in the Innate Trace:\n\"Trailblaze Filmset\": Skill DMG dealt is equal to #1[i]% of its original DMG.\n\"Finality Filmset\": Contra-Time DMG dealt gains #2[i]% Final Amplification.\nHearthlorn can also gain the continuous buff effects provided by the \"First Mate\" state.\nAt the start of this unit's turn, resets the trigger count of the Trace \"The Course Through Fog.\" Enhanced Skill additionally deals #3[i] instance(s) of DMG, with each instance dealing Physical DMG equal to #4[i]% of Hearthlorn's ATK to one random enemy.",
+				"values": [
+					1.2,
+					0.15,
+					3,
+					1.2
+				]
+			},
+			{
+				"k": "t:06",
+				"group": "trace",
+				"name": "The Course Through Fog",
+				"type": "Trace",
+				"icon": "spriteoutput/skillicons/avatar/1602/SkillIcon_1602_SkillTree1.png",
+				"text": "When \"First Mate\" uses Skill, Hearthlorn additionally uses Enhanced Skill 1 time, which is considered as a Follow-Up ATK. This effect can trigger up to 1 time, and the trigger count resets when \"Voyage\" ends.",
+				"values": [
+					1
+				]
+			},
+			{
+				"k": "t:07",
+				"group": "trace",
+				"name": "The Stride Without Rest",
+				"type": "Trace",
+				"icon": "spriteoutput/skillicons/avatar/1602/SkillIcon_1602_SkillTree2.png",
+				"text": "When \"First Mate\" is present on the field, increases Hearthlorn's CRIT Rate by #1[i]%. When using Ultimate, recovers 1 Skill Point.",
+				"values": [
+					1
+				]
+			},
+			{
+				"k": "t:08",
+				"group": "trace",
+				"name": "The Dream From Youth",
+				"type": "Trace",
+				"icon": "spriteoutput/skillicons/avatar/1602/SkillIcon_1602_SkillTree3.png",
+				"text": "When Hearthlorn's SPD is equal to or higher than #1[i], increases his DMG dealt by #2[i]%. For every 1 point of SPD exceeded, additionally increases his DMG dealt by #3[i]%. Up to a max of #4[i] excess SPD can be taken into account for this effect.",
+				"values": [
+					120,
+					0.3,
+					0.01,
+					200
+				]
+			},
+			{
+				"k": "stats",
+				"group": "stat",
+				"name": "Base stats",
+				"type": "Level 80",
+				"text": "",
+				"values": [],
+				"facts": {
+					"HP": 1164,
+					"ATK": 621,
+					"DEF": 485,
+					"SPD": 102
+				}
+			}
+		]
+	],
+	"from": 0,
+	"to": 1,
+	"beta": true,
+	"betaVersion": "4.8.52"
+}

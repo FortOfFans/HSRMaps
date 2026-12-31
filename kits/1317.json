@@ -1,0 +1,920 @@
+{
+	"id": "1317",
+	"name": "Rappa",
+	"rarity": "SuperRare",
+	"element": "Imaginary",
+	"path": "Mage",
+	"status": "upgraded",
+	"snapshots": [
+		{
+			"version": "4.8",
+			"live": true,
+			"kit": 0
+		},
+		{
+			"version": "4.8.51",
+			"kit": 0
+		},
+		{
+			"version": "4.8.51",
+			"upgraded": true,
+			"kit": 1
+		},
+		{
+			"version": "4.8.52",
+			"kit": 0
+		},
+		{
+			"version": "4.8.52",
+			"upgraded": true,
+			"kit": 2
+		}
+	],
+	"kits": [
+		[
+			{
+				"k": "s:131701",
+				"group": "skill",
+				"name": "Ninjutsu: Rise Above Tumbles",
+				"type": "Basic ATK",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Normal.png",
+				"text": "Deals Imaginary DMG equal to #1[i]% of Rappa's ATK to one designated enemy.",
+				"values": [
+					1
+				],
+				"levels": "0.5;0.6;0.7;0.8;0.9;1;1.1;1.2;1.3;1.4",
+				"facts": {
+					"Energy gain": 20,
+					"Toughness": 10
+				}
+			},
+			{
+				"k": "s:131702",
+				"group": "skill",
+				"name": "Ninja Strike: Rooted Resolute",
+				"type": "Skill",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_BP.png",
+				"text": "Deals Imaginary DMG equal to #1[i]% of Rappa's ATK to all enemies.",
+				"values": [
+					1.2
+				],
+				"levels": "0.6;0.66;0.72;0.78;0.84;0.9;0.975;1.05;1.125;1.2;1.26;1.32;1.38;1.44;1.5",
+				"facts": {
+					"Skill Point cost": 1,
+					"Energy gain": 30,
+					"Toughness (all)": 10
+				}
+			},
+			{
+				"k": "s:131703",
+				"group": "skill",
+				"name": "Nindō Supreme: Aishiteru",
+				"type": "Ultimate",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Ultra.png",
+				"text": "Enters the \"Sealform\" state, immediately gains 1 extra turn, obtains #3[i] points of \"Chroma Ink,\" and increases Weakness Break Efficiency by #1[i]% and Break Effect by #2[i]%.\nWhile in the \"Sealform\" state, Basic ATK is enhanced, and Skill and Ultimate cannot be used. After using Enhanced Basic ATK, consumes 1 point of \"Chroma Ink.\" When \"Chroma Ink\" is depleted, exits the \"Sealform\" state.",
+				"values": [
+					0.5,
+					0.3,
+					3
+				],
+				"levels": "0.5,0.1,3;0.5,0.12,3;0.5,0.14,3;0.5,0.16,3;0.5,0.18,3;0.5,0.2,3;0.5,0.225,3;0.5,0.25,3;0.5,0.275,3;0.5,0.3,3;0.5,0.32,3;0.5,0.34,3;0.5,0.36,3;0.5,0.38,3;0.5,0.4,3",
+				"facts": {
+					"Energy cost": 140,
+					"Energy gain": 5
+				}
+			},
+			{
+				"k": "s:131704",
+				"group": "skill",
+				"name": "Ninja Tech: Endurance Gauge",
+				"type": "Talent",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Passive.png",
+				"text": "Each time the enemy target is Weakness Broken, Rappa gains 1 point of Charge, up to a max of #1[i] points of Charge. When Rappa next launches the third hit of \"Ningu: Demonbane Petalblade,\" additionally deals Break DMG equal to #3[i]% of Rappa's Imaginary Break DMG to all enemies. This DMG can ignore Weakness Type to reduce #4[i] Toughness, consuming all Charge. Each point of Charge increases the Break DMG multiplier by #5[i]% and increases the Toughness Reduction that can ignore Weakness Type by #6[i].\nWhen Breaking Weakness, triggers the Imaginary Weakness Break effect.",
+				"values": [
+					10,
+					0,
+					0.6,
+					2,
+					0.5,
+					1
+				],
+				"levels": "10,0,0.3,2,0.25,1;10,0,0.33,2,0.275,1;10,0,0.36,2,0.3,1;10,0,0.39,2,0.325,1;10,0,0.42,2,0.35,1;10,0,0.45,2,0.375,1;10,0,0.4875,2,0.4063,1;10,0,0.525,2,0.4375,1;10,0,0.5625,2,0.4688,1;10,0,0.6,2,0.5,1;10,0,0.63,2,0.525,1;10,0,0.66,2,0.55,1;10,0,0.69,2,0.575,1;10,0,0.72,2,0.6,1;10,0,0.75,2,0.625,1",
+				"facts": {
+					"Toughness": 2
+				}
+			},
+			{
+				"k": "s:131707",
+				"group": "skill",
+				"name": "Ninja Dash: By Leaps and Bounds",
+				"type": "Technique",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Maze.png",
+				"text": "After using Technique, enters the \"Graffiti\" state for #1[i] seconds. While in the \"Graffiti\" state, moves forward rapidly for a set distance and attacks any enemies touched. During the rapid movement, can block all enemies' attacks. Using an attack in the \"Graffiti\" state can end the state's duration early. After entering combat via attacking enemies, deals #5[i] Toughness Reduction regardless of Weakness Type and Break DMG equal to #2[i]% of Rappa's Imaginary Break DMG to each enemy target, and deals Break DMG equal to #3[i]% of Rappa's Imaginary Break DMG to adjacent targets. At the same time, this unit regenerates #4[i] Energy.",
+				"values": [
+					20,
+					2,
+					1.8,
+					10,
+					30
+				],
+				"levels": "20,2,1.8,10,30",
+				"facts": {
+					"Toughness": 30
+				}
+			},
+			{
+				"k": "s:131708",
+				"group": "skill",
+				"name": "Ningu: Demonbane Petalblade",
+				"type": "Basic ATK",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Normal.png",
+				"text": "",
+				"values": [
+					1,
+					0.5,
+					1,
+					0.5
+				],
+				"levels": "0.6,0.3,0.6,0.5;0.68,0.34,0.68,0.5;0.76,0.38,0.76,0.5;0.84,0.42,0.84,0.5;0.92,0.46,0.92,0.5;1,0.5,1,0.5;1.08,0.54,1.08,0.5;1.16,0.58,1.16,0.5;1.24,0.62,1.24,0.5;1.32,0.66,1.32,0.5",
+				"facts": {
+					"Energy gain": 5,
+					"Toughness": 10,
+					"Toughness (adjacent)": 5
+				}
+			},
+			{
+				"k": "s:131710",
+				"group": "skill",
+				"name": "Ningu: Demonbane Petalblade",
+				"type": "Basic ATK",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Normal.png",
+				"text": "",
+				"values": [
+					1,
+					0.5
+				],
+				"levels": "0.6,0.3;0.68,0.34;0.76,0.38;0.84,0.42;0.92,0.46;1,0.5;1.08,0.54;1.16,0.58;1.24,0.62;1.32,0.66",
+				"facts": {
+					"Energy gain": 5,
+					"Toughness": 10,
+					"Toughness (adjacent)": 5
+				}
+			},
+			{
+				"k": "s:131712",
+				"group": "skill",
+				"name": "Ningu: Demonbane Petalblade",
+				"type": "Basic ATK",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Normal.png",
+				"text": "",
+				"values": [
+					1
+				],
+				"levels": "0.6;0.68;0.76;0.84;0.92;1;1.08;1.16;1.24;1.32",
+				"facts": {
+					"Energy gain": 10,
+					"Toughness (all)": 5
+				}
+			},
+			{
+				"k": "s:131718",
+				"group": "skill",
+				"name": "Ningu: Demonbane Petalblade",
+				"type": "Basic ATK",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Normal.png",
+				"text": "Launches \"Ningu: Demonbane Petalblade.\" The first 2 hits deal Imaginary DMG equal to #1[i]% of Rappa's ATK to one designated enemy and Imaginary DMG equal to #2[i]% of Rappa's ATK to adjacent targets, and the 3rd hit deals Imaginary DMG equal to #3[i]% of Rappa's ATK to all enemies.\nEnhanced Basic ATK will not recover Skill Points. Attacking enemies that don't have Imaginary Weakness can also reduce Toughness, whose effect is equal to #4[i]% of the original Toughness Reduction. When Breaking Weakness, triggers the Imaginary Weakness Break effect.",
+				"values": [
+					1,
+					0.5,
+					1,
+					0.5
+				],
+				"levels": "0.6,0.3,0.6,0.5;0.68,0.34,0.68,0.5;0.76,0.38,0.76,0.5;0.84,0.42,0.84,0.5;0.92,0.46,0.92,0.5;1,0.5,1,0.5;1.08,0.54,1.08,0.5;1.16,0.58,1.16,0.5;1.24,0.62,1.24,0.5;1.32,0.66,1.32,0.5",
+				"facts": {
+					"Toughness": 25,
+					"Toughness (adjacent)": 15
+				}
+			},
+			{
+				"k": "e:1",
+				"group": "eidolon",
+				"name": "Returned Is the Revenant With No Ferry Toll",
+				"type": "E1",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Rank1.png",
+				"text": "During the \"Sealform\" state entered by using Ultimate, DMG dealt by Rappa ignores #1[i]% of the targets' DEF. After exiting the \"Sealform\" state, regenerates #2[i] Energy.",
+				"values": [
+					0.15,
+					20
+				]
+			},
+			{
+				"k": "e:2",
+				"group": "eidolon",
+				"name": "Free Is the Mind Enlightened by Haikus",
+				"type": "E2",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Rank2.png",
+				"text": "The Enhanced Basic ATK's first 2 hits have their Toughness Reduction against the one designated enemy increased by #1[i]%.",
+				"values": [
+					0.5
+				]
+			},
+			{
+				"k": "e:3",
+				"group": "eidolon",
+				"name": "Many Are the Shrines That Repel No Hell",
+				"type": "E3",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_BP.png",
+				"text": "Skill Lv. +2, up to a maximum of Lv. 15.\nTalent Lv. +2, up to a maximum of Lv. 15.",
+				"values": []
+			},
+			{
+				"k": "e:4",
+				"group": "eidolon",
+				"name": "Lost Is the Nindō Devoured by Time",
+				"type": "E4",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Rank4.png",
+				"text": "While in the \"Sealform\" state, increases all allies' SPD by #1[i]%.",
+				"values": [
+					0.12
+				]
+			},
+			{
+				"k": "e:5",
+				"group": "eidolon",
+				"name": "Steady Is The Ranger With Unerring Arrows",
+				"type": "E5",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Ultra.png",
+				"text": "Ultimate Lv. +2, up to a maximum of Lv. 15.\nBasic ATK Lv. +1, up to a maximum of Lv. 10.",
+				"values": []
+			},
+			{
+				"k": "e:6",
+				"group": "eidolon",
+				"name": "Righteous Is the Wrath That Spares No Evil",
+				"type": "E6",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Rank6.png",
+				"text": "When battle starts, Rappa gains #1[i] point(s) of her Talent's Charge, and its upper limit increases by #2[i] point(s). After launching the third hit of \"Ningu: Demonbane Petalblade,\" gains #1[i] point(s) of Charge.",
+				"values": [
+					5,
+					5
+				]
+			},
+			{
+				"k": "t:06",
+				"group": "trace",
+				"name": "Ninjutsu Inscription: Sky High",
+				"type": "Trace",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_SkillTree1.png",
+				"text": "When the Weakness of an elite-level or higher enemy is broken, Rappa additionally gains #2[i] point(s) of Charge and regenerates #1[i] Energy.",
+				"values": [
+					10,
+					1
+				]
+			},
+			{
+				"k": "t:07",
+				"group": "trace",
+				"name": "Ninjutsu Inscription: Sea Echo",
+				"type": "Trace",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_SkillTree2.png",
+				"text": "While in the \"Sealform\" state, after Rappa uses Enhanced Basic ATK to deal DMG to a Weakness Broken enemy target, converts the Toughness Reduction from this instance of DMG to 1 instance of #1[i]% Super Break DMG.",
+				"values": [
+					0.6
+				]
+			},
+			{
+				"k": "t:08",
+				"group": "trace",
+				"name": "Ninjutsu Inscription: Withered Leaf",
+				"type": "Trace",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_SkillTree3.png",
+				"text": "When an enemy target becomes Weakness Broken, increases the Break DMG taken by #1[i]%. If Rappa's current ATK is higher than #2[i], for every 100 excess ATK, additionally increases this value by #3[i]%, up to a max additional increase of #4[i]%. This effect lasts for #5[i] turn(s).",
+				"values": [
+					0.02,
+					2400,
+					0.01,
+					0.08,
+					2
+				]
+			},
+			{
+				"k": "stats",
+				"group": "stat",
+				"name": "Base stats",
+				"type": "Level 80",
+				"text": "",
+				"values": [],
+				"facts": {
+					"HP": 1087,
+					"ATK": 718,
+					"DEF": 461,
+					"SPD": 96
+				}
+			}
+		],
+		[
+			{
+				"k": "s:131701",
+				"group": "skill",
+				"name": "Ninjutsu: Rise Above Tumbles",
+				"type": "Basic ATK",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Normal.png",
+				"text": "Deals Imaginary DMG equal to #1[i]% of Rappa's ATK to one designated enemy.",
+				"values": [
+					1
+				],
+				"levels": "0.5;0.6;0.7;0.8;0.9;1;1.1;1.2;1.3;1.4",
+				"facts": {
+					"Energy gain": 20,
+					"Toughness": 10
+				}
+			},
+			{
+				"k": "s:131702",
+				"group": "skill",
+				"name": "Ninja Strike: Rooted Resolute",
+				"type": "Skill",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_BP.png",
+				"text": "Deals Imaginary DMG equal to #1[i]% of Rappa's ATK to all enemies.",
+				"values": [
+					1.2
+				],
+				"levels": "0.6;0.66;0.72;0.78;0.84;0.9;0.975;1.05;1.125;1.2;1.26;1.32;1.38;1.44;1.5",
+				"facts": {
+					"Skill Point cost": 1,
+					"Energy gain": 30,
+					"Toughness (all)": 10
+				}
+			},
+			{
+				"k": "s:131703",
+				"group": "skill",
+				"name": "Nindō Supreme: Aishiteru",
+				"type": "Ultimate",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Ultra.png",
+				"text": "Enters the \"Sealform\" state, immediately gains 1 extra turn, obtains #3[i] points of \"Chroma Ink,\" and increases Weakness Break Efficiency by #1[i]% and Break Effect by #2[i]%.\nWhile in the \"Sealform\" state, Basic ATK is enhanced, and Skill and Ultimate cannot be used. After using Enhanced Basic ATK, consumes 1 point of \"Chroma Ink.\" When \"Chroma Ink\" is depleted, exits the \"Sealform\" state.",
+				"values": [
+					0.5,
+					0.3,
+					3
+				],
+				"levels": "0.5,0.1,3;0.5,0.12,3;0.5,0.14,3;0.5,0.16,3;0.5,0.18,3;0.5,0.2,3;0.5,0.225,3;0.5,0.25,3;0.5,0.275,3;0.5,0.3,3;0.5,0.32,3;0.5,0.34,3;0.5,0.36,3;0.5,0.38,3;0.5,0.4,3",
+				"facts": {
+					"Energy cost": 140,
+					"Energy gain": 5
+				}
+			},
+			{
+				"k": "s:131704",
+				"group": "skill",
+				"name": "Ninja Tech: Endurance Gauge",
+				"type": "Talent",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Passive.png",
+				"text": "Each time an enemy target is Weakness Broken, Rappa gains 1 Charge, up to a max of #1[i] Charge. When Rappa next uses the third hit of \"Ningu: Demonbane Petalblade,\" additionally deals Break DMG equal to #3[i]% of her Imaginary Break DMG to all enemies. This DMG can ignore Weakness Type to reduce Toughness by #4[i], and consumes all Charge. Each Charge increases this instance of Break DMG multiplier by #5[i]% and increases the Toughness Reduction that ignores Weakness Type by #6[i]. When Breaking Weakness, triggers the Imaginary Weakness Break effect.\nFor every 1 Charge Rappa gains, her Break Effect increases by #7[f1]% and she gains a #8[f1]% Contra-Break DMG Boost, stacking up to #9[i] times. Charge gained when it is maxed can still be stacked.\nFinality: Contra-Break: When using the first hit of the Enhanced Basic ATK \"Ningu: Demonbane Petalblade,\" immediately gains #10[i] Charge.",
+				"values": [
+					20,
+					0,
+					1,
+					2,
+					1,
+					1,
+					0.04,
+					0.02,
+					15,
+					3
+				],
+				"levels": "20,0,0.5,2,0.5,1,0.02,0.01,15,3;20,0,0.55,2,0.55,1,0.022,0.011,15,3;20,0,0.6,2,0.6,1,0.024,0.012,15,3;20,0,0.65,2,0.65,1,0.026,0.013,15,3;20,0,0.7,2,0.7,1,0.028,0.014,15,3;20,0,0.75,2,0.75,1,0.03,0.015,15,3;20,0,0.8125,2,0.8125,1,0.0325,0.0163,15,3;20,0,0.875,2,0.875,1,0.035,0.0175,15,3;20,0,0.9375,2,0.9375,1,0.0375,0.0188,15,3;20,0,1,2,1,1,0.04,0.02,15,3;20,0,1.05,2,1.05,1,0.042,0.021,15,3;20,0,1.1,2,1.1,1,0.044,0.022,15,3;20,0,1.15,2,1.15,1,0.046,0.023,15,3;20,0,1.2,2,1.2,1,0.048,0.024,15,3;20,0,1.25,2,1.25,1,0.05,0.025,15,3",
+				"facts": {
+					"Toughness": 2
+				}
+			},
+			{
+				"k": "s:131707",
+				"group": "skill",
+				"name": "Ninja Dash: By Leaps and Bounds",
+				"type": "Technique",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Maze.png",
+				"text": "After using Technique, enters the \"Graffiti\" state for #1[i] seconds. While in the \"Graffiti\" state, moves forward rapidly for a set distance and attacks any enemies touched. During the rapid movement, can block all enemies' attacks. Using an attack in the \"Graffiti\" state can end the state's duration early. After entering combat via attacking enemies, deals #5[i] Toughness Reduction regardless of Weakness Type and Break DMG equal to #2[i]% of Rappa's Imaginary Break DMG to each enemy target, and deals Break DMG equal to #3[i]% of Rappa's Imaginary Break DMG to adjacent targets. At the same time, this unit regenerates #4[i] Energy.",
+				"values": [
+					20,
+					2,
+					1.8,
+					10,
+					30
+				],
+				"levels": "20,2,1.8,10,30",
+				"facts": {
+					"Toughness": 30
+				}
+			},
+			{
+				"k": "s:131708",
+				"group": "skill",
+				"name": "Ningu: Demonbane Petalblade",
+				"type": "Basic ATK",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Normal.png",
+				"text": "",
+				"values": [
+					1,
+					0.5,
+					1,
+					0.5
+				],
+				"levels": "0.6,0.3,0.6,0.5;0.68,0.34,0.68,0.5;0.76,0.38,0.76,0.5;0.84,0.42,0.84,0.5;0.92,0.46,0.92,0.5;1,0.5,1,0.5;1.08,0.54,1.08,0.5;1.16,0.58,1.16,0.5;1.24,0.62,1.24,0.5;1.32,0.66,1.32,0.5",
+				"facts": {
+					"Energy gain": 5,
+					"Toughness": 10,
+					"Toughness (adjacent)": 5
+				}
+			},
+			{
+				"k": "s:131710",
+				"group": "skill",
+				"name": "Ningu: Demonbane Petalblade",
+				"type": "Basic ATK",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Normal.png",
+				"text": "",
+				"values": [
+					1,
+					0.5
+				],
+				"levels": "0.6,0.3;0.68,0.34;0.76,0.38;0.84,0.42;0.92,0.46;1,0.5;1.08,0.54;1.16,0.58;1.24,0.62;1.32,0.66",
+				"facts": {
+					"Energy gain": 5,
+					"Toughness": 10,
+					"Toughness (adjacent)": 5
+				}
+			},
+			{
+				"k": "s:131712",
+				"group": "skill",
+				"name": "Ningu: Demonbane Petalblade",
+				"type": "Basic ATK",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Normal.png",
+				"text": "",
+				"values": [
+					1
+				],
+				"levels": "0.6;0.68;0.76;0.84;0.92;1;1.08;1.16;1.24;1.32",
+				"facts": {
+					"Energy gain": 10,
+					"Toughness (all)": 5
+				}
+			},
+			{
+				"k": "s:131718",
+				"group": "skill",
+				"name": "Ningu: Demonbane Petalblade",
+				"type": "Basic ATK",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Normal.png",
+				"text": "Launches \"Ningu: Demonbane Petalblade.\" The first 2 hits deal Imaginary DMG equal to #1[i]% of Rappa's ATK to one designated enemy and Imaginary DMG equal to #2[i]% of Rappa's ATK to adjacent targets, and the 3rd hit deals Imaginary DMG equal to #3[i]% of Rappa's ATK to all enemies.\nEnhanced Basic ATK will not recover Skill Points. Attacking enemies that don't have Imaginary Weakness can also reduce Toughness, whose effect is equal to #8[i]% of the original Toughness Reduction. When Breaking Weakness, triggers the Imaginary Weakness Break effect.\nFinality: Contra-Break: This ability's CRIT DMG increases by #5[i]%. The first 2 hits deal Rappa's #4[i]% Imaginary Contra-Break DMG to one designated enemy instead, and deal Rappa's #6[i]% Imaginary Contra-Break DMG to adjacent targets. The 3rd hit deals Rappa's #7[i]% Imaginary Contra-Break DMG to all enemies instead.",
+				"values": [
+					1,
+					0.5,
+					1,
+					2,
+					0.6,
+					1.6,
+					2,
+					0.5
+				],
+				"levels": "0.6,0.3,0.6,1.5,0.3,1.2,1.5,0.5;0.68,0.34,0.68,1.6,0.36,1.28,1.6,0.5;0.76,0.38,0.76,1.7,0.42,1.36,1.7,0.5;0.84,0.42,0.84,1.8,0.48,1.44,1.8,0.5;0.92,0.46,0.92,1.9,0.54,1.52,1.9,0.5;1,0.5,1,2,0.6,1.6,2,0.5;1.08,0.54,1.08,2.1,0.66,1.68,2.1,0.5;1.16,0.58,1.16,2.2,0.72,1.76,2.2,0.5;1.24,0.62,1.24,2.3,0.78,1.84,2.3,0.5;1.32,0.66,1.32,2.4,0.84,1.92,2.4,0.5",
+				"facts": {
+					"Toughness": 25,
+					"Toughness (adjacent)": 15
+				}
+			},
+			{
+				"k": "s:131730",
+				"group": "trace",
+				"name": "Coda Amplification: Ninjutsu Seal",
+				"type": "Innate Trace",
+				"text": "During Finality Chorus, Rappa enters the Finality: Contra-Break state, and Break DMG dealt by this unit is upgraded to Contra-Break DMG.",
+				"values": [
+					0
+				],
+				"levels": "0"
+			},
+			{
+				"k": "e:1",
+				"group": "eidolon",
+				"name": "Returned Is the Revenant With No Ferry Toll",
+				"type": "E1",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Rank1.png",
+				"text": "During the \"Sealform\" state entered by using Ultimate, DMG dealt by Rappa ignores #1[i]% of the targets' DEF. After exiting the \"Sealform\" state, regenerates #2[i] Energy.",
+				"values": [
+					0.2,
+					20
+				]
+			},
+			{
+				"k": "e:2",
+				"group": "eidolon",
+				"name": "Free Is the Mind Enlightened by Haikus",
+				"type": "E2",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Rank2.png",
+				"text": "The Enhanced Basic ATK's first 2 hits have their Toughness Reduction against the one designated enemy increased by #1[i]%. When Rappa enters Finality: Contra-Break state, immediately gains #2[i] Charge.",
+				"values": [
+					0.5,
+					5
+				]
+			},
+			{
+				"k": "e:3",
+				"group": "eidolon",
+				"name": "Many Are the Shrines That Repel No Hell",
+				"type": "E3",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_BP.png",
+				"text": "Skill Lv. +2, up to a maximum of Lv. 15.\nTalent Lv. +2, up to a maximum of Lv. 15.",
+				"values": []
+			},
+			{
+				"k": "e:4",
+				"group": "eidolon",
+				"name": "Lost Is the Nindō Devoured by Time",
+				"type": "E4",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Rank4.png",
+				"text": "While in the \"Sealform\" state, all allies' SPD increases by #1[i]%.",
+				"values": [
+					0.12
+				]
+			},
+			{
+				"k": "e:5",
+				"group": "eidolon",
+				"name": "Steady Is the Ranger With Unerring Arrows",
+				"type": "E5",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Ultra.png",
+				"text": "Ultimate Lv. +2, up to a maximum of Lv. 15.\nBasic ATK Lv. +1, up to a maximum of Lv. 10.",
+				"values": []
+			},
+			{
+				"k": "e:6",
+				"group": "eidolon",
+				"name": "Righteous Is the Wrath That Spares No Evil",
+				"type": "E6",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Rank6.png",
+				"text": "When battle starts, Rappa gains #1[i] point(s) of her Talent's Charge, and its upper limit increases by #2[i] point(s). After launching the third hit of \"Ningu: Demonbane Petalblade,\" gains #1[i] Charge.",
+				"values": [
+					5,
+					5
+				]
+			},
+			{
+				"k": "t:06",
+				"group": "trace",
+				"name": "Ninjutsu Inscription: Sky High",
+				"type": "Trace",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_SkillTree1.png",
+				"text": "When the Weakness of an Elite enemy target or higher is broken, Rappa additionally gains #2[i] Charge and regenerates #1[i] Energy.",
+				"values": [
+					10,
+					2
+				]
+			},
+			{
+				"k": "t:07",
+				"group": "trace",
+				"name": "Ninjutsu Inscription: Sea Echo",
+				"type": "Trace",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_SkillTree2.png",
+				"text": "While in the \"Sealform\" state, Rappa's CRIT Rate increases by #2[i]% and CRIT DMG increases by #3[i]%. After using Enhanced Basic ATK to deal DMG to a Weakness Broken enemy target, converts the Toughness Reduction from this instance of DMG to 1 instance of #1[i]% Super Break DMG.",
+				"values": [
+					0.6,
+					0.5,
+					0.6
+				]
+			},
+			{
+				"k": "t:08",
+				"group": "trace",
+				"name": "Ninjutsu Inscription: Withered Leaf",
+				"type": "Trace",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_SkillTree3.png",
+				"text": "When an enemy target's Weakness is broken or Contra-Toughness triggers Contra-Break, the Break DMG they receive increases by #1[i]%, lasting for #2[i] turn(s).",
+				"values": [
+					0.1,
+					2
+				]
+			},
+			{
+				"k": "stats",
+				"group": "stat",
+				"name": "Base stats",
+				"type": "Level 80",
+				"text": "",
+				"values": [],
+				"facts": {
+					"HP": 1087,
+					"ATK": 718,
+					"DEF": 461,
+					"SPD": 96
+				}
+			}
+		],
+		[
+			{
+				"k": "s:131701",
+				"group": "skill",
+				"name": "Ninjutsu: Rise Above Tumbles",
+				"type": "Basic ATK",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Normal.png",
+				"text": "Deals Imaginary DMG equal to #1[i]% of Rappa's ATK to one designated enemy.",
+				"values": [
+					1
+				],
+				"levels": "0.5;0.6;0.7;0.8;0.9;1;1.1;1.2;1.3;1.4",
+				"facts": {
+					"Energy gain": 20,
+					"Toughness": 10
+				}
+			},
+			{
+				"k": "s:131702",
+				"group": "skill",
+				"name": "Ninja Strike: Rooted Resolute",
+				"type": "Skill",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_BP.png",
+				"text": "Deals Imaginary DMG equal to #1[i]% of Rappa's ATK to all enemies.",
+				"values": [
+					1.2
+				],
+				"levels": "0.6;0.66;0.72;0.78;0.84;0.9;0.975;1.05;1.125;1.2;1.26;1.32;1.38;1.44;1.5",
+				"facts": {
+					"Skill Point cost": 1,
+					"Energy gain": 30,
+					"Toughness (all)": 10
+				}
+			},
+			{
+				"k": "s:131703",
+				"group": "skill",
+				"name": "Nindō Supreme: Aishiteru",
+				"type": "Ultimate",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Ultra.png",
+				"text": "Enters the \"Sealform\" state, immediately gains 1 extra turn, obtains #3[i] points of \"Chroma Ink,\" and increases Weakness Break Efficiency by #1[i]% and Break Effect by #2[i]%.\nWhile in the \"Sealform\" state, Basic ATK is enhanced, and Skill and Ultimate cannot be used. After using Enhanced Basic ATK, consumes 1 point of \"Chroma Ink.\" When \"Chroma Ink\" is depleted, exits the \"Sealform\" state.",
+				"values": [
+					0.5,
+					0.3,
+					3
+				],
+				"levels": "0.5,0.1,3;0.5,0.12,3;0.5,0.14,3;0.5,0.16,3;0.5,0.18,3;0.5,0.2,3;0.5,0.225,3;0.5,0.25,3;0.5,0.275,3;0.5,0.3,3;0.5,0.32,3;0.5,0.34,3;0.5,0.36,3;0.5,0.38,3;0.5,0.4,3",
+				"facts": {
+					"Energy cost": 140,
+					"Energy gain": 5
+				}
+			},
+			{
+				"k": "s:131704",
+				"group": "skill",
+				"name": "Ninja Tech: Endurance Gauge",
+				"type": "Talent",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Passive.png",
+				"text": "Each time an enemy target is Weakness Broken, Rappa gains 1 Charge, up to a max of #1[i] Charge. When Rappa next uses the third hit of \"Ningu: Demonbane Petalblade,\" additionally deals Break DMG equal to #3[i]% of her Imaginary Break DMG to all enemies. This DMG can ignore Weakness Type to reduce Toughness by #4[i], and consumes all Charge. Each Charge increases this instance of Break DMG multiplier by #5[i]% and increases the Toughness Reduction that ignores Weakness Type by #6[i]. When Breaking Weakness, triggers the Imaginary Weakness Break effect.\nFor every 1 Charge Rappa gains, her Break Effect increases by #7[f1]% and she gains a #8[f1]% Contra-Break DMG Boost, stacking up to #9[i] times. Charge gained when it is maxed can still be stacked.\nFinality: Contra-Break: When using the first hit of the Enhanced Basic ATK \"Ningu: Demonbane Petalblade,\" immediately gains #10[i] Charge.",
+				"values": [
+					20,
+					0,
+					1,
+					2,
+					1,
+					1,
+					0.04,
+					0.02,
+					15,
+					3
+				],
+				"levels": "20,0,0.5,2,0.5,1,0.02,0.01,15,3;20,0,0.55,2,0.55,1,0.022,0.011,15,3;20,0,0.6,2,0.6,1,0.024,0.012,15,3;20,0,0.65,2,0.65,1,0.026,0.013,15,3;20,0,0.7,2,0.7,1,0.028,0.014,15,3;20,0,0.75,2,0.75,1,0.03,0.015,15,3;20,0,0.8125,2,0.8125,1,0.0325,0.0163,15,3;20,0,0.875,2,0.875,1,0.035,0.0175,15,3;20,0,0.9375,2,0.9375,1,0.0375,0.0188,15,3;20,0,1,2,1,1,0.04,0.02,15,3;20,0,1.05,2,1.05,1,0.042,0.021,15,3;20,0,1.1,2,1.1,1,0.044,0.022,15,3;20,0,1.15,2,1.15,1,0.046,0.023,15,3;20,0,1.2,2,1.2,1,0.048,0.024,15,3;20,0,1.25,2,1.25,1,0.05,0.025,15,3",
+				"facts": {
+					"Toughness": 2
+				}
+			},
+			{
+				"k": "s:131707",
+				"group": "skill",
+				"name": "Ninja Dash: By Leaps and Bounds",
+				"type": "Technique",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Maze.png",
+				"text": "After using Technique, enters the \"Graffiti\" state for #1[i] seconds. While in the \"Graffiti\" state, moves forward rapidly for a set distance and attacks any enemies touched. During the rapid movement, can block all enemies' attacks. Using an attack in the \"Graffiti\" state can end the state's duration early. After entering combat via attacking enemies, deals #5[i] Toughness Reduction regardless of Weakness Type and Break DMG equal to #2[i]% of Rappa's Imaginary Break DMG to each enemy target, and deals Break DMG equal to #3[i]% of Rappa's Imaginary Break DMG to adjacent targets. At the same time, this unit regenerates #4[i] Energy.",
+				"values": [
+					20,
+					2,
+					1.8,
+					10,
+					30
+				],
+				"levels": "20,2,1.8,10,30",
+				"facts": {
+					"Toughness": 30
+				}
+			},
+			{
+				"k": "s:131708",
+				"group": "skill",
+				"name": "Ningu: Demonbane Petalblade",
+				"type": "Basic ATK",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Normal.png",
+				"text": "",
+				"values": [
+					1,
+					0.5,
+					1,
+					0.5
+				],
+				"levels": "0.6,0.3,0.6,0.5;0.68,0.34,0.68,0.5;0.76,0.38,0.76,0.5;0.84,0.42,0.84,0.5;0.92,0.46,0.92,0.5;1,0.5,1,0.5;1.08,0.54,1.08,0.5;1.16,0.58,1.16,0.5;1.24,0.62,1.24,0.5;1.32,0.66,1.32,0.5",
+				"facts": {
+					"Energy gain": 5,
+					"Toughness": 10,
+					"Toughness (adjacent)": 5
+				}
+			},
+			{
+				"k": "s:131710",
+				"group": "skill",
+				"name": "Ningu: Demonbane Petalblade",
+				"type": "Basic ATK",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Normal.png",
+				"text": "",
+				"values": [
+					1,
+					0.5
+				],
+				"levels": "0.6,0.3;0.68,0.34;0.76,0.38;0.84,0.42;0.92,0.46;1,0.5;1.08,0.54;1.16,0.58;1.24,0.62;1.32,0.66",
+				"facts": {
+					"Energy gain": 5,
+					"Toughness": 10,
+					"Toughness (adjacent)": 5
+				}
+			},
+			{
+				"k": "s:131712",
+				"group": "skill",
+				"name": "Ningu: Demonbane Petalblade",
+				"type": "Basic ATK",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Normal.png",
+				"text": "",
+				"values": [
+					1
+				],
+				"levels": "0.6;0.68;0.76;0.84;0.92;1;1.08;1.16;1.24;1.32",
+				"facts": {
+					"Energy gain": 10,
+					"Toughness (all)": 5
+				}
+			},
+			{
+				"k": "s:131718",
+				"group": "skill",
+				"name": "Ningu: Demonbane Petalblade",
+				"type": "Basic ATK",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Normal.png",
+				"text": "Launches \"Ningu: Demonbane Petalblade.\" The first 2 hits deal Imaginary DMG equal to #1[i]% of Rappa's ATK to one designated enemy and Imaginary DMG equal to #2[i]% of Rappa's ATK to adjacent targets, and the 3rd hit deals Imaginary DMG equal to #3[i]% of Rappa's ATK to all enemies.\nEnhanced Basic ATK will not recover Skill Points. Attacking enemies that don't have Imaginary Weakness can also reduce Toughness, whose effect is equal to #8[i]% of the original Toughness Reduction. When Breaking Weakness, triggers the Imaginary Weakness Break effect.\nFinality: Contra-Break: This ability's CRIT DMG increases by #5[i]%. The first 2 hits deal Rappa's #4[i]% Imaginary Contra-Break DMG to one designated enemy instead, and deal Rappa's #6[i]% Imaginary Contra-Break DMG to adjacent targets. The 3rd hit deals Rappa's #7[i]% Imaginary Contra-Break DMG to all enemies instead.",
+				"values": [
+					1,
+					0.5,
+					1,
+					2,
+					0.6,
+					1.6,
+					2,
+					0.5
+				],
+				"levels": "0.6,0.3,0.6,1.5,0.3,1.2,1.5,0.5;0.68,0.34,0.68,1.6,0.36,1.28,1.6,0.5;0.76,0.38,0.76,1.7,0.42,1.36,1.7,0.5;0.84,0.42,0.84,1.8,0.48,1.44,1.8,0.5;0.92,0.46,0.92,1.9,0.54,1.52,1.9,0.5;1,0.5,1,2,0.6,1.6,2,0.5;1.08,0.54,1.08,2.1,0.66,1.68,2.1,0.5;1.16,0.58,1.16,2.2,0.72,1.76,2.2,0.5;1.24,0.62,1.24,2.3,0.78,1.84,2.3,0.5;1.32,0.66,1.32,2.4,0.84,1.92,2.4,0.5",
+				"facts": {
+					"Toughness": 25,
+					"Toughness (adjacent)": 15
+				}
+			},
+			{
+				"k": "s:131730",
+				"group": "trace",
+				"name": "Coda Amplification: Ninjutsu Seal",
+				"type": "Innate Trace",
+				"text": "During Finality Chorus, Rappa enters the Finality: Contra-Break state, and Break DMG dealt by this unit is upgraded to Contra-Break DMG.",
+				"values": [
+					0
+				],
+				"levels": "0"
+			},
+			{
+				"k": "e:1",
+				"group": "eidolon",
+				"name": "Returned Is the Revenant With No Ferry Toll",
+				"type": "E1",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Rank1.png",
+				"text": "During the \"Sealform\" state entered by using Ultimate, DMG dealt by Rappa ignores #1[i]% of the targets' DEF. After exiting the \"Sealform\" state, regenerates #2[i] Energy.",
+				"values": [
+					0.2,
+					20
+				]
+			},
+			{
+				"k": "e:2",
+				"group": "eidolon",
+				"name": "Free Is the Mind Enlightened by Haikus",
+				"type": "E2",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Rank2.png",
+				"text": "The Enhanced Basic ATK's first 2 hits have their Toughness Reduction against the one designated enemy increased by #1[i]%. When Rappa enters Finality: Contra-Break state, immediately gains #2[i] Charge.",
+				"values": [
+					0.5,
+					5
+				]
+			},
+			{
+				"k": "e:3",
+				"group": "eidolon",
+				"name": "Many Are the Shrines That Repel No Hell",
+				"type": "E3",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_BP.png",
+				"text": "Skill Lv. +2, up to a maximum of Lv. 15.\nTalent Lv. +2, up to a maximum of Lv. 15.",
+				"values": []
+			},
+			{
+				"k": "e:4",
+				"group": "eidolon",
+				"name": "Lost Is the Nindō Devoured by Time",
+				"type": "E4",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Rank4.png",
+				"text": "While in the \"Sealform\" state, all allies' SPD increases by #1[i]%.",
+				"values": [
+					0.12
+				]
+			},
+			{
+				"k": "e:5",
+				"group": "eidolon",
+				"name": "Steady Is The Ranger With Unerring Arrows",
+				"type": "E5",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Ultra.png",
+				"text": "Ultimate Lv. +2, up to a maximum of Lv. 15.\nBasic ATK Lv. +1, up to a maximum of Lv. 10.",
+				"values": []
+			},
+			{
+				"k": "e:6",
+				"group": "eidolon",
+				"name": "Righteous Is the Wrath That Spares No Evil",
+				"type": "E6",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_Rank6.png",
+				"text": "When battle starts, Rappa gains #1[i] point(s) of her Talent's Charge, and its upper limit increases by #2[i] point(s). After launching the third hit of \"Ningu: Demonbane Petalblade,\" gains #1[i] point(s) of Charge.",
+				"values": [
+					5,
+					5
+				]
+			},
+			{
+				"k": "t:06",
+				"group": "trace",
+				"name": "Ninjutsu Inscription: Sky High",
+				"type": "Trace",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_SkillTree1.png",
+				"text": "When the Weakness of an Elite enemy target or higher is broken, Rappa additionally gains #2[i] Charge and regenerates #1[i] Energy.",
+				"values": [
+					10,
+					2
+				]
+			},
+			{
+				"k": "t:07",
+				"group": "trace",
+				"name": "Ninjutsu Inscription: Sea Echo",
+				"type": "Trace",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_SkillTree2.png",
+				"text": "While in the \"Sealform\" state, Rappa's CRIT Rate increases by #2[i]% and CRIT DMG increases by #3[i]%. After using Enhanced Basic ATK to deal DMG to a Weakness Broken enemy target, converts the Toughness Reduction from this instance of DMG to 1 instance of #1[i]% Super Break DMG.",
+				"values": [
+					0.6,
+					0.5,
+					0.6
+				]
+			},
+			{
+				"k": "t:08",
+				"group": "trace",
+				"name": "Ninjutsu Inscription: Withered Leaf",
+				"type": "Trace",
+				"icon": "spriteoutput/skillicons/avatar/1317/SkillIcon_1317_SkillTree3.png",
+				"text": "When an enemy target is Weakness Broken or Contra-Toughness triggers Contra-Break, the Break DMG they receive increases by #1[i]%, lasting for #2[i] turn(s).",
+				"values": [
+					0.1,
+					2
+				]
+			},
+			{
+				"k": "stats",
+				"group": "stat",
+				"name": "Base stats",
+				"type": "Level 80",
+				"text": "",
+				"values": [],
+				"facts": {
+					"HP": 1087,
+					"ATK": 718,
+					"DEF": 461,
+					"SPD": 96
+				}
+			}
+		]
+	],
+	"from": 0,
+	"to": 4,
+	"beta": true,
+	"betaVersion": "4.8.52"
+}

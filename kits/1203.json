@@ -1,0 +1,660 @@
+{
+	"id": "1203",
+	"name": "Luocha",
+	"rarity": "SuperRare",
+	"element": "Imaginary",
+	"path": "Priest",
+	"status": "upgraded",
+	"snapshots": [
+		{
+			"version": "4.8",
+			"live": true,
+			"kit": 0
+		},
+		{
+			"version": "4.8.51",
+			"kit": 0
+		},
+		{
+			"version": "4.8.51",
+			"upgraded": true,
+			"kit": 1
+		},
+		{
+			"version": "4.8.52",
+			"kit": 0
+		},
+		{
+			"version": "4.8.52",
+			"upgraded": true,
+			"kit": 2
+		}
+	],
+	"kits": [
+		[
+			{
+				"k": "s:120301",
+				"group": "skill",
+				"name": "Thorns of the Abyss",
+				"type": "Basic ATK",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Normal.png",
+				"text": "Deals Imaginary DMG equal to #1[i]% of Luocha's ATK to one designated enemy.",
+				"values": [
+					1
+				],
+				"levels": "0.5;0.6;0.7;0.8;0.9;1;1.1;1.2;1.3;1.4",
+				"facts": {
+					"Energy gain": 20,
+					"Toughness": 10
+				}
+			},
+			{
+				"k": "s:120302",
+				"group": "skill",
+				"name": "Prayer of Abyss Flower",
+				"type": "Skill",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_BP.png",
+				"text": "After using his Skill, Luocha immediately restores the target ally's HP equal to #1[i]% of Luocha's ATK plus #2[i]. Meanwhile, Luocha gains 1 stack of Abyss Flower.\nWhen any ally's HP percentage drops to #3[i]% or lower, an effect equivalent to Luocha's Skill will immediately be triggered and applied to this ally for one time (without consuming Skill Points). This effect can be triggered again after #4[i] turn(s).",
+				"values": [
+					0.6,
+					800,
+					0.5,
+					2
+				],
+				"levels": "0.4,200,0.5,2;0.425,320,0.5,2;0.45,410,0.5,2;0.475,500,0.5,2;0.5,560,0.5,2;0.52,620,0.5,2;0.54,665,0.5,2;0.56,710,0.5,2;0.58,755,0.5,2;0.6,800,0.5,2;0.62,845,0.5,2;0.64,890,0.5,2;0.66,935,0.5,2;0.68,980,0.5,2;0.7,1025,0.5,2",
+				"facts": {
+					"Skill Point cost": 1,
+					"Energy gain": 30
+				}
+			},
+			{
+				"k": "s:120303",
+				"group": "skill",
+				"name": "Death Wish",
+				"type": "Ultimate",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Ultra.png",
+				"text": "Removes #2[i] buff(s) from all enemies and deals all enemies Imaginary DMG equal to #1[i]% of Luocha's ATK. At the same time, Luocha gains 1 stack of Abyss Flower.",
+				"values": [
+					2,
+					1
+				],
+				"levels": "1.2,1;1.28,1;1.36,1;1.44,1;1.52,1;1.6,1;1.7,1;1.8,1;1.9,1;2,1;2.08,1;2.16,1;2.24,1;2.32,1;2.4,1",
+				"facts": {
+					"Energy cost": 100,
+					"Energy gain": 5,
+					"Toughness (all)": 20
+				}
+			},
+			{
+				"k": "s:120304",
+				"group": "skill",
+				"name": "Cycle of Life",
+				"type": "Talent",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Passive.png",
+				"text": "When Abyss Flower reaches #1[i] stacks, Luocha consumes all stacks of Abyss Flower to deploy a Zone against the enemy.\nWhen any enemy in the Zone is attacked by an ally, the attacking ally's HP is immediately restored by an amount equal to #2[f1]% of Luocha's ATK plus #4[i].\nThe Zone's effect lasts for #3[i] turns. When Luocha is knocked down, the Zone will be dispelled.",
+				"values": [
+					2,
+					0.18,
+					2,
+					240
+				],
+				"levels": "2,0.12,2,60;2,0.1275,2,96;2,0.135,2,123;2,0.1425,2,150;2,0.15,2,168;2,0.156,2,186;2,0.162,2,199.5;2,0.168,2,213;2,0.174,2,226.5;2,0.18,2,240;2,0.186,2,253.5;2,0.192,2,267;2,0.198,2,280.5;2,0.204,2,294;2,0.21,2,307.5"
+			},
+			{
+				"k": "s:120307",
+				"group": "skill",
+				"name": "Mercy of a Fool",
+				"type": "Technique",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Maze.png",
+				"text": "After the Technique is used, the Talent will be immediately triggered at the start of the next battle.",
+				"values": [],
+				"levels": ""
+			},
+			{
+				"k": "e:1",
+				"group": "eidolon",
+				"name": "Ablution of the Quick",
+				"type": "E1",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Rank1.png",
+				"text": "While the Zone is active, ATK of all allies increases by #1[i]%.",
+				"values": [
+					0.2
+				]
+			},
+			{
+				"k": "e:2",
+				"group": "eidolon",
+				"name": "Bestowal From the Pure",
+				"type": "E2",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Rank2.png",
+				"text": "When his Skill is triggered, if the target ally's HP percentage is lower than 50%, Luocha's Outgoing Healing increases by #1[i]%. If the target ally's HP percentage is at 50% or higher, the ally receives a Shield that can absorb DMG equal to #2[i]% of Luocha's ATK plus #3[i], lasting for #4[i] turns.",
+				"values": [
+					0.3,
+					0.18,
+					240,
+					2
+				]
+			},
+			{
+				"k": "e:3",
+				"group": "eidolon",
+				"name": "Surveyal by the Fool",
+				"type": "E3",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_BP.png",
+				"text": "Skill Lv. +2, up to a maximum of Lv. 15.\nBasic ATK Lv. +1, up to a maximum of Lv. 10.",
+				"values": []
+			},
+			{
+				"k": "e:4",
+				"group": "eidolon",
+				"name": "Heavy Lies the Crown",
+				"type": "E4",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Rank4.png",
+				"text": "When Luocha's Zone is active, enemies become Weakened and deal #1[i]% less DMG.",
+				"values": [
+					0.12
+				]
+			},
+			{
+				"k": "e:5",
+				"group": "eidolon",
+				"name": "Cicatrix 'Neath the Pain",
+				"type": "E5",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Ultra.png",
+				"text": "Ultimate Lv. +2, up to a maximum of Lv. 15.\nTalent Lv. +2, up to a maximum of Lv. 15.",
+				"values": []
+			},
+			{
+				"k": "e:6",
+				"group": "eidolon",
+				"name": "Reunion With the Dust",
+				"type": "E6",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Rank6.png",
+				"text": "When Ultimate is used, there is a #1[i]% fixed chance to reduce all enemies' All-Type RES by #2[i]% for #3[i] turn(s).",
+				"values": [
+					1,
+					0.2,
+					2
+				]
+			},
+			{
+				"k": "t:06",
+				"group": "trace",
+				"name": "Cleansing Revival",
+				"type": "Trace",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_SkillTree1.png",
+				"text": "When Skill's effect is triggered, dispel #1[i] debuff(s) from one designated ally.",
+				"values": [
+					1
+				]
+			},
+			{
+				"k": "t:07",
+				"group": "trace",
+				"name": "Sanctified",
+				"type": "Trace",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_SkillTree2.png",
+				"text": "When any enemy in the Zone is attacked by an ally, all allies (except the attacker) restore HP equal to #1[f1]% of Luocha's ATK plus #2[i].",
+				"values": [
+					0.07,
+					93
+				]
+			},
+			{
+				"k": "t:08",
+				"group": "trace",
+				"name": "Through the Valley",
+				"type": "Trace",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_SkillTree3.png",
+				"text": "Increases the chance to resist Crowd Control debuffs by #1[i]%.",
+				"values": [
+					0.7
+				]
+			},
+			{
+				"k": "stats",
+				"group": "stat",
+				"name": "Base stats",
+				"type": "Level 80",
+				"text": "",
+				"values": [],
+				"facts": {
+					"HP": 1281,
+					"ATK": 757,
+					"DEF": 364,
+					"SPD": 101
+				}
+			}
+		],
+		[
+			{
+				"k": "s:120301",
+				"group": "skill",
+				"name": "Thorns of the Abyss",
+				"type": "Basic ATK",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Normal.png",
+				"text": "Deals Imaginary DMG equal to #1[i]% of Luocha's ATK to one designated enemy.",
+				"values": [
+					1
+				],
+				"levels": "0.5;0.6;0.7;0.8;0.9;1;1.1;1.2;1.3;1.4",
+				"facts": {
+					"Energy gain": 20,
+					"Toughness": 10
+				}
+			},
+			{
+				"k": "s:120302",
+				"group": "skill",
+				"name": "Prayer of Abyss Flower",
+				"type": "Skill",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_BP.png",
+				"text": "After using his Skill, Luocha immediately restores the target ally's HP equal to #1[i]% of Luocha's ATK plus #2[i]. Meanwhile, Luocha gains 1 stack of Abyss Flower.\nWhen any ally's HP percentage drops to #3[i]% or lower, an effect equivalent to Luocha's Skill will immediately be triggered and applied to this ally for one time (without consuming Skill Points). This effect can be triggered again after #4[i] turn(s).",
+				"values": [
+					0.6,
+					800,
+					0.5,
+					2
+				],
+				"levels": "0.4,200,0.5,2;0.425,320,0.5,2;0.45,410,0.5,2;0.475,500,0.5,2;0.5,560,0.5,2;0.52,620,0.5,2;0.54,665,0.5,2;0.56,710,0.5,2;0.58,755,0.5,2;0.6,800,0.5,2;0.62,845,0.5,2;0.64,890,0.5,2;0.66,935,0.5,2;0.68,980,0.5,2;0.7,1025,0.5,2",
+				"facts": {
+					"Skill Point cost": 1,
+					"Energy gain": 30
+				}
+			},
+			{
+				"k": "s:120303",
+				"group": "skill",
+				"name": "Death Wish",
+				"type": "Ultimate",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Ultra.png",
+				"text": "Removes #2[i] buff(s) from all enemies and deals Imaginary DMG equal to #1[i]% of Luocha's ATK to all enemies. Concurrently, Luocha gains 1 stack of \"Abyss Flower.\"\nAfter this attack, if the Zone is active, additionally restores all allies' HP by an amount equal to #3[i]% of Luocha's ATK plus #4[i].",
+				"values": [
+					2,
+					1,
+					0.28,
+					240
+				],
+				"levels": "1.2,1,0.14,120;1.28,1,0.154,135;1.36,1,0.168,150;1.44,1,0.182,165;1.52,1,0.196,180;1.6,1,0.21,192;1.7,1,0.2275,204;1.8,1,0.245,216;1.9,1,0.2625,228;2,1,0.28,240;2.08,1,0.294,252;2.16,1,0.308,264;2.24,1,0.322,276;2.32,1,0.336,288;2.4,1,0.35,300",
+				"facts": {
+					"Energy cost": 100,
+					"Energy gain": 5,
+					"Toughness (all)": 20
+				}
+			},
+			{
+				"k": "s:120304",
+				"group": "skill",
+				"name": "Cycle of Life",
+				"type": "Talent",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Passive.png",
+				"text": "\"Abyss Flower\" can stack up to #5[i] times. When the Zone is not active and when \"Abyss Flower\" reaches #1[i] stacks, Luocha consumes #1[i] stacks of \"Abyss Flower\" to deploy a Zone.\"Abyss Flower\" can still be gained while the Zone is active. When the Zone ends, if \"Abyss Flower\" has #1[i] or more stacks, consumes #1[i] stacks of \"Abyss Flower\" to redeploy the Zone.\nWhen any enemy in the Zone is attacked by an ally, the attacking ally's HP is immediately restored by an amount equal to #2[f1]% of Luocha's ATK plus #4[i].\nThe Zone's effect lasts for #3[i] turns. When Luocha is knocked down, the Zone will be dispelled.\n\nFinality Overture: Increases the SPD of the first character in the current team by #6[i]% and their ATK by #7[i]% for 1 turn. Then, triggers an effect equivalent to his Skill 1 time on the ally character with the lowest HP percentage. This trigger does not consume Skill Points.",
+				"values": [
+					2,
+					0.18,
+					2,
+					240,
+					4,
+					0.2,
+					0.3
+				],
+				"levels": "2,0.12,2,60,4,0.2,0.3;2,0.1275,2,96,4,0.2,0.3;2,0.135,2,123,4,0.2,0.3;2,0.1425,2,150,4,0.2,0.3;2,0.15,2,168,4,0.2,0.3;2,0.156,2,186,4,0.2,0.3;2,0.162,2,199.5,4,0.2,0.3;2,0.168,2,213,4,0.2,0.3;2,0.174,2,226.5,4,0.2,0.3;2,0.18,2,240,4,0.2,0.3;2,0.186,2,253.5,4,0.2,0.3;2,0.192,2,267,4,0.2,0.3;2,0.198,2,280.5,4,0.2,0.3;2,0.204,2,294,4,0.2,0.3;2,0.21,2,307.5,4,0.2,0.3"
+			},
+			{
+				"k": "s:120307",
+				"group": "skill",
+				"name": "Mercy of a Fool",
+				"type": "Technique",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Maze.png",
+				"text": "After the Technique is used, the Talent will be immediately triggered at the start of the next battle.",
+				"values": [],
+				"levels": ""
+			},
+			{
+				"k": "s:120330",
+				"group": "trace",
+				"name": "Coda Amplification: Entombed Rot",
+				"type": "Innate Trace",
+				"text": "During Finality Chorus, Luocha enters the Finality: Contra-Time state, and Direct DMG dealt is upgraded to Contra-Time DMG.\nWhen Finality Chorus begins, triggers this unit's Contra-Time Overture effect.",
+				"values": [
+					0.1
+				],
+				"levels": "0.1"
+			},
+			{
+				"k": "e:1",
+				"group": "eidolon",
+				"name": "Ablution of the Quick",
+				"type": "E1",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Rank1.png",
+				"text": "While the Zone is active, ATK of all allies increases by #1[i]%.",
+				"values": [
+					0.2
+				]
+			},
+			{
+				"k": "e:2",
+				"group": "eidolon",
+				"name": "Bestowal From the Pure",
+				"type": "E2",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Rank2.png",
+				"text": "When his Skill is triggered, if the target ally's HP percentage is lower than 50%, Luocha's Outgoing Healing increases by #1[i]%. If the target ally's HP percentage is at 50% or higher, the ally receives a Shield that can absorb DMG equal to #2[i]% of Luocha's ATK plus #3[i], lasting for #4[i] turns.",
+				"values": [
+					0.3,
+					0.18,
+					240,
+					2
+				]
+			},
+			{
+				"k": "e:3",
+				"group": "eidolon",
+				"name": "Surveyal by the Fool",
+				"type": "E3",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_BP.png",
+				"text": "Skill Lv. +2, up to a maximum of Lv. 15.\nBasic ATK Lv. +1, up to a maximum of Lv. 10.",
+				"values": []
+			},
+			{
+				"k": "e:4",
+				"group": "eidolon",
+				"name": "Heavy Lies the Crown",
+				"type": "E4",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Rank4.png",
+				"text": "When Luocha's Zone is active, enemies become Weakened and deal #1[i]% less DMG.",
+				"values": [
+					0.12
+				]
+			},
+			{
+				"k": "e:5",
+				"group": "eidolon",
+				"name": "Cicatrix 'Neath the Pain",
+				"type": "E5",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Ultra.png",
+				"text": "Ultimate Lv. +2, up to a maximum of Lv. 15.\nTalent Lv. +2, up to a maximum of Lv. 15.",
+				"values": []
+			},
+			{
+				"k": "e:6",
+				"group": "eidolon",
+				"name": "Reunion With the Dust",
+				"type": "E6",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Rank6.png",
+				"text": "When Ultimate is used, there is a #1[i]% fixed chance to reduce all enemies' All-Type RES by #2[i]% for #3[i] turn(s).",
+				"values": [
+					1,
+					0.2,
+					2
+				]
+			},
+			{
+				"k": "t:06",
+				"group": "trace",
+				"name": "Cleansing Revival",
+				"type": "Trace",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_SkillTree1.png",
+				"text": "When Skill's effect is triggered, dispel all debuffs from one designated ally.",
+				"values": [
+					1
+				]
+			},
+			{
+				"k": "t:07",
+				"group": "trace",
+				"name": "Sanctified",
+				"type": "Trace",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_SkillTree2.png",
+				"text": "Any enemy target in the Zone has their ATK reduced by #3[i]%. When any enemy in the Zone is attacked by an ally, all allies (except the attacker) restore HP equal to #1[f1]% of Luocha's ATK plus #2[i].",
+				"values": [
+					0.07,
+					93,
+					0.2
+				]
+			},
+			{
+				"k": "t:08",
+				"group": "trace",
+				"name": "Through the Valley",
+				"type": "Trace",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_SkillTree3.png",
+				"text": "Increases the chance to resist Crowd Control debuffs by #1[i]%. Increases teammates' chance to resist Crowd Control debuffs by #2[i]%.",
+				"values": [
+					0.7,
+					0.4
+				]
+			},
+			{
+				"k": "stats",
+				"group": "stat",
+				"name": "Base stats",
+				"type": "Level 80",
+				"text": "",
+				"values": [],
+				"facts": {
+					"HP": 1281,
+					"ATK": 757,
+					"DEF": 364,
+					"SPD": 101
+				}
+			}
+		],
+		[
+			{
+				"k": "s:120301",
+				"group": "skill",
+				"name": "Thorns of the Abyss",
+				"type": "Basic ATK",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Normal.png",
+				"text": "Deals Imaginary DMG equal to #1[i]% of Luocha's ATK to one designated enemy.",
+				"values": [
+					1
+				],
+				"levels": "0.5;0.6;0.7;0.8;0.9;1;1.1;1.2;1.3;1.4",
+				"facts": {
+					"Energy gain": 20,
+					"Toughness": 10
+				}
+			},
+			{
+				"k": "s:120302",
+				"group": "skill",
+				"name": "Prayer of Abyss Flower",
+				"type": "Skill",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_BP.png",
+				"text": "After using his Skill, Luocha immediately restores the target ally's HP equal to #1[i]% of Luocha's ATK plus #2[i]. Meanwhile, Luocha gains 1 stack of \"Abyss Flower.\"\nWhen any ally's HP percentage drops to #3[i]% or lower, an effect equivalent to Luocha's Skill will immediately be triggered and applied to this ally for one time (without consuming Skill Points). This effect can be triggered again after #4[i] turn(s).",
+				"values": [
+					0.6,
+					800,
+					0.5,
+					2
+				],
+				"levels": "0.4,200,0.5,2;0.425,320,0.5,2;0.45,410,0.5,2;0.475,500,0.5,2;0.5,560,0.5,2;0.52,620,0.5,2;0.54,665,0.5,2;0.56,710,0.5,2;0.58,755,0.5,2;0.6,800,0.5,2;0.62,845,0.5,2;0.64,890,0.5,2;0.66,935,0.5,2;0.68,980,0.5,2;0.7,1025,0.5,2",
+				"facts": {
+					"Skill Point cost": 1,
+					"Energy gain": 30
+				}
+			},
+			{
+				"k": "s:120303",
+				"group": "skill",
+				"name": "Death Wish",
+				"type": "Ultimate",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Ultra.png",
+				"text": "Removes #2[i] buff(s) from all enemies and deals Imaginary DMG equal to #1[i]% of Luocha's ATK to all enemies. Concurrently, Luocha gains 1 stack of \"Abyss Flower.\"\nAfter this attack, if the Zone is active, additionally restores all allies' HP by an amount equal to #3[i]% of Luocha's ATK plus #4[i].",
+				"values": [
+					2,
+					1,
+					0.28,
+					240
+				],
+				"levels": "1.2,1,0.14,120;1.28,1,0.154,135;1.36,1,0.168,150;1.44,1,0.182,165;1.52,1,0.196,180;1.6,1,0.21,192;1.7,1,0.2275,204;1.8,1,0.245,216;1.9,1,0.2625,228;2,1,0.28,240;2.08,1,0.294,252;2.16,1,0.308,264;2.24,1,0.322,276;2.32,1,0.336,288;2.4,1,0.35,300",
+				"facts": {
+					"Energy cost": 100,
+					"Energy gain": 5,
+					"Toughness (all)": 20
+				}
+			},
+			{
+				"k": "s:120304",
+				"group": "skill",
+				"name": "Cycle of Life",
+				"type": "Talent",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Passive.png",
+				"text": "\"Abyss Flower\" can stack up to #5[i] times. When the Zone is not active and when \"Abyss Flower\" reaches #1[i] stacks, Luocha consumes #1[i] stacks of \"Abyss Flower\" to deploy a Zone.\"Abyss Flower\" can still be gained while the Zone is active. When the Zone ends, if \"Abyss Flower\" has #1[i] or more stacks, consumes #1[i] stacks of \"Abyss Flower\" to redeploy the Zone.\nWhen any enemy in the Zone is attacked by an ally, the attacking ally's HP is immediately restored by an amount equal to #2[f1]% of Luocha's ATK plus #4[i].\nThe Zone's effect lasts for #3[i] turns. When Luocha is knocked down, the Zone will be dispelled.\n\nFinality Overture: Increases the SPD of the first character in the current team by #6[i]% and their ATK by #7[i]% for 1 turn. Then, triggers an effect equivalent to his Skill 1 time on the ally character with the lowest HP percentage. This trigger does not consume Skill Points.",
+				"values": [
+					2,
+					0.18,
+					2,
+					240,
+					4,
+					0.2,
+					0.3
+				],
+				"levels": "2,0.12,2,60,4,0.2,0.3;2,0.1275,2,96,4,0.2,0.3;2,0.135,2,123,4,0.2,0.3;2,0.1425,2,150,4,0.2,0.3;2,0.15,2,168,4,0.2,0.3;2,0.156,2,186,4,0.2,0.3;2,0.162,2,199.5,4,0.2,0.3;2,0.168,2,213,4,0.2,0.3;2,0.174,2,226.5,4,0.2,0.3;2,0.18,2,240,4,0.2,0.3;2,0.186,2,253.5,4,0.2,0.3;2,0.192,2,267,4,0.2,0.3;2,0.198,2,280.5,4,0.2,0.3;2,0.204,2,294,4,0.2,0.3;2,0.21,2,307.5,4,0.2,0.3"
+			},
+			{
+				"k": "s:120307",
+				"group": "skill",
+				"name": "Mercy of a Fool",
+				"type": "Technique",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Maze.png",
+				"text": "After using Technique, the Talent will immediately be triggered at the start of the next battle.",
+				"values": [],
+				"levels": ""
+			},
+			{
+				"k": "s:120330",
+				"group": "trace",
+				"name": "Coda Amplification: Entombed Rot",
+				"type": "Innate Trace",
+				"text": "During Finality Chorus, Luocha enters the Finality: Contra-Time state, and Direct DMG dealt is upgraded to Contra-Time DMG.\nWhen Finality Chorus begins, triggers this unit's Contra-Time Overture effect.",
+				"values": [
+					0.1
+				],
+				"levels": "0.1"
+			},
+			{
+				"k": "e:1",
+				"group": "eidolon",
+				"name": "Ablution of the Quick",
+				"type": "E1",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Rank1.png",
+				"text": "While the Zone is active, ATK of all allies increases by #1[i]%.",
+				"values": [
+					0.2
+				]
+			},
+			{
+				"k": "e:2",
+				"group": "eidolon",
+				"name": "Bestowal From the Pure",
+				"type": "E2",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Rank2.png",
+				"text": "When his Skill is triggered, if the target ally's HP percentage is lower than 50%, Luocha's Outgoing Healing increases by #1[i]%. If the target ally's HP percentage is at 50% or higher, the ally receives a Shield that can absorb DMG equal to #2[i]% of Luocha's ATK plus #3[i], lasting for #4[i] turns.",
+				"values": [
+					0.3,
+					0.18,
+					240,
+					2
+				]
+			},
+			{
+				"k": "e:3",
+				"group": "eidolon",
+				"name": "Surveyal by the Fool",
+				"type": "E3",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_BP.png",
+				"text": "Skill Lv. +2, up to a maximum of Lv. 15.\nBasic ATK Lv. +1, up to a maximum of Lv. 10.",
+				"values": []
+			},
+			{
+				"k": "e:4",
+				"group": "eidolon",
+				"name": "Heavy Lies the Crown",
+				"type": "E4",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Rank4.png",
+				"text": "When Luocha's Zone is active, enemies become Weakened and deal #1[i]% less DMG.",
+				"values": [
+					0.12
+				]
+			},
+			{
+				"k": "e:5",
+				"group": "eidolon",
+				"name": "Cicatrix 'Neath the Pain",
+				"type": "E5",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Ultra.png",
+				"text": "Ultimate Lv. +2, up to a maximum of Lv. 15.\nTalent Lv. +2, up to a maximum of Lv. 15.",
+				"values": []
+			},
+			{
+				"k": "e:6",
+				"group": "eidolon",
+				"name": "Reunion With the Dust",
+				"type": "E6",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_Rank6.png",
+				"text": "When Ultimate is used, there is a #1[i]% fixed chance to reduce all enemies' All-Type RES by #2[i]% for #3[i] turn(s).",
+				"values": [
+					1,
+					0.2,
+					2
+				]
+			},
+			{
+				"k": "t:06",
+				"group": "trace",
+				"name": "Cleansing Revival",
+				"type": "Trace",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_SkillTree1.png",
+				"text": "When Skill's effect is triggered, dispel all debuffs from one designated ally.",
+				"values": [
+					1
+				]
+			},
+			{
+				"k": "t:07",
+				"group": "trace",
+				"name": "Sanctified",
+				"type": "Trace",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_SkillTree2.png",
+				"text": "Any enemy target in the Zone has their ATK reduced by #3[i]%. When any enemy in the Zone is attacked by an ally, all allies (except the attacker) restore HP equal to #1[f1]% of Luocha's ATK plus #2[i].",
+				"values": [
+					0.07,
+					93,
+					0.2
+				]
+			},
+			{
+				"k": "t:08",
+				"group": "trace",
+				"name": "Through the Valley",
+				"type": "Trace",
+				"icon": "spriteoutput/skillicons/avatar/1203/SkillIcon_1203_SkillTree3.png",
+				"text": "Increases the chance to resist Crowd Control debuffs by #1[i]%. Increases teammates' chance to resist Crowd Control debuffs by #2[i]%.",
+				"values": [
+					0.7,
+					0.4
+				]
+			},
+			{
+				"k": "stats",
+				"group": "stat",
+				"name": "Base stats",
+				"type": "Level 80",
+				"text": "",
+				"values": [],
+				"facts": {
+					"HP": 1281,
+					"ATK": 757,
+					"DEF": 364,
+					"SPD": 101
+				}
+			}
+		]
+	],
+	"from": 0,
+	"to": 4,
+	"beta": true,
+	"betaVersion": "4.8.52"
+}

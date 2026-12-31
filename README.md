@@ -80,6 +80,8 @@ A few files exist only in `en`: `elements`, `status`, `rogue`, `rogueAbilities`,
 | `versions/live.json` | Current game version |
 | `versions/vX.Y.Z-IDs.json` | All IDs that existed in that version. Compare two files to see what a patch added |
 | `versions/new.json` | What is new in the current version |
+| `kits/index.json` | Characters whose kit is different in the beta, with the versions to compare |
+| `kits/{id}.json` | All versions of that kit, live and beta. The live files above stay on the released kit |
 
 Files ending in `Pre.json` or `Promo.json` and the other files in the root folder are helper data and can change at any time.
 
